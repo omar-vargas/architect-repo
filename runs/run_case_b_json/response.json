@@ -1,0 +1,1168 @@
+{
+  "estimation_id": "EVAL-B-JSON-001",
+  "solution_profile": {
+    "project_type": "data_platform",
+    "complexity_level": "high",
+    "pattern_id": null,
+    "architecture_patterns": [
+      {
+        "pattern_name": "Modern Data Platform on Azure",
+        "description": "A modular, scalable architecture leveraging Azure Data Lake, Data Factory, Synapse Analytics, and Power BI for secure data integration, orchestration, and analytics.",
+        "rationale": "Supports high concurrency, secure integration, and operational analytics with observability and traceability. Aligns with EPM's corporate security standards and leverages Azure-native services for elasticity and compliance."
+      }
+    ],
+    "technology_stack": {
+      "frontend": [
+        "Power BI",
+        "Azure Portal"
+      ],
+      "backend": [
+        "Azure Data Factory",
+        "Azure Synapse Analytics",
+        "Azure Functions",
+        "Azure API Management"
+      ],
+      "database": [
+        "Azure Data Lake Storage Gen2",
+        "Azure SQL Database",
+        "Azure Cosmos DB"
+      ],
+      "infrastructure": [
+        "Azure Virtual Network",
+        "Azure Key Vault",
+        "Azure Monitor",
+        "Azure Private Endpoints"
+      ],
+      "integration": [
+        "Azure Logic Apps",
+        "Azure Event Grid",
+        "Azure API Management"
+      ],
+      "devops": [
+        "Azure DevOps",
+        "GitHub Actions"
+      ]
+    },
+    "solution_summary": "Plataforma escalable en Azure para integración segura de datos operacionales y analítica avanzada, con trazabilidad, observabilidad y cumplimiento de estándares corporativos de seguridad. Orquesta pipelines de datos desde sistemas EPM y Data Lake, habilitando visualización y monitoreo en tiempo real.",
+    "key_differentiators": [
+      "Escalabilidad elástica en almacenamiento y cómputo",
+      "Orquestación automatizada de pipelines de datos",
+      "Trazabilidad y observabilidad de extremo a extremo",
+      "Seguridad reforzada con identidades administradas y redes privadas",
+      "Integración nativa con sistemas corporativos EPM"
+    ],
+    "technical_challenges": [
+      "Integración segura y confiable entre sistemas heterogéneos",
+      "Orquestación y monitoreo de pipelines de datos en tiempo real",
+      "Gestión de identidades y control de acceso granular",
+      "Aseguramiento de calidad y consistencia de datos",
+      "Cumplimiento de políticas corporativas y normativas de seguridad"
+    ],
+    "compliance_requirements": [
+      "Cumplimiento de políticas de seguridad y calidad EPM",
+      "Gestión de activos conforme a estándares corporativos",
+      "Aislamiento de red y control de acceso basado en roles",
+      "Auditoría y trazabilidad de accesos y operaciones"
+    ],
+    "scalability_considerations": "Separación de almacenamiento y cómputo permite escalar ambos de forma independiente. Uso de servicios serverless y recursos elásticos en Azure soporta alta concurrencia y crecimiento incremental sin rediseño arquitectónico.",
+    "gaps": [
+      {
+        "question": "¿Cuál es el patrón arquitectónico corporativo preferido por EPM para plataformas de integración y analítica?",
+        "field": "pattern_id",
+        "reason": "No se especifica en los documentos ni en los priors el patrón exacto requerido por el cliente."
+      },
+      {
+        "question": "¿Existen requisitos regulatorios adicionales (más allá de los corporativos) que deban ser considerados?",
+        "field": "compliance_requirements",
+        "reason": "No se identifican requisitos regulatorios externos en la evidencia disponible."
+      }
+    ]
+  },
+  "confidence_scores": {
+    "solution_profile": 0.85
+  },
+  "curated_context": [
+    {
+      "process_id": "RFP",
+      "doc_id": "019-CONDICIONES_PARTICULARES_SERVICIOS_No. 51103225T1",
+      "doc_name": "unknown",
+      "doc_type": "minuta_contrato",
+      "chunk_index": 1,
+      "score": 0.8250212,
+      "content": "previsto en: I. Condiciones Generales Contratación Bienes y Servicios II. Solicitud de ofertas y en sus anexos. III. Especificaciones técnicas IV. Política de Gestión de Activos V. Política de Calidad Este documento contiene las condiciones con base en las cuales EL CONTRATANTE inicia el trámite de solicitud de ofertas descrito más adelante. El interesado debe verificarlas completamente y en caso de dudas, solicitar las aclaraciones que considere pertinentes. El proponente, al efectuar dicho análisis, no debe entender que lo que no ha sido regulado expresamente en los documentos del proceso está permitido. El hecho de que los interesados no se informen y documenten debidamente sobre los detalles y condiciones bajo los cuales se contratará, no se considerará como excusa válida para la eventual formulación de posteriores reclamaciones. Con l a presentación de la oferta el representante legal o apoderado de la persona jurídica, el representante de la forma asociativa, o la persona natural, según corresponda, manifestará que ha analizado todos los documentos de la solicitud de ofertas y obtenido todas las aclaraciones necesarias sobre los puntos que consideraba inciertos o dudosos. 1.2. Objeto Servicio especializado de diseño, implementación y puesta en marcha de un modelo de gobernanza, calidad y migración de datos . 1.3. Alcance y localización de los servicios o de las actividades El alcance incluye la ejecución de actividades propias del objeto del contrato, entre otras, comprende el cumplimiento de los procesos: Gobernanza con el nivel de madurez 3, Calidad y Migración de los datos alineado con las mejores prácticas de los marcos de referencia DAMA -DMBOK, ISO 9001 y DMM. Las características técnicas y de diseño se detallan el en Anexo Técnico (Especificaciones Técnicas). Servicios 2025 -02-15 Servicios Página 6 de 52 Localización de los servicios o actividades El servicio se prestará en la ciudad de Cartagena en sede Chambacú, bajo la modalidad presencial y virtual según la naturaleza de las actividades a realizar por parte del proveedor. 1.4. Etapas y plazos de la solicitud de ofertas La solicitud de ofertas se desarrollará en las etapas y dentro de los plazos que se indican a continuación , además se deberá tener en cuenta lo indicado en las Condiciones Generales Contratación Bienes y Servicios: Apertura 05/09/2025 Es el momento en el que se abre la convocatoria para la recepción de ofertas, son enviadas a través del correo electrónico al oferente. Aclaración Las inquietudes relacionadas con la solicitud de ofertas deben formularse a través del servicio de mensajería del sistema de información. Término para formular consultas o solicitudes de aclaración, acorde con lo indicado en las Condiciones Generales Contratación Bienes y Servicios. Toda aclaración deberá ser formulada y enviada por medio del correo electrónico juan.martelo@afinia.com.co El plazo fijado para formular consultas, solicitudes, dudas e inquietudes es hasta el 09 de septiembre de 2025 – 6:00 p.m. (Hora Legal Colombiana). http://horalegal.inm.gov.co/ Pasado este plazo no se recibirán, ni se tendrán en cuenta objeciones a las condiciones de contratación. Adendas, Respuesta Observaciones y Aclaraciones Las respuestas y aclaraciones, al igual que las adendas serán enviadas por medio del correo electrónico juan.martelo@afinia.com.co , y se expedirán como máximo 2 días antes de la fecha de cierre para la recepción de ofertas, salvo las que se expidan para ampliar la fecha de vencimiento para la recepción de ofertas, las que se podrán emitir hasta un (1) día hábil antes de la fecha de c ierre para la recepción de las ofertas. Cierre La oferta técnica y económica se deberá entregar por medio del correo electrónico juan.martelo@afinia.com.co a más tardar el 15 de septiembre de 2025 (Hora Legal Colombiana). http://horalegal.inm.gov.co/ Servicios 2025 -02-15 Servicios Página 7 de 52 Se deberá diligenciar directamente en la Plantilla Excel enviada por medio de correo e"
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM - Gobierno-DataLake-Migracion",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 2,
+      "score": 0.89201605,
+      "content": "DevOps para integración continua y despliegue de cambios. Visualización: Los datos analizados en Azure Synapse Analytics pueden visualizarse mediante herramientas de BI como Power BI. ¿Qué se logra con esta arquitectura? Centralización del almacenamiento de datos en un repositorio escalable y seguro en Azure. Procesamiento eficiente y organizado de los datos en diferentes etapas (Bronce, Plata y Oro). Automatización de la ingesta y procesamiento con Azure Data Factory. Capacidad de análisis avanzado con Azure Synapse Analytics. Seguridad y monitoreo mediante Azure Key Vault y Application Insights. Acceso y gobernanza mediante Entra ID. Beneficios de la implementación Escalabilidad: Permite almacenar grandes volúmenes de datos sin comprometer el rendimiento. Flexibilidad: Compatible con diversas fuentes de datos estructurados y no estructurados. Alto rendimiento: Uso de Azure Synapse Analytics para consultas rápidas sobre grandes conjuntos de datos. Reducción de costos: Separa el almacenamiento del procesamiento, optimizando el uso de recursos. Seguridad y cumplimiento: Integración con herramientas de control de acceso y gestión de credenciales. Optimización de decisiones: Mejora la toma de decisiones empresariales al proporcionar datos limpios y accesibles. Ingesta (migración) datos Sistema Comercial Proceso de migración El proceso de migración cubre varias etapas las cuales se describen a continuación. En el gráfico se presenta el flujo de el proceso para mayor entendimiento. Ciclos en la migración En un proceso de migración de datos, los ciclos de información hacen referencia a las fases iterativas por las que pasan los datos desde su extracción hasta su validación y uso en el nuevo sistema. Estos ciclos permiten minimizar riesgos, asegurar la calidad de los datos y garantizar que la transición sea exitosa. Pilares de migración Precisión y confiabilidad: Cada ciclo valida y ajusta los datos para asegurar integridad en facturación y gestión de clientes. Trazabilidad completa: Seguimiento detallado de cada dato migrado, garantizando auditoría y control total. Optimización del servicio: La información se estructura para mejorar tiempos de respuesta y eficiencia operativa. Migración adaptativa: Proceso iterativo que corrige, depura y optimiza la información en cada fase. Cero interrupciones: La transición se ejecuta sin afectar la continuidad del servicio ni la experiencia del cliente. Entidades a migrar Métricas de aceptación Las métricas de medición en la plataforma NCIS permiten evaluar la calidad y efectividad de los procesos de carga y migración de datos. % Carga: Cantidad de registros cargados / Total de registros enviados % Calidad: Cantidad total de validaciones con éxito / total de validaciones realizadas % Cartera: Resultado de la cartera migrada % Efectividad: Efectividad total de lo migrado. Consideraciones Los valores de efectividad son establecidos entre el cliente y el fabricante de NCIS para cada ciclo. Es fundamental monitorear y ajustar los procesos según los resultados de cada métrica. La optimización continua mejora la calidad y efectividad del sistema. Propuesta Económica A continuación, se proponen diferentes opciones de valores dependiendo de los servicios que se deseen contratar. Consultoría para la definición del Gobierno de datos. DataLake, definición, configuración y población desde el Sistema Comercial actual. Migración del Sistema Comercial actual directamente al nuevo Sistema Comercial. Migración desde el DataLake al nuevo Sistema Comercial (incluye el esfuerzo de definición, configuración y población del DataLake con la migración al nuevo Sistema Comercial). Migración mínima al nuevo Sistema Comercial con 4 ciclos de prueba. Ciclo de prueba adicional (se recomiendan 6 ciclos de prueba)."
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "Aguas_Nacionales_Propuesta_v4",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 5,
+      "score": 0.8829601,
+      "content": "es intermitente o retardado. Escalabilidad: La arquitectura separa datos y cómputo, lo que permite escalar entrenamientos y optimizaciones sin modificar la estructura base. El Data Lake escala en almacenamiento de forma elástica a medida que se acumulan históricos, y Azure Machine Learning puede incrementar capacidad temporal sólo cuando los ciclos de entrenamiento lo requieren. Esto habilito crecimiento por plantas, nuevas variables o mayor cadencia de optimización sin rediseño. Seguridad: El acceso a datos y cómputo se restringe mediante identidades administradas en Azure Entra ID y redes privadas (Private Endpoint y DNS privado). No existen superficies públicas expuestas hacia el Data Lake ni hacia los endpoints de modelos. El secreto operativo se almacena en Key Vault y se aplica principio de mínimo privilegio para aislar roles de entrenamiento, inferencia y consumo. De esta forma, el dominio OT queda protegido y el acceso analítico es trazable. Trazabilidad y Auditoría: Cada ejecución queda registrada en los logs de la plataforma con correlation-id, permitiendo reconstruir el contexto del modelo que generó la recomendación. Los datasets, experimentos y artefactos almacenados en ML quedan versionados, soportando reproducibilidad y auditoría técnica. Los resultados se asientan en la capa Gold del Lake, con evidencia documental de cuándo y bajo qué modelo fueron producidos. Mantenibilidad: La solución separa claramente el ciclo analítico (entrenamiento y mejora del modelo) del ciclo operativo (optimización diaria), de modo que ajustes de modelo no interrumpen la operación. El uso de servicios administrados reduce complejidad técnica y evita dependencias de infraestructura propia. Los pipelines y endpoints ML están desacoplados de la lógica del listener, lo que facilita evolución gradual sin cambios amplios en el código. Costo y eficiencia operacional: El modelo “pago por uso” en Azure ML permite asignar cómputo intensivo sólo durante entrenamiento, evitando sobreaprovisionamiento. El almacenamiento en ADLS mantiene costos bajos, optimizado para históricos largos. Al no gestionar infraestructura manual, la operación resulta más predecible, y la plataforma mantiene un TCO adecuado frente a soluciones de entrenamiento/serving persistente. Supuestos de Arquitectura — POE Estas condiciones se asumen válidas al momento del diseño y están sujetas a revisión si cambian las decisiones corporativas, técnicas o el contexto operativo. Los sistemas OT (SGE Schneider y DCS ABB) entregan archivos con variables/estados a un contenedor del Data Lake (ADLS Gen2) bajo el esquema acordado (nomenclatura, particionado por fecha/hora y planta). La frecuencia de llegada es suficiente para soportar la ventana operativa de optimización (minutos u horas, según proceso); no se exige “tiempo real duro”. El formato de intercambio es tabular o semi-estructurado (CSV/Parquet/JSON) con reloj sincronizado; la zona Bronze no se altera y conserva lo recibido tal cual. El reentrenamiento no es continuo; se ejecuta por calendario o por umbral de cambio en datos (semanal/mensual, según acuerdo). La inferencia/optimización se dispara por evento de llegada de datos válidos; si no hay datos nuevos, no se ejecuta. Los datasets, experimentos y modelos se versionan en Azure ML; toda recomendación queda asociada a una versión identificable. El acceso a ADLS y a los endpoints de ML ocurre exclusivamente por Private Endpoint y DNS privado dentro de la VNet; no hay exposición pública. La autenticación y autorización se realizan con Azure Entra ID (RBAC); los secretos y credenciales residen en Key Vault. Los roles de entrenamiento, inferencia y consumo se separan con principio de mínimo privilegio. El Listener es la única pieza que orquesta la ejecución ante nuevas cargas; incorpora reintentos y manejo de errores transitorios. La observabilidad (métricas, logs y trazas) se centraliza en Azure Monitor / Application Insights con correlation-id extremo a extremo. Los resultado"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "Aguas_Nacionales_Propuesta_v5",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 5,
+      "score": 0.8822546,
+      "content": "incluso en escenarios donde el flujo de datos desde OT es intermitente o retardado. Escalabilidad: La arquitectura separa datos y cómputo, lo que permite escalar entrenamientos y optimizaciones sin modificar la estructura base. El Data Lake escala en almacenamiento de forma elástica a medida que se acumulan históricos, y Azure Machine Learning puede incrementar capacidad temporal sólo cuando los ciclos de entrenamiento lo requieren. Esto habilito crecimiento por plantas, nuevas variables o mayor cadencia de optimización sin rediseño. Seguridad: El acceso a datos y cómputo se restringe mediante identidades administradas en Azure Entra ID y redes privadas (Private Endpoint y DNS privado). No existen superficies públicas expuestas hacia el Data Lake ni hacia los endpoints de modelos. El secreto operativo se almacena en Key Vault y se aplica principio de mínimo privilegio para aislar roles de entrenamiento, inferencia y consumo. De esta forma, el dominio OT queda protegido y el acceso analítico es trazable. Trazabilidad y Auditoría: Cada ejecución queda registrada en los logs de la plataforma con correlation-id, permitiendo reconstruir el contexto del modelo que generó la recomendación. Los datasets, experimentos y artefactos almacenados en ML quedan versionados, soportando reproducibilidad y auditoría técnica. Los resultados se asientan en la capa Gold del Lake, con evidencia documental de cuándo y bajo qué modelo fueron producidos. Mantenibilidad: La solución separa claramente el ciclo analítico (entrenamiento y mejora del modelo) del ciclo operativo (optimización diaria), de modo que ajustes de modelo no interrumpen la operación. El uso de servicios administrados reduce complejidad técnica y evita dependencias de infraestructura propia. Los pipelines y endpoints ML están desacoplados de la lógica del listener, lo que facilita evolución gradual sin cambios amplios en el código. Costo y eficiencia operacional: El modelo “pago por uso” en Azure ML permite asignar cómputo intensivo sólo durante entrenamiento, evitando sobreaprovisionamiento. El almacenamiento en ADLS mantiene costos bajos, optimizado para históricos largos. Al no gestionar infraestructura manual, la operación resulta más predecible, y la plataforma mantiene un TCO adecuado frente a soluciones de entrenamiento/serving persistente. Supuestos de Arquitectura — POE Estas condiciones se asumen válidas al momento del diseño y están sujetas a revisión si cambian las decisiones corporativas, técnicas o el contexto operativo. Los sistemas OT (SGE Schneider y DCS ABB) entregan archivos con variables/estados a un contenedor del Data Lake (ADLS Gen2) bajo el esquema acordado (nomenclatura, particionado por fecha/hora y planta). La frecuencia de llegada es suficiente para soportar la ventana operativa de optimización (minutos u horas, según proceso); no se exige “tiempo real duro”. El formato de intercambio es tabular o semi-estructurado (CSV/Parquet/JSON) con reloj sincronizado; la zona Bronze no se altera y conserva lo recibido tal cual. El reentrenamiento no es continuo; se ejecuta por calendario o por umbral de cambio en datos (semanal/mensual, según acuerdo). La inferencia/optimización se dispara por evento de llegada de datos válidos; si no hay datos nuevos, no se ejecuta. Los datasets, experimentos y modelos se versionan en Azure ML; toda recomendación queda asociada a una versión identificable. El acceso a ADLS y a los endpoints de ML ocurre exclusivamente por Private Endpoint y DNS privado dentro de la VNet; no hay exposición pública. La autenticación y autorización se realizan con Azure Entra ID (RBAC); los secretos y credenciales residen en Key Vault. Los roles de entrenamiento, inferencia y consumo se separan con principio de mínimo privilegio. El Listener es la única pieza que orquesta la ejecución ante nuevas cargas; incorpora reintentos y manejo de errores transitorios. La observabilidad (métricas, logs y trazas) se centraliza en Azure Monitor / Application Insig"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "AguasNacionales - Eficiencia-4RI",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 5,
+      "score": 0.88210344,
+      "content": "el Lake. No se contempla optimización en tiempo real sub-segundo ni control directo de actuadores; la POE recomienda, el Operador decide. Restricciones de Arquitectura Las restricciones definen los elementos no negociables del diseño, es decir, aquellas decisiones que limitan el espacio de alternativas tecnológicas o arquitectónicas y que deben respetarse para garantizar cumplimiento operativo, seguridad y alineación con los lineamientos corporativos. A diferencia de los supuestos, estas restricciones no dependen del contexto actual, sino que corresponden a obligaciones establecidas por políticas, gobierno de datos, ciberseguridad o condiciones técnicas ineludibles. Uso obligatorio de Azure como plataforma de despliegue: La solución debe residir y operar en Azure, manteniendo alineación con los lineamientos cloud corporativos. No se evalúan nubes alternativas ni despliegues híbridos distintos al esquema OT → Cloud previamente habilitado. Aislamiento de datos mediante Private Endpoint: El Data Lake y los endpoints de Machine Learning deben consumirse exclusivamente a través de red privada; no se permite acceso público o exposición por Internet, ni siquiera con controles adicionales. Gobernanza de identidad con Azure Entra ID: El control de acceso se basa en RBAC; no se aceptan mecanismos externos o identidad embebida (credenciales en código). La autenticación por servicio debe utilizar identidades administradas. Patrón de datos Medallion obligatorio: El almacenamiento debe mantener separación Bronze/Silver/Gold, garantizando trazabilidad y evitando escenarios donde el modelo lea datos sin curado mínimo. No se permite cómputo persistente para inferencia: La optimización se ejecuta bajo modalidad serverless o on-demand; no se justifican clústeres dedicados o persistentes corriendo 24/7. Separación de dominios OT–Cloud: La plataforma no interactúa directamente con actuadores ni PLC; la ejecución física en planta sigue bajo responsabilidad de OT. La POE solo recomienda, no controla. Versionamiento obligatorio de modelos y datasets: Todo modelo desplegado debe tener metadatos de entrenamiento, dataset de origen y artefactos asociados registrados en Azure ML; no se permiten “modelos huérfanos”. Sin exposición directa del Lake a usuarios finales: El acceso humano es indirecto vía tableros o servicios; no se habilita exploración de ficheros en bruto ni accesos directos a capas internas (Bronze/Silver). Entornos separados (Dev/QA/Prod): Cada entorno debe tener recursos independientes y pipelines controlados; no se permite un solo ambiente con banderas lógicas o configuraciones compartidas. Tiempo de procesamiento: Los tiempos de procesamiento estarán condicionados por las limitaciones de la arquitectura tecnológica definida, el volumen de datos a procesar, la frecuencia de adquisición, la complejidad de los modelos de cálculo y la capacidad de cómputo provisionada para la solución. Extracción de Datos Sistemas OnPremise Aunque en el diagrama de arquitectura se representa el componente responsable de la extracción de datos (Trigger Cron / Azure Function), aún no se ha definido el mecanismo de acceso a las fuentes de los sistemas. Será necesario establecer, en una fase posterior de diseño técnico, el método de conexión y extracción más adecuado según las características de los sistemas SGE Schneider y DCS ABB. Entre las opciones a evaluar se incluyen: Consumo de APIs propietarias provistas por los sistemas industriales (si están disponibles). Uso de SDKs o librerías específicas de integración con los controladores o historizadores. Conexiones directas vía gateway o middleware que permitan lectura controlada de variables y eventos. La definición de este mecanismo es crítica para garantizar la confiabilidad, seguridad y sincronización del flujo de datos que alimenta los modelos analíticos. Hasta que se determine y documente el método de extracción, el componente de ingesta debe considerarse conceptual y pendiente de especificación técnica d"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "Aguas_Nacionales_Propuesta_v6",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 6,
+      "score": 0.877924,
+      "content": "Entra ID, aplicando autenticación y control de acceso basado en roles (RBAC). Modelo Analítica – Eficiencia Energética (Bombeo) Página 21 de 40 • El tráfico se mantiene dentro de una subred privada, con comunicación restringida mediante IP privada (10.1.2.4 por ejemplo ). Paso 5 – Publicación y Consumo de Resultados (Power BI / Operador) : Finalmente, los datos del nivel Gold y los resultados de optimización son consumidos desde Power BI, donde los operadores visualizan: o Consignas óptimas de operación del bombeo. o Indicadores energéticos (eficiencia, consumo, rendimiento). o Alertas o desviaciones detectadas por los modelos. Estos tableros proveen una vista operacional y estratégica que permite tomar decisiones en tiempo real. La conexión entre Power BI y el Data Lake se realiza a través de la Virtual Network Region, asegurando visibilidad restringida y trazabilidad completa. 5.3.3.3 Seguridad y gobierno (resumen) Identidad y permisos con Entra ID (RBAC) ; secretos en Key Vault ; telemetría y auditoría centralizadas en Monitor / App Insights ; todo el tráfico de datos y de ML va por red privada gracias a Private Endpoints y DNS privado. No se abren puertos públicos del storage ni de los endpoints de inferencia. 5.3.3.4 Alcance explícito Esta vista no fija SKUs ni tamaños, ni diagramas de alta disponibilidad específicos; define la forma segura de conexión (VNet, subredes, Private Link, DNS privado) y los servicios gestionados que soportan el ciclo POE. 5.3.3.5 Justificación del uso de Azure Machine Learning La plataforma requiere no solo ejecutar modelos, sino gobernarlos, versionarlos y operarlos de forma continua dentro de un ciclo analítico industrial. Azure Machine Learning es el servicio que permite materializar ese ciclo de manera controlada y escalable , habilitando un entorno administrado para entrenamiento, inferencia y despliegue de modelos bajo trazabilidad completa. Su incorporación se justifica por los siguientes factores: Gobernanza y ciclo de vida del modelo (MLOps) : Azure ML proporciona versionamiento de datasets, experimentos y modelos, garantizando la reproducibilidad del resultado y permitiendo auditar cómo fue entrenado cada modelo y bajo qué condiciones. Reentrenamiento continuo y mejora progresiva : La plataforma debe reentrenar modelos a medida que se capturan nuevos históricos del proceso. Azure ML permite programar y ejecutar pipelines de entrenamiento sin reescribir código ni sacrificar estabilidad operativa. Aislamiento seguro entre “fase de análisis” y “fase operativa” : La arquitectura separa explícitamente: o Ciclo de entrenamiento : usa históricos, ajustes, evaluación técnica. Modelo Analítica – Eficiencia Energética (Bombeo) Página 22 de 40 o Ciclo de optimización : aplica inferencia en línea sobre datos recientes. Azure ML permite manejar ambos estados dentro del mismo entorno, pero bajo roles y control adecuados. Escalabilidad analítica : Conforme se incorporen nuevas plantas o variables, se requerirá más cómputo para entrenamiento y pruebas. Azure ML permite escalar horizontalmente el entrenamiento sin rediseñar la arquitectura. Interoperabilidad corporativa : Al integrarse nativamente con Entra ID, Data Lake y monitorización, Azure ML asegura que la solución se mantenga dentro del marco de gobierno corporativo y seguridad ya definido para la nube. Reducción de riesgo técnico : Alternativas como notebooks aislados o jobs sueltos en Databricks no garantizan por sí mismos linaje , versionamiento, registro de artefactos ni políticas de despliegue seguro. Azure ML abstrae estos riesgos y normaliza la operación del modelo. 5.3.3.6 Justificación del uso de Azure Data Lake Storage Gen2 (ADL) El Azure Data Lake Storage Gen2 (ADLS Gen2) se adopta como el repositorio operativo y analítico central de la Plataforma de Optimización Energética (POE), permitiendo la gestión estructurada de datos históricos, curados y resultados de modelos bajo un esqu ema escalable, seguro y gobernado. Su incorporación r"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "MT-GTI-0302 - Facturacion Filiales",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 8,
+      "score": 0.8769269,
+      "content": "Worker asegura mantenibilidad, resiliencia y aplicación del principio de mínimo privilegio. La capa Propuesta de Servicios Contrato de Fábrica de Software Contrato EPM CW287481 Grupo 2: Disruptivas 15 de 19 analítica, soportada en Data Factory, Data Lake y Synapse Serverless, se concibe como una extensión natural de la operación y no interfiere en los procesos transaccionales. Supuestos Se asume que la información de actas y tarifas proveniente de Ariba y Neon es confiable y consistente en cuanto a estructuras y homologación de códigos de servicio y filiales. También se considera que los archivos de consumo en Blob Storage mantienen un fo rmato controlado y estable, sin cambios frecuentes en columnas o estructuras que afecten la ingesta. Se espera que los usuarios finales de Power Apps y Power BI cuenten con licenciamiento corporativo vigente y acceso a Azure Active Directory para garantiza r la autenticación federada. Finalmente, se contempla que la volumetría de procesamiento (20 archivos mensuales con hasta 20.000 registros cada uno) se mantenga dentro de los límites previstos en la fase inicial. Gobernanza y Calidad de Datos en la Arquitectura La arquitectura reconoce que uno de los principales riesgos actuales es la falta de confiabilidad de las estructuras de datos debido a la manipulación manual por parte de distintos actores. Para mitigar este riesgo, se establece un modelo de gobernanza que garantiza que los insumos sean gestionados bajo reglas claras de integridad, trazabilidad y control. Los archivos de consumo y actas dejan de considerarse fuentes editables y se tratan como insumos inmutables dentro de la solución. Cada archivo que ingresa se deposita en una zona controlada del Data Lake, con versión, sello de tiempo y huella digital que permiten auditar su origen. Cualquier modificación se registra como una nueva versión, lo que elimina la po sibilidad de reemplazos no trazados. La solución incorpora contratos de datos x tipo de servicio que definen la estructura esperada para cada tipo de archivo, incluyendo columnas, tipos de datos, catálogos válidos y unidades de medida autorizadas. La ingesta valida de forma automática cada archivo contra estos contratos: únicamente los que cumplen la s reglas avanzan en el flujo, mientras que los que presentan inconsistencias se envían a cuarentena con reporte de errores detallado. De esta forma, la calidad del insumo se asegura antes de impact ar el procesamiento de prefacturas. Las correcciones ya no se realizan sobre los archivos originales, sino a través de mecanismos controlados en la aplicación . Power Apps proporciona formularios de ajuste que registran el usuario, la fecha, el motivo y el detalle del cambio, lo que permite aplicar modificaciones con plena trazabilidad. La información corregida se consolida en tablas de ajustes específicas, que se combinan con los datos originales durante la valorización. Esto garantiza un linaje completo: archivo recibido, validaciones aplica das, correcciones registradas y prefactura generada. Adicionalmente, la arquitectura fortalece el uso de catálogos maestros corporativos para filiales, servicios y unidades de medida. Estos catálogos son la única fuente de referencia válida y se utilizan tanto en la validación como en la valorización. Cuando un archivo contiene códigos no reconocidos, el sistema lo rechaza con diagnóstico y se notifica a los responsables de datos, evitando correcciones manuales fuera del flujo. La seguridad también es parte esencial de la gobernanza: los productores de datos solo pueden depositar archivos en áreas de entrada controladas, mientras que el acceso de escritura a zonas críticas se encuentra restringido a la plataforma. Los consumidore s acceden exclusivamente a datasets procesados en la capa Gold del Data Lake o en SQL Prefactura, nunca a sobrescribir los insumos originales. Con este enfoque, la solución asegura que los datos se gestionen de manera inmutable, validada y trazable , eliminando los riesg"
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM - Gobierno-MigracionV2",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 2,
+      "score": 0.8751315,
+      "content": "mejora la calidad y efectividad del sistema. Propuesta Económica A continuación, se proponen diferentes opciones de valores dependiendo de los servicios que se deseen contratar. Consultoría para la definición del Gobierno de datos. DataLake, definición, configuración y población desde el Sistema Comercial actual. Migración del Sistema Comercial actual directamente al nuevo Sistema Comercial. Migración desde el DataLake al nuevo Sistema Comercial (incluye el esfuerzo de definición, configuración y población del DataLake con la migración al nuevo Sistema Comercial). Migración mínima al nuevo Sistema Comercial con 4 ciclos de prueba. Ciclo de prueba adicional (se recomiendan 6 ciclos de prueba)."
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "MT-GTI-0302 - Facturacion Filiales",
+      "doc_name": "unknown",
+      "doc_type": "arquitectura_solucion",
+      "chunk_index": 0,
+      "score": 0.8710856,
+      "content": "Información general Visión/Alcance Mapa de Impacto / Product Vision Board Mapa de HU Arquitectura alto nivel seleccionada para la solución Ilustración . Arquitectura Candidata La arquitectura está implementada sobre Microsoft Azure y se estructura en dos grandes dominios: la capa operacional de prefacturación y la capa analítica de datos. El proceso se inicia en Power Apps, donde el usuario selecciona el periodo a procesar. Esta acción viaja a través de Azure API Management hacia la API Orquestadora, desplegada en App Service dentro de una red privada. La orquestadora valida y registra la operación en la base de datos, y luego publica un evento en Azure Service Bus. Con ello se asegura un mecanismo desacoplado, resiliente y capaz de manejar reintentos ante cualquier fallo. En paralelo, una API de Integraciones se conecta con los sistemas externos Ariba y Neon para recuperar las actas, vigencias y costos unitarios que servirán como referencia en la valorización. Esta información se consolida en Dataverse, garantizando que el cálculo posterior se base en tarifas actualizadas y controladas. El evento encolado en Service Bus es atendido por un Worker Background Service, también desplegado en App Service pero sin exponer endpoints públicos. Este componente funciona como listener y, al recibir la instrucción, accede al contenedor de Azure Blob Storage donde residen los archivos de consumo en formato Excel. Cada archivo se procesa en streaming, normalizando filiales, servicios y unidades de medida, validando integridad y generando los consumos valorizados en la base de datos de prefacturación en Dataverse. Allí se consolidan las cantidades con los precios vigentes, quedando listas las prefacturas por filial y periodo. Para habilitar trazabilidad histórica y un uso más amplio de la información, Azure Data Factory extrae datos desde Dataverse y desde Blob hacia un Data Lake en Azure Storage, organizado bajo el modelo de capas Bronze, Silver y Gold. En la capa Bronze se preserva el dato crudo, en Silver se almacenan los datos estandarizados y validados, y en Gold se consolidan los conjuntos listos para análisis empresarial. Sobre el Lake, Synapse Analytics en modo serverless SQL Pool expone vistas relacionales que permiten consultar los datos sin necesidad de moverlos ni duplicarlos. Power BI se conecta a Dataverse para mostrar la operación en curso y a Synapse para explorar históricos y generar reportes de tendencia, comparación y proyección. De esta manera se unifica la visión transaccional y la analítica en una misma plataforma. La seguridad se gestiona de forma transversal con identidades administradas en Azure Active Directory y mediante el uso de Private Endpoints hacia Dataverse y Blob, evitando exponer servicios críticos a la red pública. El usuario final únicamente interactúa con Power Apps y Power BI, mientras que los servicios intermedios mantienen la lógica de orquestación, procesamiento y gobierno de datos. En conjunto, la solución asegura que el cálculo de prefacturas se ejecute de forma controlada y confiable, mientras que los datos resultantes se proyectan hacia un ecosistema analítico moderno y escalable, listo para soportar escenarios de inteligencia de negocio y predicciones con inteligencia artificial en el futuro. Componentes de Arquitectura. API Orquestadora: La API Orquestadora está desplegada sobre Azure App Service y es el punto central de coordinación del proceso. Su función principal es recibir desde Power Apps la instrucción de procesar un periodo, validar la solicitud, registrar la operación en la base de datos y publicar el evento correspondiente en Azure Service Bus. Al actuar como fachada de orquestación, asegura la trazabilidad de cada ejecución y desacopla la interacción del usuario del procesamiento de fondo. Su exposición se realiza de manera segura a través de Azure API Management, lo que permite aplicar controles de autenticación, autorización, políticas de consumo y trazabilidad de llamadas. Azure "
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "MT-GTI~1",
+      "doc_name": "unknown",
+      "doc_type": "arquitectura_solucion",
+      "chunk_index": 1,
+      "score": 0.87107795,
+      "content": "de datos relacional concentra las estructuras maestras y transaccionales necesarias para el proceso. Contiene la homologación de filiales y servicios, las actas y vigencias provenientes de Ariba/Neon, y las tablas de prefacturación por filial y periodo. Incluye áreas de staging para ingestión de consumos y procedimientos almacenados para consolidar y valorizar. Su diseño asegura consistencia referencial y soporta el acceso controlado tanto del orquestador como del worker. El acceso se hace a través de Private Endpoints y con identidades administradas de Azure Active Directory. Azure Blob Storage: Blob Storage actúa como repositorio de archivos de consumo en formato Excel. Su integración con el worker permite acceder a cada archivo en streaming, evitando descargas completas en memoria y optimizando el procesamiento. El almacenamiento en Blob permite conservar los archivos originales como evidencia y trazabilidad de cada periodo, habilitando además la replicación hacia el Data Lake en la capa de analítica. Azure Data Factory: Data Factory es el motor de orquestación de datos hacia la capa analítica. Toma información desde SQL Prefactura y desde Blob Storage y la deposita en el Data Lake bajo un esquema de capas: Bronze para los datos crudos, Silver para datos estandarizados y validados, y Gold para datasets consolidados y listos para análisis. ADF asegura linaje, logging de ejecuciones y capacidad de reintento, y se integra nativamente con Purview para catálogos de datos. Azure Data Lake: El Data Lake en ADLS Gen2 es el repositorio centralizado para conservar el histórico de actas, consumos y prefacturas. La organización en capas Bronze, Silver y Gold habilita calidad progresiva, versionamiento y consistencia en la evolución del dato. El Lake permite consultas analíticas masivas sin impactar la base de datos operacional y es la fuente de verdad para la capa de inteligencia de negocio y predicción. Synapse Analytics: Synapse en modo serverless SQL Pool expone el Data Lake como si fuese una base de datos relacional. Esto facilita que Power BI y otras herramientas de análisis consulten directamente sobre los archivos en formato Parquet o CSV, pagando solo por la data escaneada. Synapse actúa como puente entre la capa de almacenamiento y la capa de consumo, habilitando escenarios de análisis histórico, comparativo y exploratorio sin necesidad de duplicar datos en motores tradicionales. Power BI: Power BI es la capa de visualización y consumo final para usuarios de negocio. Se conecta tanto al SQL Prefactura, para reportar la operación en curso, como a Synapse, para explorar históricos y proyecciones. Su rol es ofrecer dashboards y reportes interactivos que permitan a las filiales y a la dirección tomar decisiones basadas en datos confiables y oportunos. En escenarios más avanzados, Power BI puede integrar modelos predictivos desarrollados en Azure Machine Learning o incluso usar AutoML en entornos premium. Descripción funcional (Flujo proceso automático) La arquitectura propuesta combina un núcleo transaccional sólido con una capa analítica moderna, asegurando confiabilidad en la operación de la prefacturación y, al mismo tiempo, habilitando capacidades de inteligencia de negocio y analítica avanzada. El proceso inicia en Power Apps, donde los usuarios corporativos disparan la ejecución de un periodo de prefacturación. La solicitud viaja hacia la API Orquestadora, que se encarga de registrar la operación y publicar un evento en Azure Service Bus, garantizando desacoplamiento y resiliencia en la comunicación. Una API de Integraciones consulta los sistemas externos ARIBA y NEON, trayendo la información de actas y vigencias de precios. Con esto se alimentan las estructuras de costos que servirán como base para el cálculo de cada filial. El evento publicado en el bus es atendido por un Worker Background Service, desplegado en App Service, que actúa como listener. Este componente procesa los archivos de consumo en Azure Blob Storage, con"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "MT-GTI-0302 - Cotizacion Operacion",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 0,
+      "score": 0.8695859,
+      "content": "Contrato de Fábrica de Software Contrato EPM CW 287481: Disruotivas Necesidad del Negocio El proceso actual de facturación de servicios a filiales presenta altos niveles de manualidad y dispersión de la información, lo que impacta en tiempos de respuesta, costos operativos y riesgo de errores. Actualmente, la captura y consolidación de datos (actas, precios, consumos) se realiza en Excel y documentos offline, lo que implica reprocesos, duplicidad y falta de trazabilidad. Adicionalmente, se emplean RPA para obtener información, un mecanismo frágil ante cambios en formatos y reglas de negocio. Esto genera: Altos tiempos de procesamiento y baja escalabilidad. Demoras en la generación y aprobación de prefacturas. Falta de integración con sistemas corporativos y directorio activo, lo que ocasiona inconsistencias y validaciones manuales. Ausencia de analítica avanzada y predicción de consumos, lo que limita la toma de decisiones estratégicas. La necesidad del negocio es contar con una solución centralizada, escalable y segura, que permita: Eliminar la dependencia de Excel y RPA mediante formularios y conectores nativos. Automatizar la generación y validación de prefacturas. Integrarse con sistemas corporativos (AD, Ariba, Neón) para garantizar datos confiables. Incorporar analítica avanzada e IA responsable para forecast, detección de anomalías y consultas inteligentes. Con esta implementación se espera: Reducción de los tiempos del proceso en un 50%–70%. Disminución significativa de errores manuales. Optimización del costo operativo mediante eliminación de RPA y consolidación de sistemas. Disponibilidad de información en tiempo real para decisiones tácticas y estratégicas. 1. Resumen Se propone una solución cloud-native en Microsoft Azure para centralizar y optimizar la captura, procesamiento y control de la prefacturación de servicios a filiales. La capa de experiencia será Power Apps (Power Platform) para captura y revisión; las APIs CRUD serán expuestas por App Service (API REST) y publicadas mediante Azure API Management (APIM) y NetScaler (requisito de publicación corporativa). Procesos event-driven y workers se implementan con Azure Functions y Service Bus. Los datos transaccionales quedan en Azure SQL Database; la analítica y ML/forecast/detección de anomalías se gestionan en Azure Databricks con Data Lake Gen2 (patrón medallion Bronze/Silver/Gold). Se elimina el uso de RPA desde la etapa inicial, sustituyéndolo por formularios y conectores nativos. Se incorporan garantías de seguridad, gobierno y prácticas de IA responsable (guardrails). 2. Objetivos y alcance Objetivos Centralizar la captura de actas, servicios, precios y consumos en un único sistema (Power Apps). Suprimir la dependencia de Excel y RPA desde el inicio del proyecto. Automáticamente generar prefacturas con trazabilidad y control de aprobaciones. Habilitar analítica avanzada y capacidades de IA (forecast, anomalías, copiloto Q&A) con gobernanza. Garantizar seguridad, auditoría y cumplimiento de políticas corporativas. Alcance (por fases) Fase 1 (MVP): Power Apps (captura + revisión), API REST en App Service (CRUD), APIM + NetScaler, Azure SQL, Service Bus + Azure Functions para workflows, Data Lake básico, eliminación de RPA. Fase 2: Ingesta directa desde sistemas (Ariba/Neón, AD), pipelines Databricks, modelos de forecast y detección de anomalías, Power BI con RLS. Fase 3: Copiloto IA (Azure OpenAI) con grounding al Data Lake, optimizaciones, retiro total de mecanismos manuales heredados. 3. Principios de diseño API-first: todas las integraciones consumen APIs documentadas (OpenAPI). Arquitectura híbrida: App Service para API CRUD estable; Functions para procesamiento event-driven. Data-first / medallion: Bronze/Silver/Gold en Data Lake con linaje y gobernanza (Unity Catalog / Purview). Seguridad y control: NetScaler + APIM en perímetro, Entra ID para identidad y RBAC, Key Vault para secretos. IA responsable: grounding, filtros de contenido, human-in-the-loo"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "ISA-ConsolidacionDeuda",
+      "doc_name": "unknown",
+      "doc_type": "estimacion_esfuerzo",
+      "chunk_index": 1,
+      "score": 0.8659917,
+      "content": "16 | 32 | 48 Análisis y Diseño | Mapeo detallado de fuentes de datos | Identificación de todas las estructuras de datos en SAC, SAP BW y BPC + Excel relevantes para la consolidación de deuda | 36 | 36 Análisis y Diseño | Diseño de la arquitectura de datos | Definición de los esquemas a utilizar en la estructura de capas en ADLS Gen2 y BD Consolidada | 24 | 24 Análisis y Diseño | Diseño de procesos ETL | Diseño detallado de los flujos de extracción, transformación y carga para los datos de consolidación de deuda | 32 | 32 Análisis y Diseño | Diseño de servicios de intermediación | Especificación técnica de los servicios de intermediación que servirán como capa de conexión | 16 | 16 Análisis y Diseño | Diseño de seguridad y control de acceso | Definición de estrategias de autenticación y autorización | 12 | 12 Análisis y Diseño | Diseño de procesos de conciliación automática | Especificación de los algoritmos y procesos para la conciliación automática | 36 | 36 Análisis y Diseño | Diseño de pipeline de datos | Definición de los componentes de Data Factory para la orquestación del flujo de datos | 16 | 16 Análisis y Diseño | Diseño de reportes y dashboards | Definición de reportes y KPI para los Dashborads | 28 | 28 Análisis y Diseño | Diseño de estrategia de monitoreo | Definición de métricas, alertas y dashboards para Azure Monitor | 16 | 16 Configuración de Entornos | Implementación de Self-hosted Integration Runtime | Instalación y configuración del runtime de integración para conectividad híbrida en entorno de pruebas | 12 | 12 Configuración de Entornos | Configuración de seguridad en entorno de pruebas | Implementación de políticas y grupos de acceso. | 16 | 16 Configuración de Entornos | Configuración de Databricks en entorno de pruebas | Configuración del workspace de Databricks vinculado a ADLS Gen2 con soporte Delta Lake en entorno de pruebas | 8 | 8 Configuración de Entornos | Configuración de logs de transacciones y auditoría | Implementación de mecanismos de logging y auditoría en todos los componentes de la solución | 16 | 16 Configuración de Entornos | Aprovisionamiento de Azure SQL Database en pruebas | Creación de bases de datos SQL y configuración de recursos en entorno de pruebas | 8 | 8 Configuración de Entornos | Configuración de Azure Monitor para entorno de pruebas | Implementación de Azure Monitor en pruebas | 8 | 8 Implementación | Desarrollo de servicios de intermediación | Implementación del servicio de intermediación para conexión con origenes de datos | 96 | 96 Implementación | Desarrollo de notebooks Databricks para transformación de datos | Implementación de procesos ETL/ELT en Databricks para transformar datos | 54 | 54 Implementación | Desarrollo de procesos de conciliación automática | Implementación de los flujos de conciliación de deuda | 54 | 54 Implementación | Implementación de SQL Database | Desarrollo de esquemas, tablas, procedimientos, vistas y seguridad para la base de datos consolidada | 16 | 16 Implementación | Desarrollo de pipelines para carga a SQL Database | Creación de flujos de datos hacía la base de datos SQL | 8 | 8 Implementación | Desarrollo de reportes y dashboards | Implementación de tableros e informes en Power BI conectados a Azure SQL Database | 46 | 46 Implementación | Configuración de pipeline CI/CD de la solución | Implementación de integración y despliegue continuo de la solución. | 6 | 6 Implementación | Implementación de tableros y alertas de Azure Monitor | Creación de tableros para monitoreo de la solución en Azure | 12 | 12 Implementación | Pruebas unitarias | Ejecución de pruebas unitarias de cada componente desarrollado | 24 | 45 | 69 Pruebas | Definición de actividades de pruebas a ejecutar | Elaboración del plan y casos de prueba relevantes | 8 | 8 Pruebas | Pruebas de servicios de extracción | Validación de la correcta extracción de datos desde sistemas origen | 16 | 16 Pruebas | Pruebas de integración de pipelines | Verificación del flujo completo de dato"
+    }
+  ],
+  "workbook_json": {
+    "sheets": [
+      {
+        "name": "1. Info General",
+        "rows": [
+          {
+            "Campo": "Proyecto",
+            "Valor": "Plataforma de integracion de datos y analitica operacional"
+          },
+          {
+            "Campo": "Cliente",
+            "Valor": "EPM"
+          },
+          {
+            "Campo": "Sector",
+            "Valor": "servicios_publicos"
+          },
+          {
+            "Campo": "Alcance",
+            "Valor": "Integración segura de datos y analítica operacional con trazabilidad y observabilidad"
+          },
+          {
+            "Campo": "Drivers de negocio",
+            "Valor": "Reducir tiempos de respuesta operativa, Mejorar continuidad del servicio"
+          },
+          {
+            "Campo": "Drivers técnicos",
+            "Valor": "Integracion segura entre sistemas, Orquestacion de pipelines de datos"
+          },
+          {
+            "Campo": "Restricciones",
+            "Valor": "Cumplir estandares corporativos de seguridad"
+          },
+          {
+            "Campo": "Sistemas existentes",
+            "Valor": "Sistemas corporativos EPM, Data Lake"
+          },
+          {
+            "Campo": "Escalabilidad esperada",
+            "Valor": "Alta concurrencia y crecimiento incremental"
+          },
+          {
+            "Campo": "Plataforma tecnológica",
+            "Valor": "Microsoft Azure"
+          },
+          {
+            "Campo": "Fecha de generación",
+            "Valor": "2026-03-04"
+          }
+        ]
+      },
+      {
+        "name": "2. TECNICO",
+        "rows": [
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Ingesta desde sistemas EPM",
+            "Componente_tecnico": "Azure Data Factory",
+            "Tecnologia": "Azure Data Factory",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 16,
+            "Desarrollo": 40,
+            "Calidad": 12
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Homologación de datos",
+            "Componente_tecnico": "Azure Data Factory",
+            "Tecnologia": "Azure Data Factory",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 10,
+            "Desarrollo": 32,
+            "Calidad": 10
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Carga a Data Lake",
+            "Componente_tecnico": "Azure Data Lake Storage",
+            "Tecnologia": "ADLS Gen2",
+            "Base_de_datos": "Azure Data Lake Storage Gen2",
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 24,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Orquestación de pipelines",
+            "Componente_tecnico": "Azure Data Factory",
+            "Tecnologia": "Azure Data Factory",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 12,
+            "Desarrollo": 36,
+            "Calidad": 10
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Integración con sistemas externos",
+            "Componente_tecnico": "Azure Logic Apps",
+            "Tecnologia": "Azure Logic Apps",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 10,
+            "Desarrollo": 28,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "API Gateway para ingesta",
+            "Componente_tecnico": "Azure API Management",
+            "Tecnologia": "Azure API Management",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 20,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Validación de calidad de datos",
+            "Componente_tecnico": "Azure Data Factory",
+            "Tecnologia": "Azure Data Factory",
+            "Base_de_batos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 18,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 72,
+            "Desarrollo": 198,
+            "Calidad": 62
+          },
+          {
+            "EPICAS": "Analítica Operacional",
+            "Feature": "Modelado de datos",
+            "Componente_tecnico": "Azure Synapse Analytics",
+            "Tecnologia": "Azure Synapse Analytics",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 12,
+            "Desarrollo": 32,
+            "Calidad": 10
+          },
+          {
+            "EPICAS": "Analítica Operacional",
+            "Feature": "Dashboards operativos",
+            "Componente_tecnico": "Power BI",
+            "Tecnologia": "Power BI",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 10,
+            "Desarrollo": 28,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Analítica Operacional",
+            "Feature": "Alertas y notificaciones",
+            "Componente_tecnico": "Azure Functions",
+            "Tecnologia": "Azure Functions",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 20,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Analítica Operacional",
+            "Feature": "Análisis de eficiencia",
+            "Componente_tecnico": "Azure Synapse Analytics",
+            "Tecnologia": "Azure Synapse Analytics",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 10,
+            "Desarrollo": 24,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Analítica Operacional",
+            "Feature": "Indicadores de continuidad",
+            "Componente_tecnico": "Power BI",
+            "Tecnologia": "Power BI",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Analítica Operacional",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 48,
+            "Desarrollo": 122,
+            "Calidad": 38
+          },
+          {
+            "EPICAS": "Seguridad y Cumplimiento",
+            "Feature": "Gestión de identidades",
+            "Componente_tecnico": "Azure Entra ID",
+            "Tecnologia": "Azure Entra ID",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 20,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Seguridad y Cumplimiento",
+            "Feature": "Control de acceso RBAC",
+            "Componente_tecnico": "Azure Entra ID",
+            "Tecnologia": "Azure Entra ID",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Seguridad y Cumplimiento",
+            "Feature": "Auditoría y trazabilidad",
+            "Componente_tecnico": "Azure Monitor",
+            "Tecnologia": "Azure Monitor",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Seguridad y Cumplimiento",
+            "Feature": "Cifrado de datos en reposo",
+            "Componente_tecnico": "Azure Key Vault",
+            "Tecnologia": "Azure Key Vault",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 14,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Seguridad y Cumplimiento",
+            "Feature": "Aislamiento de red",
+            "Componente_tecnico": "Azure Virtual Network",
+            "Tecnologia": "Azure Virtual Network",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 14,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Seguridad y Cumplimiento",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 36,
+            "Desarrollo": 84,
+            "Calidad": 26
+          },
+          {
+            "EPICAS": "Observabilidad y Operación",
+            "Feature": "Monitoreo de pipelines",
+            "Componente_tecnico": "Azure Monitor",
+            "Tecnologia": "Azure Monitor",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 16,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Observabilidad y Operación",
+            "Feature": "Alertas operativas",
+            "Componente_tecnico": "Azure Monitor",
+            "Tecnologia": "Azure Monitor",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 12,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Observabilidad y Operación",
+            "Feature": "Gestión de incidencias",
+            "Componente_tecnico": "Azure DevOps",
+            "Tecnologia": "Azure DevOps",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 12,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Observabilidad y Operación",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 20,
+            "Desarrollo": 40,
+            "Calidad": 14
+          }
+        ]
+      },
+      {
+        "name": "3. Servicios Azure",
+        "rows": [
+          {
+            "Servicio": "Azure Data Factory",
+            "Categoria": "integration",
+            "Uso_estimado": "alto",
+            "Criticidad": "alta",
+            "Justificacion": "Orquestación y automatización de pipelines de datos"
+          },
+          {
+            "Servicio": "Azure Data Lake Storage Gen2",
+            "Categoria": "storage",
+            "Uso_estimado": "alto",
+            "Criticidad": "alta",
+            "Justificacion": "Almacenamiento escalable y seguro de datos operacionales"
+          },
+          {
+            "Servicio": "Azure Synapse Analytics",
+            "Categoria": "database",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Analítica avanzada y modelado de datos"
+          },
+          {
+            "Servicio": "Power BI",
+            "Categoria": "ai_ml",
+            "Uso_estimado": "medio",
+            "Criticidad": "media",
+            "Justificacion": "Visualización y monitoreo operacional"
+          },
+          {
+            "Servicio": "Azure API Management",
+            "Categoria": "integration",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Exposición segura de APIs de integración"
+          },
+          {
+            "Servicio": "Azure Key Vault",
+            "Categoria": "security",
+            "Uso_estimado": "bajo",
+            "Criticidad": "alta",
+            "Justificacion": "Gestión de secretos y cifrado de datos"
+          },
+          {
+            "Servicio": "Azure Monitor",
+            "Categoria": "monitoring",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Monitoreo, alertas y trazabilidad"
+          },
+          {
+            "Servicio": "Azure Virtual Network",
+            "Categoria": "networking",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Aislamiento de red y control de acceso"
+          },
+          {
+            "Servicio": "Azure Functions",
+            "Categoria": "compute",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Procesamiento serverless para eventos y alertas"
+          },
+          {
+            "Servicio": "Azure DevOps",
+            "Categoria": "devops",
+            "Uso_estimado": "medio",
+            "Criticidad": "media",
+            "Justificacion": "Gestión de releases, CI/CD y seguimiento de incidencias"
+          },
+          {
+            "Servicio": "Azure Logic Apps",
+            "Categoria": "integration",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Integración con sistemas externos"
+          },
+          {
+            "Servicio": "Azure Cosmos DB",
+            "Categoria": "database",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Almacenamiento de datos no relacionales"
+          },
+          {
+            "Servicio": "Azure Private Endpoints",
+            "Categoria": "networking",
+            "Uso_estimado": "bajo",
+            "Criticidad": "alta",
+            "Justificacion": "Acceso privado y seguro a servicios Azure"
+          }
+        ]
+      },
+      {
+        "name": "4. ESTIMACIÓN FUNCIONAL",
+        "rows": [
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Ingesta",
+            "Funcionalidad": "Ingesta de datos desde sistemas EPM",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "alta",
+            "Esfuerzo_horas": 40,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Homologación",
+            "Funcionalidad": "Homologación de estructuras de datos",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 32,
+            "Prioridad": "alta",
+            "Dependencias": "Ingesta de datos"
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Carga",
+            "Funcionalidad": "Carga de datos a Data Lake",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 24,
+            "Prioridad": "alta",
+            "Dependencias": "Homologación de datos"
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Orquestación",
+            "Funcionalidad": "Orquestación de pipelines",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "alta",
+            "Esfuerzo_horas": 36,
+            "Prioridad": "alta",
+            "Dependencias": "Carga de datos"
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "APIs",
+            "Funcionalidad": "Exposición de API Gateway",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 20,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Analítica",
+            "Submodulo": "Modelado",
+            "Funcionalidad": "Modelado de datos operacionales",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "alta",
+            "Esfuerzo_horas": 32,
+            "Prioridad": "alta",
+            "Dependencias": "Carga de datos"
+          },
+          {
+            "Modulo": "Analítica",
+            "Submodulo": "Dashboards",
+            "Funcionalidad": "Creación de dashboards operativos",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 28,
+            "Prioridad": "alta",
+            "Dependencias": "Modelado de datos"
+          },
+          {
+            "Modulo": "Analítica",
+            "Submodulo": "Alertas",
+            "Funcionalidad": "Configuración de alertas y notificaciones",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 20,
+            "Prioridad": "media",
+            "Dependencias": "Dashboards"
+          },
+          {
+            "Modulo": "Analítica",
+            "Submodulo": "Indicadores",
+            "Funcionalidad": "Indicadores de continuidad",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 18,
+            "Prioridad": "media",
+            "Dependencias": "Modelado de datos"
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Identidades",
+            "Funcionalidad": "Gestión de identidades y acceso",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 20,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Auditoría",
+            "Funcionalidad": "Auditoría y trazabilidad de accesos",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 18,
+            "Prioridad": "alta",
+            "Dependencias": "Gestión de identidades"
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Cifrado",
+            "Funcionalidad": "Cifrado de datos en reposo",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 14,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Red",
+            "Funcionalidad": "Aislamiento de red",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 14,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Operación",
+            "Submodulo": "Monitoreo",
+            "Funcionalidad": "Monitoreo de pipelines",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 16,
+            "Prioridad": "media",
+            "Dependencias": "Orquestación de pipelines"
+          },
+          {
+            "Modulo": "Operación",
+            "Submodulo": "Alertas",
+            "Funcionalidad": "Alertas operativas",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "media",
+            "Dependencias": "Monitoreo de pipelines"
+          },
+          {
+            "Modulo": "Operación",
+            "Submodulo": "Incidencias",
+            "Funcionalidad": "Gestión de incidencias",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Validación",
+            "Funcionalidad": "Validación de calidad de datos",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 18,
+            "Prioridad": "alta",
+            "Dependencias": "Homologación de datos"
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Externa",
+            "Funcionalidad": "Integración con sistemas externos",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 28,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Analítica",
+            "Submodulo": "Eficiencia",
+            "Funcionalidad": "Análisis de eficiencia operacional",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 24,
+            "Prioridad": "media",
+            "Dependencias": "Modelado de datos"
+          }
+        ]
+      },
+      {
+        "name": "5. ESTRATEGIA DE IMPLEMENTACIÓN",
+        "rows": [
+          {
+            "Fase": "1. Levantamiento y análisis de requerimientos",
+            "Objetivo": "Identificar y documentar requerimientos funcionales y técnicos",
+            "Entregables": "Documento de requerimientos, matriz de trazabilidad",
+            "Duracion_semanas": 4,
+            "Dependencias": null
+          },
+          {
+            "Fase": "2. Diseño de arquitectura y seguridad",
+            "Objetivo": "Definir arquitectura, integración y controles de seguridad",
+            "Entregables": "Arquitectura de solución, plan de seguridad",
+            "Duracion_semanas": 3,
+            "Dependencias": "Fase 1"
+          },
+          {
+            "Fase": "3. Implementación de integración de datos",
+            "Objetivo": "Desarrollar pipelines de ingesta y homologación",
+            "Entregables": "Pipelines, scripts de homologación",
+            "Duracion_semanas": 6,
+            "Dependencias": "Fase 2"
+          },
+          {
+            "Fase": "4. Implementación de analítica operacional",
+            "Objetivo": "Desarrollar modelos, dashboards y alertas",
+            "Entregables": "Modelos de datos, dashboards, alertas",
+            "Duracion_semanas": 5,
+            "Dependencias": "Fase 3"
+          },
+          {
+            "Fase": "5. Implementación de seguridad y monitoreo",
+            "Objetivo": "Configurar identidades, auditoría y monitoreo",
+            "Entregables": "Controles de acceso, auditoría, monitoreo",
+            "Duracion_semanas": 3,
+            "Dependencias": "Fase 4"
+          },
+          {
+            "Fase": "6. Pruebas integrales y validación",
+            "Objetivo": "Realizar pruebas funcionales, de seguridad y rendimiento",
+            "Entregables": "Resultados de pruebas, reporte de validación",
+            "Duracion_semanas": 3,
+            "Dependencias": "Fase 5"
+          },
+          {
+            "Fase": "7. Puesta en producción y capacitación",
+            "Objetivo": "Despliegue, capacitación y transferencia",
+            "Entregables": "Sistema en producción, manuales, capacitación",
+            "Duracion_semanas": 2,
+            "Dependencias": "Fase 6"
+          }
+        ]
+      },
+      {
+        "name": "6. PLAN DE EQUIPO",
+        "rows": [
+          {
+            "Rol": "Líder de proyecto",
+            "Seniority": "lead",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 26,
+            "Justificacion": "Coordinación general y gestión de stakeholders"
+          },
+          {
+            "Rol": "Arquitecto de soluciones",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 20,
+            "Justificacion": "Diseño de arquitectura y seguridad"
+          },
+          {
+            "Rol": "Ingeniero de datos",
+            "Seniority": "senior",
+            "Cantidad": 2,
+            "Dedicacion": 1.0,
+            "Duracion_semanas": 18,
+            "Justificacion": "Desarrollo de pipelines y homologación"
+          },
+          {
+            "Rol": "Desarrollador backend",
+            "Seniority": "mid",
+            "Cantidad": 2,
+            "Dedicacion": 1.0,
+            "Duracion_semanas": 16,
+            "Justificacion": "Implementación de APIs y lógica de integración"
+          },
+          {
+            "Rol": "Especialista BI",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.8,
+            "Duracion_semanas": 12,
+            "Justificacion": "Desarrollo de dashboards y analítica"
+          },
+          {
+            "Rol": "Especialista en seguridad",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 10,
+            "Justificacion": "Configuración de controles de acceso y auditoría"
+          },
+          {
+            "Rol": "QA Tester",
+            "Seniority": "mid",
+            "Cantidad": 2,
+            "Dedicacion": 0.8,
+            "Duracion_semanas": 8,
+            "Justificacion": "Pruebas funcionales y de seguridad"
+          },
+          {
+            "Rol": "DevOps Engineer",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.7,
+            "Duracion_semanas": 14,
+            "Justificacion": "Automatización de despliegues y monitoreo"
+          },
+          {
+            "Rol": "Analista funcional",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.6,
+            "Duracion_semanas": 8,
+            "Justificacion": "Levantamiento y validación de requerimientos"
+          },
+          {
+            "Rol": "Soporte post-producción",
+            "Seniority": "junior",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 6,
+            "Justificacion": "Atención de incidencias y soporte inicial"
+          },
+          {
+            "Rol": "Scrum Master",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 20,
+            "Justificacion": "Facilitación de metodología ágil"
+          }
+        ]
+      },
+      {
+        "name": "7- Riesgos",
+        "rows": [
+          {
+            "ID": "R001",
+            "Titulo": "Integración compleja con sistemas EPM",
+            "Definicion_Riesgo": "Dificultad técnica en la integración con sistemas legados de EPM",
+            "Categoria": "tecnico",
+            "Probabilidad": 0.4,
+            "Impacto_Financiero": 30000000,
+            "Reserva_Proyecto": 12000000,
+            "Estrategia_Mitigacion": "Pruebas tempranas y validación con equipos EPM",
+            "Responsable": "Arquitecto de soluciones",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R002",
+            "Titulo": "Retrasos en homologación de datos",
+            "Definicion_Riesgo": "Demoras en la homologación de estructuras y códigos de datos",
+            "Categoria": "datos",
+            "Probabilidad": 0.3,
+            "Impacto_Financiero": 15000000,
+            "Reserva_Proyecto": 4500000,
+            "Estrategia_Mitigacion": "Definir reglas claras y validaciones automáticas",
+            "Responsable": "Ingeniero de datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R003",
+            "Titulo": "Incumplimiento de estándares de seguridad",
+            "Definicion_Riesgo": "Fallas en la implementación de controles de seguridad requeridos",
+            "Categoria": "seguridad",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 20000000,
+            "Reserva_Proyecto": 4000000,
+            "Estrategia_Mitigacion": "Revisión de arquitectura y auditorías periódicas",
+            "Responsable": "Especialista en seguridad",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R004",
+            "Titulo": "Sobrecostos por escalabilidad",
+            "Definicion_Riesgo": "Crecimiento inesperado en volumen de datos y usuarios",
+            "Categoria": "costos",
+            "Probabilidad": 0.25,
+            "Impacto_Financiero": 25000000,
+            "Reserva_Proyecto": 6250000,
+            "Estrategia_Mitigacion": "Monitoreo de uso y ajuste de recursos en Azure",
+            "Responsable": "Líder de proyecto",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R005",
+            "Titulo": "Fallas en monitoreo y alertas",
+            "Definicion_Riesgo": "No detección oportuna de incidentes operativos",
+            "Categoria": "operativo",
+            "Probabilidad": 0.15,
+            "Impacto_Financiero": 10000000,
+            "Reserva_Proyecto": 1500000,
+            "Estrategia_Mitigacion": "Pruebas exhaustivas de monitoreo y alertas",
+            "Responsable": "DevOps Engineer",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R006",
+            "Titulo": "Dependencia de proveedores Azure",
+            "Definicion_Riesgo": "Limitaciones por cambios en servicios o precios de Azure",
+            "Categoria": "proveedor",
+            "Probabilidad": 0.1,
+            "Impacto_Financiero": 12000000,
+            "Reserva_Proyecto": 1200000,
+            "Estrategia_Mitigacion": "Evaluar alternativas y negociar acuerdos",
+            "Responsable": "Líder de proyecto",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R007",
+            "Titulo": "Incumplimiento de cronograma",
+            "Definicion_Riesgo": "Retrasos en fases críticas del proyecto",
+            "Categoria": "cronograma",
+            "Probabilidad": 0.35,
+            "Impacto_Financiero": 18000000,
+            "Reserva_Proyecto": 6300000,
+            "Estrategia_Mitigacion": "Seguimiento semanal y gestión ágil de cambios",
+            "Responsable": "Scrum Master",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R008",
+            "Titulo": "Pérdida de datos",
+            "Definicion_Riesgo": "Fallas en almacenamiento o backup de datos críticos",
+            "Categoria": "datos",
+            "Probabilidad": 0.08,
+            "Impacto_Financiero": 25000000,
+            "Reserva_Proyecto": 2000000,
+            "Estrategia_Mitigacion": "Implementar backups automáticos y pruebas de recuperación",
+            "Responsable": "Ingeniero de datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R009",
+            "Titulo": "Fuga de información",
+            "Definicion_Riesgo": "Acceso no autorizado a datos sensibles",
+            "Categoria": "seguridad",
+            "Probabilidad": 0.12,
+            "Impacto_Financiero": 30000000,
+            "Reserva_Proyecto": 3600000,
+            "Estrategia_Mitigacion": "Cifrado y monitoreo de accesos",
+            "Responsable": "Especialista en seguridad",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          },
+          {
+            "ID": "R010",
+            "Titulo": "Incumplimiento de políticas corporativas",
+            "Definicion_Riesgo": "Desviaciones respecto a lineamientos de EPM",
+            "Categoria": "cumplimiento",
+            "Probabilidad": 0.18,
+            "Impacto_Financiero": 10000000,
+            "Reserva_Proyecto": 1800000,
+            "Estrategia_Mitigacion": "Revisión continua con áreas de cumplimiento",
+            "Responsable": "Líder de proyecto",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-04"
+          }
+        ]
+      }
+    ]
+  },
+  "recommendation_bundle": {
+    "recommended_pattern": {
+      "pattern_id": "data-lake-analytics",
+      "pattern_name": "Data Lake para Analítica",
+      "confidence": 0.88,
+      "rationale": "La solución requiere una plataforma escalable para integración y analítica operacional, con trazabilidad, observabilidad y cumplimiento de estándares de seguridad. El patrón 'Data Lake para Analítica' es el más alineado, ya que permite almacenamiento masivo, procesamiento batch y streaming, análisis avanzado, machine learning a escala y data governance, cubriendo los drivers técnicos y de negocio. Además, es el patrón predominante en las soluciones similares de EPM, como se evidencia en los resúmenes y referencias de los casos de Identidad Corporativa, Modelo Operativo Datalabs y Predicción de Fallas en Tuberías."
+    },
+    "similar_solutions": [
+      {
+        "solution_id": "sol-RN-CRC-0055_Identidad_Corporat-c1d9bc5d6b13731b",
+        "process_id": "RN-CRC-0055 Identidad Corporativa",
+        "score": 0.90124685,
+        "summary": "La solución para el proceso 'RN-CRC-0055 Identidad Corporativa' de EPM está orientada al fortalecimiento del monitoreo de la identidad corporativa a través de una arquitectura moderna y escalable. El sistema centraliza información proveniente de medios digitales, tradicionales y fuentes internas, permitiendo su ingesta estructurada en un entorno Lakehouse. Mediante procesos ETL orquestados con Azure Databricks Workflows, los datos son procesados y enriquecidos con capacidades de inteligencia artificial y procesamiento cognitivo, facilitando la identificación de riesgos, oportunidades y comportamientos relevantes para la organización. La arquitectura contempla componentes de integración multicanal, almacenamiento gobernado, módulos de análisis y visualización, todo bajo un modelo de fábrica de software que asegura la trazabilidad, gobernanza y seguridad de la información. Se prioriza la automatización y la escalabilidad, permitiendo adaptarse al crecimiento del volumen de datos y a nuevas fuentes de información. La solución se fundamenta en patrones de data lake analytics, pipelines ETL batch, servicios de AI/ML y una arquitectura en capas, asegurando flexibilidad y robustez para la operación y evolución del monitoreo de identidad corporativa en EPM."
+      },
+      {
+        "solution_id": "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59",
+        "process_id": "RN-TYD-0762 - Modelo Operativo Datalabs PODA Arboles",
+        "score": 0.8964858,
+        "summary": "La solución propuesta para el Modelo Operativo Datalabs PODA Árboles en EPM implementa una arquitectura DataOps moderna, orientada a la operación mensual de modelos predictivos para la gestión de vegetación. El núcleo de la solución es un Data Lakehouse en Databricks, estructurado por capas funcionales (Bronze, Silver, Gold y Geo), que permite la ingesta automatizada de archivos .csv y shapefiles, su procesamiento, enriquecimiento y posterior análisis. La generación de embeddings semánticos mediante Azure OpenAI potencia la calidad de los datos y habilita capacidades analíticas avanzadas. La gobernanza y trazabilidad de los datos están garantizadas por Unity Catalog, que controla el acceso a nivel de rol, tabla y columna, y asegura el cumplimiento de políticas internas y externas, además de la auditoría y administración de ambientes segregados (desarrollo, pruebas, producción). La orquestación de flujos y la ejecución de modelos se realiza en Databricks, siguiendo prácticas MLOps para asegurar estabilidad y trazabilidad. Los resultados y predicciones se exponen de manera visual y accesible a través de Power BI, facilitando la toma de decisiones basada en datos. La arquitectura es escalable, segura y permite la integración de nuevas fuentes y modelos, soportando la evolución futura del proceso de gestión de poda de árboles en EPM."
+      },
+      {
+        "solution_id": "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7",
+        "process_id": "EPM - RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+        "score": 0.89567167,
+        "summary": "La solución propuesta para el proceso 'Modelo de Predicción de Fallas en Tuberías de Alcantarillado' de EPM implementa una arquitectura moderna y escalable basada en Azure Data Lake Storage Gen2 como repositorio central de datos. Los datos operativos provenientes de fuentes Sigma y Oracle son integrados de forma automatizada mediante Data Factory, garantizando la disponibilidad y calidad de la información para el entrenamiento y evaluación de modelos de machine learning. El núcleo de la solución reside en un modelo predictivo de fallas, cuyo ciclo de vida es gestionado bajo el patrón Champion-Challenger, permitiendo la comparación automática de versiones, la promoción de modelos superiores y la trazabilidad completa de las decisiones y versiones. El sistema automatiza la generación de archivos con probabilidades de deterioro, los cuales son consumidos por las áreas de negocio a través de herramientas de BI como Esri y Power BI, facilitando la toma de decisiones y la programación de intervenciones. La arquitectura soporta la evolución futura hacia analítica avanzada, garantiza la auditabilidad y el rollback de modelos, y se ajusta a las necesidades operativas de EPM, asegurando confiabilidad, eficiencia y sostenibilidad en la gestión predictiva de la infraestructura de alcantarillado."
+      }
+    ],
+    "technical_recommendations": [
+      {
+        "layer": "data",
+        "recommendation": "Implementar un Data Lake centralizado en Azure para ingesta, almacenamiento y procesamiento de datos operacionales, soportando tanto batch como streaming. Utilizar capas funcionales (Bronze, Silver, Gold) para gobernanza y trazabilidad.",
+        "priority": "high",
+        "evidence_refs": [
+          "data-lake-analytics",
+          "sol-RN-CRC-0055_Identidad_Corporat-c1d9bc5d6b13731b",
+          "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59"
+        ]
+      },
+      {
+        "layer": "integration",
+        "recommendation": "Orquestar pipelines de datos con Azure Data Factory y Databricks Workflows, asegurando integración segura entre sistemas EPM y Data Lake. Incorporar mecanismos de monitoreo y logging para observabilidad.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-RN-CRC-0055_Identidad_Corporat-c1d9bc5d6b13731b",
+          "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59"
+        ]
+      },
+      {
+        "layer": "security",
+        "recommendation": "Aplicar estándares corporativos de seguridad, incluyendo control de acceso granular (rol, tabla, columna), auditoría, cifrado en tránsito y en reposo, y segregación de ambientes (desarrollo, pruebas, producción).",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59",
+          "sol-RN-CRC-0055_Identidad_Corporat-c1d9bc5d6b13731b"
+        ]
+      },
+      {
+        "layer": "app",
+        "recommendation": "Habilitar visualización y monitoreo en tiempo real mediante Power BI y dashboards personalizados, integrando resultados de pipelines y modelos analíticos.",
+        "priority": "medium",
+        "evidence_refs": [
+          "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59",
+          "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7"
+        ]
+      },
+      {
+        "layer": "effort",
+        "recommendation": "Priorizar automatización de procesos ETL y ML para reducir tiempos de respuesta operativa y facilitar la evolución futura de la plataforma.",
+        "priority": "medium",
+        "evidence_refs": [
+          "sol-RN-CRC-0055_Identidad_Corporat-c1d9bc5d6b13731b",
+          "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "question": "¿Qué herramientas específicas de monitoreo y observabilidad se requieren?",
+        "field": "integration",
+        "reason": "El requerimiento menciona observabilidad, pero no se especifican herramientas o métricas clave."
+      },
+      {
+        "question": "¿Cuáles son los volúmenes estimados de datos y la frecuencia de ingesta?",
+        "field": "data",
+        "reason": "No se detallan volúmenes ni frecuencia, lo cual afecta el dimensionamiento y la elección de componentes."
+      },
+      {
+        "question": "¿Qué mecanismos de autenticación y autorización corporativos deben integrarse?",
+        "field": "security",
+        "reason": "Se menciona cumplimiento de estándares de seguridad, pero no se especifican mecanismos (ej. Active Directory, OAuth, etc.)."
+      }
+    ]
+  },
+  "warnings": [],
+  "retrieval_confidence": 0.6746324378787879,
+  "search_query_used": "Plataforma de integracion de datos y analitica operacional Construir una solucion escalable para integracion y analitica con trazabilidad y observabilidad. servicios_publicos Reducir tiempos de respuesta operativa Mejorar continuidad del servicio Integracion segura entre sistemas Orquestacion de pipelines de datos Cumplir estandares corporativos de seguridad Sistemas corporativos EPM Data Lake",
+  "processes_analyzed": [
+    "RFI",
+    "RFP",
+    "oferta",
+    "Oferta",
+    "Insumo"
+  ]
+}

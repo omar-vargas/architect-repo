@@ -1,0 +1,77 @@
+[
+  {
+    "run_id": "run_case_a_raw_text",
+    "mode": "raw_text",
+    "request": {
+      "estimation_id": "EVAL-A-RAW-001",
+      "raw_text": "EPM requiere llevar a produccion un modelo analitico de prediccion de fallas en redes. Actualmente existe en notebooks exploratorios y se necesita una arquitectura gobernada con pipelines automatizados, controles de calidad de modelo, integracion con sistemas corporativos y trazabilidad de ejecuciones.",
+      "exclude_process_id": "REEMPLAZAR_PROCESS_ID_A",
+      "exclude_process_ids": [
+        "REEMPLAZAR_PROCESS_ID_A"
+      ]
+    }
+  },
+  {
+    "run_id": "run_case_b_json",
+    "mode": "json",
+    "request": {
+      "estimation_id": "EVAL-B-JSON-001",
+      "project_name": "Plataforma de integracion de datos y analitica operacional",
+      "client_name": "EPM",
+      "sector": "servicios_publicos",
+      "business_drivers": [
+        "Reducir tiempos de respuesta operativa",
+        "Mejorar continuidad del servicio"
+      ],
+      "technical_drivers": [
+        "Integracion segura entre sistemas",
+        "Orquestacion de pipelines de datos"
+      ],
+      "constraints": [
+        "Cumplir estandares corporativos de seguridad"
+      ],
+      "requirements_summary": "Construir una solucion escalable para integracion y analitica con trazabilidad y observabilidad.",
+      "existing_systems": [
+        "Sistemas corporativos EPM",
+        "Data Lake"
+      ],
+      "expected_scale": "Alta concurrencia y crecimiento incremental",
+      "exclude_process_id": "REEMPLAZAR_PROCESS_ID_B",
+      "exclude_process_ids": [
+        "REEMPLAZAR_PROCESS_ID_B"
+      ]
+    }
+  },
+  {
+    "run_id": "run_case_c_json",
+    "mode": "json",
+    "request": {
+      "estimation_id": "EVAL-C-JSON-001",
+      "project_name": "Modernizacion de pipeline ML productivo",
+      "client_name": "EPM",
+      "sector": "servicios_publicos",
+      "business_drivers": [
+        "Optimizar mantenimiento preventivo",
+        "Reducir costos de operacion"
+      ],
+      "technical_drivers": [
+        "Automatizar entrenamiento y scoring",
+        "Versionar modelos y experimentos"
+      ],
+      "constraints": [
+        "Integracion obligatoria con sistemas corporativos",
+        "Documentacion tecnica obligatoria"
+      ],
+      "requirements_summary": "Implementar arquitectura productiva para ML con reentrenamiento periodico y gobierno de modelos.",
+      "existing_systems": [
+        "Notebooks experimentales",
+        "Data Lake corporativo"
+      ],
+      "expected_scale": "Ejecucion periodica bajo demanda",
+      "exclude_process_id": "REEMPLAZAR_PROCESS_ID_C",
+      "exclude_process_ids": [
+        "REEMPLAZAR_PROCESS_ID_C"
+      ]
+    }
+  }
+]

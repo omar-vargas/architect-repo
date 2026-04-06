@@ -1,0 +1,1230 @@
+{
+  "estimation_id": "EPM-ML-ALCANTARILLADO-2026",
+  "solution_profile": {
+    "project_type": "ai_ml_solution",
+    "complexity_level": "high",
+    "pattern_id": null,
+    "architecture_patterns": [
+      {
+        "pattern_name": "Batch ML Pipeline on Managed Cloud",
+        "description": "Automated, auditable, and secure ML pipeline using managed Azure services for periodic/batch execution, model retraining, and integration with corporate Data Lake.",
+        "rationale": "Mandated use of managed Azure services, batch (not real-time) execution, strict security (private endpoints, RBAC), versioning of models and code, and integration with existing data lake and corporate systems."
+      },
+      {
+        "pattern_name": "Medallion Data Lakehouse",
+        "description": "Data Lake storage with Bronze/Silver/Gold layers for raw, refined, and consumable data, supporting traceability and data governance.",
+        "rationale": "Corporate requirement for Medallion pattern, separation of data layers, and traceability of model outputs."
+      }
+    ],
+    "technology_stack": {
+      "frontend": [],
+      "backend": [
+        "Azure ML Pipelines",
+        "Python",
+        "PySpark",
+        "Azure Functions"
+      ],
+      "database": [
+        "Azure Data Lake Storage Gen2",
+        "Azure SQL Database"
+      ],
+      "infrastructure": [
+        "Azure Machine Learning",
+        "Azure Key Vault",
+        "Azure Storage Account",
+        "Azure DevOps",
+        "Azure Virtual Network",
+        "Azure Monitor"
+      ],
+      "integration": [
+        "Azure Data Factory",
+        "Private Endpoints",
+        "Azure Logic Apps"
+      ],
+      "devops": [
+        "Azure DevOps",
+        "MLflow",
+        "Git"
+      ]
+    },
+    "solution_summary": "Despliegue productivo de un modelo de machine learning para predicción de fallas en redes de alcantarillado de EPM, migrando notebooks experimentales a pipelines automatizados en Azure ML, integrando con Data Lake corporativo, versionando modelos y código, y generando datasets consolidados para consumo de sistemas corporativos.",
+    "key_differentiators": [
+      "Uso exclusivo de servicios administrados de Azure",
+      "Automatización completa de pipelines de entrenamiento y scoring",
+      "Integración segura con Data Lake y sistemas corporativos vía red privada",
+      "Versionamiento de modelos y experimentos con MLflow y Azure DevOps",
+      "Cumplimiento de patrón Medallion para almacenamiento y trazabilidad",
+      "Gobernanza de identidad y acceso con Azure Entra ID y RBAC"
+    ],
+    "technical_challenges": [
+      "Migración de notebooks experimentales a pipelines productivos",
+      "Automatización de reentrenamiento y scoring batch",
+      "Integración segura y privada con Data Lake y sistemas EPM",
+      "Gestión de versiones de modelos y código",
+      "Validación y monitoreo de métricas de desempeño del modelo",
+      "Cumplimiento de estándares corporativos y normativos"
+    ],
+    "compliance_requirements": [
+      "Uso de servicios administrados Azure",
+      "Aislamiento de red mediante Private Endpoints",
+      "Gobernanza de acceso con Azure Entra ID y RBAC",
+      "Gestión segura de secretos con Azure Key Vault",
+      "Documentación técnica y operativa obligatoria",
+      "Pruebas unitarias y calidad de código",
+      "Trazabilidad y versionamiento de modelos y datos"
+    ],
+    "scalability_considerations": "La solución está diseñada para procesamiento batch semestral o bajo demanda, con escalabilidad horizontal en pipelines de Azure ML y almacenamiento en Data Lake. El uso de servicios administrados permite ajustar recursos según la demanda de entrenamiento y scoring, optimizando costos y tiempos de ejecución.",
+    "gaps": [
+      {
+        "question": "¿Cuál es el patrón arquitectónico corporativo preferido por EPM para soluciones ML productivas?",
+        "field": "pattern_id",
+        "reason": "No se especifica un patrón arquitectónico formalmente recomendado en los priors ni en la evidencia."
+      },
+      {
+        "question": "¿Qué sistemas corporativos específicos requieren integración directa con los resultados del modelo?",
+        "field": "integration",
+        "reason": "No se detallan los sistemas destino para la integración de resultados, solo se menciona integración corporativa general."
+      }
+    ]
+  },
+  "confidence_scores": {
+    "solution_profile": 0.85
+  },
+  "curated_context": [
+    {
+      "process_id": "EPM - RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+      "doc_id": "EPM - ModeloCondiciónTuberias-Propuesta - V2",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 6,
+      "score": 0.9154363,
+      "content": "falla de cada tramo de tubería. Finalmente, los resultados se almacenan en la capa Gold del Data Lake , listos para ser consumidos por herramientas de inteligencia de negocio o sistemas de planificación de mantenimiento, cerrando así un ciclo completo de analítica predictiva, automatizado, auditable y seguro. Restricciones de Arquitectura Estas condiciones son mandatorias por alineamiento corporativo, normativas técnicas o decisiones de diseño. No pueden ser modificadas sin invalidar el diseño actual: Uso exclusivo de servicios administrados de Azure: La arquitectura debe implementarse únicamente sobre servicios nativos y administrados de la nube Azure, en concordancia con las políticas corporativas de EPM. No se permite el uso de componentes de infraestructura autogestionados ni de servicios externos para cómputo, almacenamiento o monitoreo. Ejecución en red privada y sin exposición pública: Todos los componentes deben operar dentro de la Virtual Network corporativa , con acceso restringido mediante Private Endpoints y resolución interna a través de Private DNS . Se prohíbe expresamente la habilitación de endpoints públicos, túneles directos o accesos anónimos al Data Lake o a Databricks. Gestión centralizada de identidad y secretos: La autenticación debe realizarse exclusivamente mediante Azure Entra ID (antes Azure Active Directory) , utilizando Managed Identity para los servicios y Azure Key Vault como único repositorio de credenciales y secretos. No se permite almacenar credenciales dentro de notebooks, scripts o configuraciones de job. Frecuencia fija de operación semestral: Los procesos de entrenamiento y scoring deben ejecutarse con una frecuencia de seis meses , salvo modificación aprobada formalmente por el gobierno de analítica corporativo. Cualquier cambio de periodicidad requiere ajuste de los cron jobs y revisión de capacidad en Databricks y ADLS. Modelo único activo por dominio (Modelo de Condición de Tuberías) : En cada dominio de análisis (por ejemplo, tuberías de alcantarillado) solo puede existir un modelo Champion vigente en producción . La promoción o reemplazo del modelo debe realizarse mediante el mecanismo automatizado Champion –Challenger; no se permite la sustitución manual de artefactos. Gobierno de datos y estructura del Data Lake inalterable: La solución debe respetar la estructura de capas (Bronze, Silver, Gold ) y la política de versionamiento establecida. No se autoriza modificar rutas, contenedores o convenciones de nomenclatura sin aprobación del área de gobierno de datos. Compatibilidad con lineamientos de seguridad y cumplimiento: La arquitectura debe cumplir con las políticas de seguridad de la información, confidencialidad y gestión de activos digitales definidas por EPM, así como con los estándares de cifrado, auditoría y trazabilidad requeridos por la corporación. Propuesta de Servicios Contrato de Fábrica de Software Contrato EPM CW287481 Grupo 2: Disruptivas 13 de 21 Sin componentes de ingesta o visualización incluidos: La solución no contempla la construcción de procesos de ingesta ni la capa de presentación de resultados. Los datos son recibidos ya disponibles en ADLS, y las predicciones se entregan igualmente en el Data Lake para su posterior consumo por sistemas externos. Versionamiento obligatorio de código y modelos: Todo notebook, script y artefacto de modelo debe estar versionado en Azure DevOps, asociado a su commit y ciclo de despliegue. No se permiten ejecuciones de código no registrado ni la manipulación directa de artefactos en el Data Lake. Monitoreo y observabilidad bajo herramientas corporativas: La operación debe integrarse con Azure Monitor, Application Insights y Cost Management como fuentes oficiales de observabilidad. No se admite el uso de soluciones externas o paralelas de monitoreo no validadas por el área de Tecnología. Unity Catalog: La presente solución no incorpora Unity Catalog (UC) dentro de su arquitectura, dado que el gobierno de datos y los permisos de "
+    },
+    {
+      "process_id": "RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+      "doc_id": "EPM - ModeloCondiciónTuberias-PropuestaComercial-V1",
+      "doc_name": "unknown",
+      "doc_type": "arquitectura_solucion",
+      "chunk_index": 4,
+      "score": 0.9042132,
+      "content": "esta fase: Rediseño, reparametrización o sustitución del modelo actual. Desarrollo o integración de procesos de ingesta de datos fuente (la carga hacia ADLS es responsabilidad de mecanismos externos). Construcción de la capa de consumo analítico o visualización (Power BI, dashboards u otros frontend). Implementación de microservicios o APIs expuestas para consumo directo de resultados. Modelos predictivos adicionales o alternativos (árboles, redes neuronales, ensambles). Incorporación de un motor de streaming o predicción en tiempo real; el proceso actual es batch semestral. Integraciones con sistemas de gestión de activos, mantenimiento o ERP corporativo. Migraciones históricas masivas de datos previos al punto de partida del modelo. Instrumentación avanzada de Data Quality Monitoring y observabilidad en línea (solo métricas operativas básicas). Multi-cloud o despliegues fuera de Azure, manteniendo la alineación con la estrategia tecnológica de EPM. Extensión del modelo a otros dominios Alcance Real del Proyecto El proyecto no parte de un desarrollo de modelo nuevo, sino de la migración y modernización del modelo predictivo ya existente en la infraestructura on-premise. El objetivo principal es trasladar dicho modelo al entorno de Azure Databricks y Azure Data Lake, garantizando escalabilidad, automatización y gobernanza bajo prácticas MLOps corporativas. Durante la migración se realizarán ajustes y recalibraciones en las variables de entrada, incorporando procesos formales de entrenamiento, evaluación y promoción que actualmente no están implementados en el entorno local. La propuesta, por tanto, no busca redefinir el modelo estadístico de base, sino dotarlo de un flujo completo de operación en la nube: control de versiones, trazabilidad, ejecución programada y registro de métricas bajo una arquitectura segura y auditable. Con esta transición, el modelo actual mantiene su lógica matemática y conocimiento histórico, pero adquiere capacidad operativa, reproducibilidad y sustentabilidad técnica dentro del ecosistema analítico de EPM. Decisiones de Arquitectura ADR-01 — Migrar modelo existente en lugar de rediseñar Decisión. Preservar el modelo actual en on-premise y migrarlo a Azure Databricks, sin rediseño ni cambio de algoritmo. Contexto. El modelo vigente cumple con la precisión esperada y su valor está comprobado; la brecha está en la ausencia de automatización, versionamiento y gobierno. Alternativas. Rediseñar el modelo con técnicas más complejas (árboles, redes neuronales) o construirlo desde cero. Consecuencias. Se prioriza el traslado y estabilización del flujo actual, acelerando la puesta en producción y reduciendo riesgo de pérdida de conocimiento histórico. ADR-02 — Sin capa de ingesta dentro de la solución Decisión. Excluir los procesos de ingesta del alcance del proyecto. Contexto. Los datos ya se disponibilizan en el Azure Data Lake (ADLS) mediante mecanismos corporativos externos. Alternativas. Incorporar pipelines ETL o Data Factory para ingesta directa desde las fuentes. Consecuencias. Menor complejidad y mantenimiento; se garantiza interoperabilidad con procesos ya establecidos y se evita duplicar funciones de integración. ADR-03 — Ejecución semestral y automatizada del modelo Decisión. Establecer una frecuencia fija de ejecución semestral para entrenamiento y scoring. Contexto. Los datos operativos se actualizan semestralmente, lo que hace innecesaria una cadencia mayor. Alternativas. Programación trimestral o bajo demanda. Consecuencias. Se optimiza el costo de cómputo y se mantiene consistencia con el ciclo de inspección real, permitiendo evaluación controlada del desempeño. ADR-04 — Uso de Databricks Jobs en lugar de pipelines externos Decisión. Utilizar Databricks Jobs como mecanismo de orquestación principal. Contexto. La solución opera enteramente dentro del ecosistema Databricks y no requiere integración con Azure Data Factory ni Logic Apps. Alternativas. Implementar un orquestador externo (ADF, Synap"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "Aguas_Nacionales_Propuesta_v6",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 6,
+      "score": 0.9010958,
+      "content": "del modelo) del ciclo operativo (optimización diaria), de modo que ajustes de modelo no interrumpen la operación. El uso de servicios administrados reduce complejidad técnica y evita dependencias de infraestructura propia. Los pipelines y endpoints ML están desacoplados de la lógica del listener, lo que facilita evolución gradual sin cambios amplios en el código. Costo y eficiencia operacional: El modelo “pago por uso” en Azure ML permite asignar cómputo intensivo sólo durante entrenamiento, evitando sobre aprovisionamiento. El almacenamiento en ADLS mantiene costos bajos, optimizado para históricos largos. Al no gestionar infraestructura manual, la operación resulta más predecible, y la plataforma mantiene un TCO adecuado frente a soluciones de entrenamiento/serving persistente. Supuestos de Arquitectura — POE Estas condiciones se asumen válidas al momento del diseño y están sujetas a revisión si cambian las decisiones corporativas, técnicas o el contexto operativo. Los sistemas OT (SGE Schneider y DCS ABB) entregan archivos con variables/estados a un contenedor del Data Lake (ADLS Gen2) bajo el esquema acordado (nomenclatura, particionado por fecha/hora y planta). La frecuencia de llegada es suficiente para soportar la ventana operativa de optimización (minutos u horas, según proceso); no se exige “tiempo real duro”. El formato de intercambio es tabular o semi-estructurado (CSV/Parquet/JSON) con reloj sincronizado; la zona Bronze no se altera y conserva lo recibido tal cual. El reentrenamiento no es continuo; se ejecuta por calendario o por umbral de cambio en datos (semanal/mensual, según acuerdo). La inferencia/optimización se dispara por evento de llegada de datos válidos; si no hay datos nuevos, no se ejecuta. Los datasets, experimentos y modelos se versionan en Azure ML; toda recomendación queda asociada a una versión identificable. El acceso a ADLS y a los endpoints de ML ocurre exclusivamente por Private Endpoint y DNS privado dentro de la VNet; no hay exposición pública. La autenticación y autorización se realizan con Azure Entra ID (RBAC); los secretos y credenciales residen en Key Vault. Los roles de entrenamiento, inferencia y consumo se separan con principio de mínimo privilegio. El Listener es la única pieza que orquesta la ejecución ante nuevas cargas; incorpora reintentos y manejo de errores transitorios. La observabilidad (métricas, logs y trazas) se centraliza en Azure Monitor / Application Insights con correlation-id extremo a extremo. Los resultados de optimización se publican en capa Gold y son consumidos por tableros; la aplicación de consignas en planta queda fuera del alcance del sistema (responsabilidad del Operador). Se adopta patrón Medallion (Bronze/Silver/Gold); Silver implica reglas de calidad mínimas (tipos, rangos, unidades) acordadas con OT. Cualquier cambio de esquema se gestiona con versionado y compatibilidad hacia atrás en Silver/Gold. La retención en Bronze y Silver cubre el horizonte necesario para reentrenamiento y auditoría; Gold conserva resultados y KPIs según política corporativa. Entornos y despliegue Existen Dev, QA y Prod con separación de recursos y datos; las promociones siguen pipeline controlado. Los SKUs de cómputo (Functions/ML) podrán variar por ambiente; en Prod se dimensiona para la ventana operativa definida. No se exige alta disponibilidad activa-activa multi-región; DR se basa en capacidades estándar de los servicios y en reprocesamiento desde el Lake (RPO/RTO corporativos). Límites del alcance No se incluyen copilotos conversacionales ni aplicaciones móviles; el consumo es vía tableros/servicios internos. No se modela la conectividad industrial (PLC, SCADA, gateways); se asume operativo el mecanismo corporativo que deposita los archivos en el Lake. No se contempla optimización en tiempo real sub-segundo ni control directo de actuadores; la POE recomienda, el Operador decide. Restricciones de Arquitectura Las restricciones definen los elementos no negociables del dise"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "Aguas_Nacionales_Propuesta_v5",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 6,
+      "score": 0.8984998,
+      "content": "→ Cloud previamente habilitado. Aislamiento de datos mediante Private Endpoint: El Data Lake y los endpoints de Machine Learning deben consumirse exclusivamente a través de red privada; no se permite acceso público o exposición por Internet, ni siquiera con controles adicionales. Gobernanza de identidad con Azure Entra ID: El control de acceso se basa en RBAC; no se aceptan mecanismos externos o identidad embebida (credenciales en código). La autenticación por servicio debe utilizar identidades administradas. Patrón de datos Medallion obligatorio: El almacenamiento debe mantener separación Bronze/Silver/Gold, garantizando trazabilidad y evitando escenarios donde el modelo lea datos sin curado mínimo. No se permite cómputo persistente para inferencia: La optimización se ejecuta bajo modalidad serverless o on-demand; no se justifican clústeres dedicados o persistentes corriendo 24/7. Separación de dominios OT–Cloud: La plataforma no interactúa directamente con actuadores ni PLC; la ejecución física en planta sigue bajo responsabilidad de OT. La POE solo recomienda, no controla. Versionamiento obligatorio de modelos y datasets: Todo modelo desplegado debe tener metadatos de entrenamiento, dataset de origen y artefactos asociados registrados en Azure ML; no se permiten “modelos huérfanos”. Sin exposición directa del Lake a usuarios finales: El acceso humano es indirecto vía tableros o servicios; no se habilita exploración de ficheros en bruto ni accesos directos a capas internas (Bronze/Silver). Entornos separados (Dev/QA/Prod): Cada entorno debe tener recursos independientes y pipelines controlados; no se permite un solo ambiente con banderas lógicas o configuraciones compartidas. Metodología para el diseño e implementación de los modelos analíticos La metodología propuesta por Global MVM para el diseño e implementación de los modelos analíticos de segmentación y microsegmentación está orientada a asegurar que el desarrollo técnico responda efectivamente a las necesidades del negocio de AGUAS NACIONALES y que los resultados sean escalables, trazables y sostenibles en el tiempo.El enfoque metodológico combina principios del ciclo CRISP-DM (Cross Industry Standard Process for Data Mining) con prácticas ágiles de experimentación, aprendizaje iterativo y validación de valor, permitiendo evolucionar los modelos desde su concepción hasta su despliegue productivo. Ver figura 5. Principios del Marco de Trabajo El marco de trabajo se fundamenta en tres principios esenciales: Lenguaje común y visión compartida: asegurar que los equipos técnicos y de negocio de Aguas Nacionales y Global MVM comprendan y utilicen el mismo marco conceptual para la definición de variables, segmentos y criterios de éxito. Desarrollo iterativo y basado en evidencia: aplicar ciclos de experimentación controlada (“experimentos con sentido y valor”) que permitan aprender y ajustar los modelos antes de escalar. Valor tangible para el negocio: garantizar que cada iteración entregue mejoras medibles en la gestión de cartera, recuperación e inteligencia comercial. Etapas del Marco Metodológico El proceso se desarrolla a través de cinco etapas iterativas que articulan la comprensión del negocio, la analítica y la generación de valor: Etapa 1. Descubrimiento y Refinamiento del Caso Refinamiento del problema de negocio y sus variables críticas. Análisis de la disponibilidad, calidad y estructura de los datos. Validación inicial con los equipos de Aguas Nacionales para definir el alcance, hipótesis analíticas y métricas de éxito. Refinamiento del caso analítico y definición del backlog técnico-funcional. Resultado: caso analítico validado, fuentes priorizadas y criterios de evaluación definidos. Etapa 2. Priorización y Definición de Características del Modelo Trabajo conjunto con los equipos de Aguas Nacionales para priorizar las variables y características operativas más relevantes para el modelo Definición de los indicadores de desempeño operativo. Construcción del plan "
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "Aguas_Nacionales_Propuesta_v4",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 6,
+      "score": 0.89452255,
+      "content": "El Data Lake y los endpoints de Machine Learning deben consumirse exclusivamente a través de red privada; no se permite acceso público o exposición por Internet, ni siquiera con controles adicionales. Gobernanza de identidad con Azure Entra ID: El control de acceso se basa en RBAC; no se aceptan mecanismos externos o identidad embebida (credenciales en código). La autenticación por servicio debe utilizar identidades administradas. Patrón de datos Medallion obligatorio: El almacenamiento debe mantener separación Bronze/Silver/Gold, garantizando trazabilidad y evitando escenarios donde el modelo lea datos sin curado mínimo. No se permite cómputo persistente para inferencia: La optimización se ejecuta bajo modalidad serverless o on-demand; no se justifican clústeres dedicados o persistentes corriendo 24/7. Separación de dominios OT–Cloud: La plataforma no interactúa directamente con actuadores ni PLC; la ejecución física en planta sigue bajo responsabilidad de OT. La POE solo recomienda, no controla. Versionamiento obligatorio de modelos y datasets: Todo modelo desplegado debe tener metadatos de entrenamiento, dataset de origen y artefactos asociados registrados en Azure ML; no se permiten “modelos huérfanos”. Sin exposición directa del Lake a usuarios finales: El acceso humano es indirecto vía tableros o servicios; no se habilita exploración de ficheros en bruto ni accesos directos a capas internas (Bronze/Silver). Entornos separados (Dev/QA/Prod): Cada entorno debe tener recursos independientes y pipelines controlados; no se permite un solo ambiente con banderas lógicas o configuraciones compartidas. Metodología para el diseño e implementación de los modelos analíticos La metodología propuesta por Global MVM para el diseño e implementación de los modelos analíticos de segmentación y microsegmentación está orientada a asegurar que el desarrollo técnico responda efectivamente a las necesidades del negocio de AGUAS NACIONALES y que los resultados sean escalables, trazables y sostenibles en el tiempo.El enfoque metodológico combina principios del ciclo CRISP-DM (Cross Industry Standard Process for Data Mining) con prácticas ágiles de experimentación, aprendizaje iterativo y validación de valor, permitiendo evolucionar los modelos desde su concepción hasta su despliegue productivo. Ver figura 5. Principios del Marco de Trabajo El marco de trabajo se fundamenta en tres principios esenciales: Lenguaje común y visión compartida: asegurar que los equipos técnicos y de negocio de Aguas Nacionales y Global MVM comprendan y utilicen el mismo marco conceptual para la definición de variables, segmentos y criterios de éxito. Desarrollo iterativo y basado en evidencia: aplicar ciclos de experimentación controlada (“experimentos con sentido y valor”) que permitan aprender y ajustar los modelos antes de escalar. Valor tangible para el negocio: garantizar que cada iteración entregue mejoras medibles en la gestión de cartera, recuperación e inteligencia comercial. Etapas del Marco Metodológico El proceso se desarrolla a través de cinco etapas iterativas que articulan la comprensión del negocio, la analítica y la generación de valor: Etapa 1. Descubrimiento y Refinamiento del Caso Refinamiento del problema de negocio y sus variables críticas. Análisis de la disponibilidad, calidad y estructura de los datos. Validación inicial con los equipos de Aguas Nacionales para definir el alcance, hipótesis analíticas y métricas de éxito. Refinamiento del caso analítico y definición del backlog técnico-funcional. Resultado: caso analítico validado, fuentes priorizadas y criterios de evaluación definidos. Etapa 2. Priorización y Definición de Características del Modelo Trabajo conjunto con los equipos de Aguas Nacionales para priorizar las variables y características operativas más relevantes para el modelo Definición de los indicadores de desempeño operativo. Construcción del plan de desarrollo y experimentación. Resultado: conjunto de variables priorizadas y "
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "MT-GTI-0302 - Cotizacion Operacion",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 0,
+      "score": 0.8861766,
+      "content": "Contrato de Fábrica de Software Contrato EPM CW 287481: Disruotivas Necesidad del Negocio El proceso actual de facturación de servicios a filiales presenta altos niveles de manualidad y dispersión de la información, lo que impacta en tiempos de respuesta, costos operativos y riesgo de errores. Actualmente, la captura y consolidación de datos (actas, precios, consumos) se realiza en Excel y documentos offline, lo que implica reprocesos, duplicidad y falta de trazabilidad. Adicionalmente, se emplean RPA para obtener información, un mecanismo frágil ante cambios en formatos y reglas de negocio. Esto genera: Altos tiempos de procesamiento y baja escalabilidad. Demoras en la generación y aprobación de prefacturas. Falta de integración con sistemas corporativos y directorio activo, lo que ocasiona inconsistencias y validaciones manuales. Ausencia de analítica avanzada y predicción de consumos, lo que limita la toma de decisiones estratégicas. La necesidad del negocio es contar con una solución centralizada, escalable y segura, que permita: Eliminar la dependencia de Excel y RPA mediante formularios y conectores nativos. Automatizar la generación y validación de prefacturas. Integrarse con sistemas corporativos (AD, Ariba, Neón) para garantizar datos confiables. Incorporar analítica avanzada e IA responsable para forecast, detección de anomalías y consultas inteligentes. Con esta implementación se espera: Reducción de los tiempos del proceso en un 50%–70%. Disminución significativa de errores manuales. Optimización del costo operativo mediante eliminación de RPA y consolidación de sistemas. Disponibilidad de información en tiempo real para decisiones tácticas y estratégicas. 1. Resumen Se propone una solución cloud-native en Microsoft Azure para centralizar y optimizar la captura, procesamiento y control de la prefacturación de servicios a filiales. La capa de experiencia será Power Apps (Power Platform) para captura y revisión; las APIs CRUD serán expuestas por App Service (API REST) y publicadas mediante Azure API Management (APIM) y NetScaler (requisito de publicación corporativa). Procesos event-driven y workers se implementan con Azure Functions y Service Bus. Los datos transaccionales quedan en Azure SQL Database; la analítica y ML/forecast/detección de anomalías se gestionan en Azure Databricks con Data Lake Gen2 (patrón medallion Bronze/Silver/Gold). Se elimina el uso de RPA desde la etapa inicial, sustituyéndolo por formularios y conectores nativos. Se incorporan garantías de seguridad, gobierno y prácticas de IA responsable (guardrails). 2. Objetivos y alcance Objetivos Centralizar la captura de actas, servicios, precios y consumos en un único sistema (Power Apps). Suprimir la dependencia de Excel y RPA desde el inicio del proyecto. Automáticamente generar prefacturas con trazabilidad y control de aprobaciones. Habilitar analítica avanzada y capacidades de IA (forecast, anomalías, copiloto Q&A) con gobernanza. Garantizar seguridad, auditoría y cumplimiento de políticas corporativas. Alcance (por fases) Fase 1 (MVP): Power Apps (captura + revisión), API REST en App Service (CRUD), APIM + NetScaler, Azure SQL, Service Bus + Azure Functions para workflows, Data Lake básico, eliminación de RPA. Fase 2: Ingesta directa desde sistemas (Ariba/Neón, AD), pipelines Databricks, modelos de forecast y detección de anomalías, Power BI con RLS. Fase 3: Copiloto IA (Azure OpenAI) con grounding al Data Lake, optimizaciones, retiro total de mecanismos manuales heredados. 3. Principios de diseño API-first: todas las integraciones consumen APIs documentadas (OpenAPI). Arquitectura híbrida: App Service para API CRUD estable; Functions para procesamiento event-driven. Data-first / medallion: Bronze/Silver/Gold en Data Lake con linaje y gobernanza (Unity Catalog / Purview). Seguridad y control: NetScaler + APIM en perímetro, Entra ID para identidad y RBAC, Key Vault para secretos. IA responsable: grounding, filtros de contenido, human-in-the-loo"
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "AguasNacionales - Eficiencia-4RI",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 4,
+      "score": 0.8859314,
+      "content": "datos. Establecer una línea base energética dinámica y verificable. Optimizar la programación de bombeo considerando demanda, variabilidad y confiabilidad hidráulica. Alinear la operación con los principios de eficiencia energética (ISO 50001) y con la estrategia de sostenibilidad corporativa. Propuesta de Servicios Contrato de Fábrica de Software 11 de 32 En la tabla 1, se muestra los elementos del modelo propuesto para la segmentación y microsegmentación, que combina enfoques no supervisados y supervisados de aprendizaje automático. Tipo de Modelo Algoritmos Propósito No supervisados K-Means / HDBSCAN Descubrir patrones naturales y generar etiquetas iniciales Supervisados Árboles de decisión, Random Forest, XGBoost Clasificar eficiencia o escenario operativo Reentrenamiento Validación periódica + feedback Actualizar etiquetas y mejorar precisión Canvas analítico eficiencia energética – optimización bombeo (Tarea IA) El presente canvas sintetiza la estructura de la tarea analítica desarrollada por Global MVM para la optimización energética del bombeo en la Planta de Tratamiento de Agua Aguas Claras (Aguas Nacionales). El propósito del modelo es reducir el consumo energético específico ( kWh/m³) mediante el uso de modelos de regresión supervisada y algoritmos heurísticos de optimización, que recomienden la combinación óptima de bombas y consignas de variadores de frecuencia (VFD) en función de las condiciones de operación del sistema. El canvas articula los componentes técnicos y de negocio que sustentan la solución analítica, asegurando trazabilidad, comprensión compartida y mejora continua, conforme al marco ISO 50001. (Ver figura 2). Tarea analítica Corresponde al desarrollo de un modelo de inteligencia artificial aplicado a la eficiencia energética del bombeo de entrada, que combina: Modelos predictivos (Regresión Supervisada) (Regresión Lineal Múltiple y Random Forest Regressor), para estimar el consumo energético específico (kWh/m³) según caudal, carga y condiciones operativas. Modelos prescriptivos (Heurísticos de Optimización) (Algoritmos Genéticos), para identificar las combinaciones óptimas de bombas y consignas de VFD que minimicen el consumo de energía y las penalizaciones por demanda máxima. El modelo opera bajo condiciones variables del influente, considerando la disponibilidad de equipos, las restricciones hidráulicas y los límites de frecuencia de operación de los motores. Juicios y preguntas de negocio ¿Cómo determinar la combinación óptima de bombas y consignas de velocidad (VFD) para distintos rangos de caudal y alturas dinámicas, de modo que se reduzca el kWh/m³ y las penalizaciones por demanda máxima, garantizando al mismo tiempo la continuidad hidrá ulica, la confiabilidad operativa y el cumplimiento de las metas de eficiencia energética? Acción Ingesta y depuración de datos : Ingesta, limpieza y sincronización de los registros provenientes del DCS ABB (tags de proceso y estado) y del SGE Schneider (variables energéticas). Cálculo de indicadores energéticos base : kWh/m³, kvarh/m³, factor de carga, factor de potencia, utilización (%), horas a carga parcial, número de arranques. Modelado predictivo : Entrenamiento de modelos de regresión supervisada para predecir el consumo energético en función del caudal, Hz del VFD y combinación de bombas activas. Optimización : Ejecución de simulaciones what -if mediante algoritmos genéticos o programación lineal, identificando la configuración que minimiza el consumo energético y las penalizaciones tarifarias. Propuesta de Servicios Contrato de Fábrica de Software 12 de 32 Validación experta : Verificación de resultados y recomendaciones junto con los especialistas de proceso y mantenimiento, garantizando coherencia con la operación real. Resultado Consolidación de una base analítica validada y un conjunto de escenarios de bombeo optimizados, respaldados por métricas de desempeño energético, operativo y financiero. El modelo genera: Tablas de combinaciones óptimas de "
+    },
+    {
+      "process_id": "Oferta",
+      "doc_id": "MT-GTI-0302 - Facturacion Filiales",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 9,
+      "score": 0.8807088,
+      "content": "corporativos y eventualmente enviada a los procesos contables o de facturación definitivos. Este flujo garantiza que cada filial tenga responsabilidad directa sobre la revisión de sus consumos y costos , que los ajustes queden debidamente documentados, y que la organización cuente con una prefactura aprobada y trazable antes de cualquier consolidación global. Costos Solución Propuesta de Servicios Contrato de Fábrica de Software Contrato EPM CW287481 Grupo 2: Disruptivas 17 de 19 La estimación presentada corresponde a la versión optimizada del entorno EPM – Prefactura V2, que consolida los servicios esenciales para la ejecución de la solución en Azure. En este escenario se consideran los entornos Dev, Staging y Producción, con comp onentes base como App Service para la API Orquestadora y el Worker, Blob Storage para los archivos de consumo y salida, y una capa de mensajería orientada a eventos. El costo mensual estimado asciende a USD 223.87 , reflejando una configuración liviana pero completa para ambientes de desarrollo y validación funcional. En esta versión se muestran tanto Azure Service Bus como Azure Storage Queue con el propósito de contrastar su impacto en costo y alcance arquitectónico. Aunque Queue parece más económica en la comparación directa, su uso implica desplegar una instancia por cada ambiente (Dev, QA, Prod), lo que incrementa el costo operativo total y complica la administración. Por el contrario, Azure Service Bus es una plataforma de mensajería transversal, diseñada para operar de forma centralizada y segura en todos los entornos, permitiendo escalabilidad, resiliencia y gobierno unificado de los flujos. Por ello, se recomienda adoptarlo como componente estándar de integración para toda la solución. Esta estimación no incluye los costos asociados a Power Platform (Power Apps y Dataverse) ni a Office 365 para notificaciones, los cuales se gestionan mediante licenciamientos distintos a la suscripción de Azure. En conjunto, este modelo refleja una arquitectura más sostenible y eficiente , tanto en costo como en operación, privilegiando la reutilización y la gobernanza centralizada de los servicios de integración. 6. Estimación de Esfuerzo Disciplina Cantidad Horas Activi dades Ingeniería de requisitos 90 Levantamiento, validación de requerimientos, sesiones con el cliente, gestión del backlog. Análisis de la Solución 90 Modelado funcional, análisis de impacto, definición técnica de alto nivel. Especificación 90 Documentación detallada de requerimientos, casos de uso, criterios de aceptación. Diseño 180 Arquitectura técnica, diseño de componentes, interfaces y datos. Construcción Desarrollo 1166 Codificación, revisión de código, integración, pruebas unitarias. Pruebas 90 Diseño de casos de prueba, ejecución, reporte de defectos, validación final. Despliegue 90 Configuración de entornos, despliegue, acompañamiento post go -live. TOTAL ESTIMACIÓN 1796 Duración del proyecto: (3) tres meses . 7. Premisas Consideraciones La arquitectura se apoya en servicios administrados de Azure con el fin de reducir la operación técnica y garantizar niveles de servicio alineados con las políticas corporativas de EPM. La separación de responsabilidades entre API Orquestadora, API de Inte graciones y Worker asegura mantenibilidad, resiliencia y aplicación del principio de mínimo Propuesta de Servicios Contrato de Fábrica de Software Contrato EPM CW287481 Grupo 2: Disruptivas 18 de 19 privilegio. La capa analítica, soportada en Data Factory, Data Lake y Synapse Serverless, se concibe como una extensión natural de la operación y no interfiere en los procesos transaccionales. Cualquier incumplimiento imputable al cliente como la no entrega de insumos a tiempo, incumplimiento en los planes de pruebas u otros aspectos, que puedan afectar los tiempos del proyecto, podrá implicar costos adicionales. Se asume que se cuenta con el acceso a las herramientas y plataformas requeridas durante la ejecución del proyecto. Se cuenta con la dispo"
+    },
+    {
+      "process_id": "RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+      "doc_id": "EPM-ModeloCondiciónTuberias-EstimaciónEsfuerzo-V1",
+      "doc_name": "unknown",
+      "doc_type": "estimacion_esfuerzo",
+      "chunk_index": 2,
+      "score": 0.8766942,
+      "content": "el notebook de entrenamiento (Train) en PySpark | Reentrenar el modelo utilizando PySpark y registrar artefactos y métricas en MLflow. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 45 | 0 | 0 | 46 True | Entrenamiento y calibración del modelo | Configurar un job automatizado de entrenamiento (Job Train) | Programar la ejecución semestral del entrenamiento de forma desatendida, con reintentos ante fallos. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 10 True | Entrenamiento y calibración del modelo | Registrar métricas de desempeño del modelo en MLflow | Mantener trazabilidad del rendimiento del modelo (AUC, Recall, F1) y comparabilidad entre versiones. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 10 True | Evaluación y promoción (Champion–Challenger) | Implementar la comparación automática entre modelos | Evaluar el modelo recién entrenado frente al Champion vigente y determinar si cumple criterios de promoción. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 0 | 0 | 19 True | Evaluación y promoción (Champion–Challenger) | Automatizar la actualización del puntero del modelo Champion | Promover automáticamente el nuevo modelo si mejora las métricas de referencia. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 0 | 0 | 19 True | Evaluación y promoción (Champion–Challenger) | Registrar las decisiones de promoción o rechazo en ADLS y MLflow | Conservar evidencia auditable del resultado de cada evaluación. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 10 True | Predicción y publicación de resultados | Crear el notebook de scoring (Score) en PySpark | Aplicar el modelo Champion vigente a los datos recientes y generar predicciones de condición de tuberías. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 10 True | Predicción y publicación de resultados | Configurar el job de scoring automático (Job Score) | Ejecutar periódicamente el proceso de predicción, generando resultados en la capa Gold. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 9 True | Predicción y publicación de resultados | Versionar los resultados de predicción en ADLS | Mantener los resultados etiquetados por ciclo de ejecución para auditoría y análisis histórico. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 10 True | Seguridad y cumplimiento | Integrar Databricks con Azure Key Vault y Managed Identity | Proteger secretos y credenciales sin exposición de datos sensibles en el código. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0.9 | 9.9 | 9.9 | 1.9800000000000002 | 0 | 0 | 0 | 12.88 True | Seguridad y cumplimiento | Verificar la aplicación de roles y permisos RBAC en ADLS | Asegurar el principio de mínimo privilegio sobre cada capa de almacenamiento. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0.9 | 9.9 | 9.9 | 1.9800000000000002 | 0 | 0 | 0 | 12.88 True | Monitoreo y observabilidad | Integrar los jobs con Azure Monitor y Application Insights | Registrar métricas, logs y alertas de ejecución para supervisar la salud operativa. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0.9 | 9.9 | 9.9 | 1.9800000000000002 | 0 | 0 | 0 | 12.88 True | Monitoreo y observabilidad | Habilitar seguimiento de costos por ciclo en Cost Management | Controlar el consumo de recursos y evaluar la eficiencia económica del proceso. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0.9 | 9.9 | 9.9 | 1.9800000000000002 | 0 | 0 | 0 | 12.88 True | Monitoreo y observabilidad | Configurar alertas automáticas por fallas o degradación de métricas | Detectar oportunamente errores o disminuciones en el desempeño del modelo. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0.9 | 9.9 | 9.9 | 1.9800000000000002 | 0 | 0 | 0 | 12.88 True | Gobernanza y DevOps | Versionar notebooks y configuraciones en Azure DevOps | Asegurar trazabilidad de cambios y despliegues consistentes entre entornos. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0.9 | 9.9 | 9.9 | 1.9800000000000002 | 0 | 0 | 0 | 12.88 True | Gobernanza y DevOps | Documentar el flujo MLOps y lineamientos de promoción | De"
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM - Gobierno-DataLake-Migracion",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 2,
+      "score": 0.8748189,
+      "content": "DevOps para integración continua y despliegue de cambios. Visualización: Los datos analizados en Azure Synapse Analytics pueden visualizarse mediante herramientas de BI como Power BI. ¿Qué se logra con esta arquitectura? Centralización del almacenamiento de datos en un repositorio escalable y seguro en Azure. Procesamiento eficiente y organizado de los datos en diferentes etapas (Bronce, Plata y Oro). Automatización de la ingesta y procesamiento con Azure Data Factory. Capacidad de análisis avanzado con Azure Synapse Analytics. Seguridad y monitoreo mediante Azure Key Vault y Application Insights. Acceso y gobernanza mediante Entra ID. Beneficios de la implementación Escalabilidad: Permite almacenar grandes volúmenes de datos sin comprometer el rendimiento. Flexibilidad: Compatible con diversas fuentes de datos estructurados y no estructurados. Alto rendimiento: Uso de Azure Synapse Analytics para consultas rápidas sobre grandes conjuntos de datos. Reducción de costos: Separa el almacenamiento del procesamiento, optimizando el uso de recursos. Seguridad y cumplimiento: Integración con herramientas de control de acceso y gestión de credenciales. Optimización de decisiones: Mejora la toma de decisiones empresariales al proporcionar datos limpios y accesibles. Ingesta (migración) datos Sistema Comercial Proceso de migración El proceso de migración cubre varias etapas las cuales se describen a continuación. En el gráfico se presenta el flujo de el proceso para mayor entendimiento. Ciclos en la migración En un proceso de migración de datos, los ciclos de información hacen referencia a las fases iterativas por las que pasan los datos desde su extracción hasta su validación y uso en el nuevo sistema. Estos ciclos permiten minimizar riesgos, asegurar la calidad de los datos y garantizar que la transición sea exitosa. Pilares de migración Precisión y confiabilidad: Cada ciclo valida y ajusta los datos para asegurar integridad en facturación y gestión de clientes. Trazabilidad completa: Seguimiento detallado de cada dato migrado, garantizando auditoría y control total. Optimización del servicio: La información se estructura para mejorar tiempos de respuesta y eficiencia operativa. Migración adaptativa: Proceso iterativo que corrige, depura y optimiza la información en cada fase. Cero interrupciones: La transición se ejecuta sin afectar la continuidad del servicio ni la experiencia del cliente. Entidades a migrar Métricas de aceptación Las métricas de medición en la plataforma NCIS permiten evaluar la calidad y efectividad de los procesos de carga y migración de datos. % Carga: Cantidad de registros cargados / Total de registros enviados % Calidad: Cantidad total de validaciones con éxito / total de validaciones realizadas % Cartera: Resultado de la cartera migrada % Efectividad: Efectividad total de lo migrado. Consideraciones Los valores de efectividad son establecidos entre el cliente y el fabricante de NCIS para cada ciclo. Es fundamental monitorear y ajustar los procesos según los resultados de cada métrica. La optimización continua mejora la calidad y efectividad del sistema. Propuesta Económica A continuación, se proponen diferentes opciones de valores dependiendo de los servicios que se deseen contratar. Consultoría para la definición del Gobierno de datos. DataLake, definición, configuración y población desde el Sistema Comercial actual. Migración del Sistema Comercial actual directamente al nuevo Sistema Comercial. Migración desde el DataLake al nuevo Sistema Comercial (incluye el esfuerzo de definición, configuración y población del DataLake con la migración al nuevo Sistema Comercial). Migración mínima al nuevo Sistema Comercial con 4 ciclos de prueba. Ciclo de prueba adicional (se recomiendan 6 ciclos de prueba)."
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 7,
+      "score": 0.8664951,
+      "content": "6 y 7) • Formalización del marco normativo mínimo viable • Documentación del linaje del dato en flujos críticos • Implementación de reglas de calidad automatizadas • Activación de tableros de monitoreo de calidad Tabla No. 3 – Descripción de los niveles de madurez 3.1.7 Línea base y Resultados espe rados Partiendo de un índice de confiabilidad estimado del 60% sobre los datos críticos, se espera que al finalizar el proyecto se logren los siguientes resultados clave: • Alcanzar confiabilidad del 90% en los datos críticos al mes 7. • Documentación completa (100%) de los flujos de datos priorizados. • Implementación de al menos 20 reglas automáticas de calidad. • Activación de los roles de gobierno de datos en el 100% de los dominios seleccionados. • Reducción progresiva de incidentes asociados a problemas de calidad operativa. 3.1.8 Alcance estratégico a futuro Una vez alcanzado el Nivel 3 y validada la mejora en la confiabilidad del dato, la organización estará en capacidad de decidir si evoluciona hacia niveles superiores del modelo (Gestionado y Optimizado), lo cual permitiría consolidar una cultura de datos avanzada, automatización total, integración con Inteligencia Artificial ( IA) y valorización de datos como activo económico. Esta propuesta, por tanto, prioriza el valor tangible a corto plazo, con foco en la recuperación de la confianza en los datos, elemento habilitador para todas las estrategias comerciales, analíticas y tecnológicas futuras. En este sentido, como valor agregado en el servicio ofrecido por GLOBAL MVM , se desarrollará un artefacto que permita visualizar los atributos asociados a la creación y captura de valor desde la perspectiva de los datos, en los procesos de negocio priorizados por AFINIA . La propuesta para la implementación del gobierno sobre la base de datos Propuesta Gobierno de Datos y Migración Sistema Comercial Página 22 de 43 Comercial contempla un alcance que abarca las actividades hasta el nivel 3 del marco de referencia propuesto. Este artefacto se representará mediante un esquema (ver figura No. 4), que evidenciará el valor de los datos en relación con la generación y captura de valor dentro del contexto de los procesos de negocio de AFINIA . La creación de valor se enfoca en los datos vinculados a los procesos, actividades y recursos clave del modelo de negocio; mientras que la captura de valor se centra en los aspectos propios de la gestión de clientes y del mercado priorizado por AFINIA. El propósito de este artefacto es facilitar el tránsito de AFINIA hacia un mayor nivel de madurez en la gestión de datos, permitiendo que estos se administren como activos estratégicos que generen ventajas competitivas sostenibles. Figura No. 4. Valor de los datos desde la perspectiva de la creación de valor. 3.1.9 ¿Cómo lo logramos? Mediante nuestra práctica y metodología aplicada, a través de momentos de trabajo y un equipo con experiencia. El esquema de trabajo propuesto por GLOBAL MVM para atender las necesidades definidas por AFINIA se presenta en la figura 5. Este enfoque se basa en el concepto de células con propósito , conformadas por equipos multidisciplinarios encargados de liderar la definición e implementación del gobierno de datos. Propuesta Gobierno de Datos y Migración Sistema Comercial Página 23 de 43 La célula de trabajo se apoya en el modelo propio de GLOBAL MVM para el desarrollo de soluciones de software, gestión de datos, analítica e inteligencia artificial, el cual ha sido implementado y validado durante más de 15 años por clientes del sector eléctrico y de servicios públicos. La ejecución de las actividades se articula a través de metodologías ágiles , lo que permite una comunicación fluida, una rápida adaptación al cambio y una visión compartida orientada al cumplimiento de los objetivos estratégicos del proyecto. Figura No. 5 – Necesidades definidas por AFIN IA 3.2 Ingesta (migración) datos Sistema Comercial El proceso de migración de datos hacia el sistema comercial NCIS tie"
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM - Cotizacion Migracion Open",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 2,
+      "score": 0.8622264,
+      "content": "los procesos de extracción. Especialista CIS: Personal experto técnico con conocimiento de aplicaciones CIS y procesos de extracción, transformación y mapeo de datos. Desarrollador: Encargado del diseño e implementación de los scripts de extracción, transformación y mapeo de acuerdo con la arquitectura definida en el proyecto. Analista de pruebas: Responsable de la definición, diseño y ejecución de las pruebas necesarias para asegurar la migración. Entregables del proyecto Planeación de los trabajos Falta… Recursos técnicos MVM requiere contar con los siguientes recursos que debe suministrar el cliente, para cumplir a cabalidad con el alcance del proyecto. Base de datos Legacy Disponibilidad de las bases de datos necesarias para realizar los procesos de extracción sin interferir en el normal desempeño de los procesos de la empresa. De acuerdo con el levantamiento de la información se identificaron los siguientes orígenes: OPEN SGC, Base de Datos CRM, SNR, FES, NOVISTAL, SIMEX, SIPREM. Servidor ETM Disponibilidad de un servidor físico o virtualizado para ejecutar los procesos de Implementación y Pruebas del ETM. Teniendo en cuenta los supuestos en volumetría de datos obtenidos, se plantea un Sizing Referencia requerido para el proceso ETM - extracción, transformación y mapeo. (*) Dichos valores de referencia se ajustarán en la etapa de diseño. Base de datos ETM Disponibilidad sobre el servidor del numeral anterior el motor de base de datos. (*) Otras herramientas a usar se revisarán en la etapa de diseño. Conectividad Se requiere contar con conectividad vía VPN al servidor ETM. Factores críticos de éxito Disponibilidad de colaboradores por parte del cliente con conocimientos en los modelos de datos donde se encuentra la información a extraer. Alta disponibilidad del líder del proyecto tanto por parte del cliente como de MVM para resolver los impedimentos que resulten en la ejecución del proyecto en el menor tiempo posible. Participación de todos los interesados del proyecto por parte del cliente y de MVM. Mantener una comunicación permanente con todos los interesados del proyecto. Propuesta Económica Inversión Garantía Se define una garantía de 3 meses para cubrir observaciones a nivel de volumetría. Consideraciones La ejecución del proyecto será de forma remota. Esta propuesta no incluye gastos de viajes. En caso de requerirse algún desplazamiento, y las condiciones de salud pública lo permitan, entre MVM y el cliente se realizará la negociación correspondiente. La facturación del proyecto será mensual, con plazo de pago de 30 días. El valor de la propuesta no incluye IVA. El cliente debe proveer a MVM todos los accesos requeridos a ambientes de desarrollo, pruebas o producción. Esta propuesta no incluye los costos de infraestructura requeridos (HW, licenciamiento de software base y Bases de datos, comunicaciones, certificados, suscripciones de alojamiento, entre otras), los cuales deben ser asumidos por el cliente. Perfil Global MVM Certificaciones y por qué contratar con Global MVM Para el cliente es fundamental saber que cuenta con una empresa que tiene el conocimiento, la experiencia funcional y técnica en proyectos de soporte, desarrollo e implementación de la solución OSF 8.0, razones para elegir a Global MVM: Conocimiento de los procesos de VEOLIA mediante participación en procesos similares de Migración y desarrollo de software sobre OSF 8.0. Equipo de trabajo 100% productivo al inicio del proyecto. Global MVM cuenta con profesionales que tienen el conocimiento técnico y funcional del producto Open Smartflex. Experiencia comprobada en Migración e implementación de proyectos en empresas del sector de Servicios Públicos. Alto conocimiento del modelo de datos de la aplicación Open Smartflex. Certificación ISO 9001:2015 en desarrollo de Software. Respaldo permanente de Open a Global MVM por ser Partner Platinum. Clientes Referencia Open SmartFlex A continuación, Global MVM relaciona información asociada a su experiencia en"
+    }
+  ],
+  "workbook_json": {
+    "sheets": [
+      {
+        "name": "1. Info General",
+        "rows": [
+          {
+            "Campo": "Proyecto",
+            "Valor": "Despliegue productivo de modelo ML para predicción de fallas en redes de alcantarillado"
+          },
+          {
+            "Campo": "Cliente",
+            "Valor": "Empresas Públicas de Medellín (EPM)"
+          },
+          {
+            "Campo": "Sector",
+            "Valor": "servicios_publicos"
+          },
+          {
+            "Campo": "Objetivo",
+            "Valor": "Optimizar la priorización de intervenciones y reducir costos de mantenimiento mediante la predicción de fallas en redes de alcantarillado"
+          },
+          {
+            "Campo": "Alcance",
+            "Valor": "Migración de modelo ML a entorno productivo, automatización de pipelines, integración con Data Lake y sistemas corporativos"
+          },
+          {
+            "Campo": "Restricciones",
+            "Valor": "Uso exclusivo de servicios administrados Azure, integración obligatoria con sistemas EPM, cumplimiento de estándares corporativos"
+          },
+          {
+            "Campo": "Modelo ML",
+            "Valor": "Predicción de probabilidad de falla por tramo de tubería"
+          },
+          {
+            "Campo": "Periodicidad de ejecución",
+            "Valor": "Batch semestral o bajo demanda"
+          },
+          {
+            "Campo": "Versionamiento",
+            "Valor": "Modelos y código versionados con MLflow y Azure DevOps"
+          },
+          {
+            "Campo": "Seguridad",
+            "Valor": "Acceso privado, RBAC, gestión de secretos en Key Vault"
+          },
+          {
+            "Campo": "Fecha de inicio estimada",
+            "Valor": "2026-04-01"
+          },
+          {
+            "Campo": "Duración estimada (meses)",
+            "Valor": 8
+          }
+        ]
+      },
+      {
+        "name": "2. TECNICO",
+        "rows": [
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Migración de notebooks a pipelines",
+            "Componente_tecnico": "Pipeline ML",
+            "Tecnologia": "Azure ML Pipelines + Python",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 16,
+            "Desarrollo": 56,
+            "Calidad": 12
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Automatización de entrenamiento",
+            "Componente_tecnico": "Job Train",
+            "Tecnologia": "Azure ML Pipelines",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 32,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Automatización de scoring batch",
+            "Componente_tecnico": "Job Score",
+            "Tecnologia": "Azure ML Pipelines",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 28,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Registro de métricas y artefactos",
+            "Componente_tecnico": "MLflow Tracking",
+            "Tecnologia": "MLflow + Azure ML",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Versionamiento de modelos",
+            "Componente_tecnico": "Model Registry",
+            "Tecnologia": "Azure ML Model Registry",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 14,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Notificación de ejecución",
+            "Componente_tecnico": "Azure Logic Apps",
+            "Tecnologia": "Azure Logic Apps",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Pruebas unitarias y validación",
+            "Componente_tecnico": "Testing",
+            "Tecnologia": "pytest + Azure DevOps",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 12,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Documentación técnica",
+            "Componente_tecnico": "Documentación",
+            "Tecnologia": "Markdown + Azure DevOps Wiki",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 8,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Gestión de secretos",
+            "Componente_tecnico": "Key Vault Integration",
+            "Tecnologia": "Azure Key Vault",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Monitoreo de ejecución",
+            "Componente_tecnico": "Azure Monitor",
+            "Tecnologia": "Azure Monitor",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Control de versiones de código",
+            "Componente_tecnico": "Repositorio Git",
+            "Tecnologia": "Azure DevOps Git",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 6,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Despliegue automatizado",
+            "Componente_tecnico": "CI/CD",
+            "Tecnologia": "Azure DevOps Pipelines",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Configuración de ambientes",
+            "Componente_tecnico": "Infraestructura como código",
+            "Tecnologia": "Bicep/ARM Templates",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Validación de métricas",
+            "Componente_tecnico": "Validación ML",
+            "Tecnologia": "Python + MLflow",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "Auditoría de ejecuciones",
+            "Componente_tecnico": "Logging",
+            "Tecnologia": "Azure Monitor Logs",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 6,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Automatización de Pipelines ML",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 70,
+            "Desarrollo": 228,
+            "Calidad": 68
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Lectura de datos desde Data Lake",
+            "Componente_tecnico": "Ingesta de datos",
+            "Tecnologia": "Azure Data Factory",
+            "Base_de_datos": "Azure Data Lake Storage Gen2",
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 24,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Escritura de resultados en capa Gold",
+            "Componente_tecnico": "Exportación de resultados",
+            "Tecnologia": "Azure Data Factory",
+            "Base_de_datos": "Azure Data Lake Storage Gen2",
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Generación de dataset consolidado",
+            "Componente_tecnico": "Data Processing",
+            "Tecnologia": "PySpark",
+            "Base_de_datos": "Azure Data Lake Storage Gen2",
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "Integración con sistemas EPM",
+            "Componente_tecnico": "API REST",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 24,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Integración de Datos",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 28,
+            "Desarrollo": 84,
+            "Calidad": 26
+          },
+          {
+            "EPICAS": "Seguridad y Gobernanza",
+            "Feature": "Configuración de RBAC",
+            "Componente_tecnico": "Azure Entra ID",
+            "Tecnologia": "Azure Entra ID",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 10,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Seguridad y Gobernanza",
+            "Feature": "Aislamiento de red con Private Endpoints",
+            "Componente_tecnico": "Networking",
+            "Tecnologia": "Azure Private Endpoint",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 12,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Seguridad y Gobernanza",
+            "Feature": "Gestión de secretos y credenciales",
+            "Componente_tecnico": "Key Vault",
+            "Tecnologia": "Azure Key Vault",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 8,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Seguridad y Gobernanza",
+            "Feature": "Auditoría de accesos",
+            "Componente_tecnico": "Azure Monitor",
+            "Tecnologia": "Azure Monitor",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 2,
+            "Desarrollo": 6,
+            "Calidad": 2
+          },
+          {
+            "EPICAS": "Seguridad y Gobernanza",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 12,
+            "Desarrollo": 36,
+            "Calidad": 12
+          }
+        ]
+      },
+      {
+        "name": "3. Servicios Azure",
+        "rows": [
+          {
+            "Servicio": "Azure Machine Learning",
+            "Categoria": "ai_ml",
+            "Uso_estimado": "alto",
+            "Criticidad": "alta",
+            "Justificacion": "Automatización y ejecución de pipelines ML, versionamiento de modelos y experimentos"
+          },
+          {
+            "Servicio": "Azure Data Lake Storage Gen2",
+            "Categoria": "storage",
+            "Uso_estimado": "alto",
+            "Criticidad": "alta",
+            "Justificacion": "Almacenamiento de datos brutos, intermedios y resultados finales (patrón Medallion)"
+          },
+          {
+            "Servicio": "Azure Key Vault",
+            "Categoria": "security",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Gestión segura de secretos y credenciales"
+          },
+          {
+            "Servicio": "Azure DevOps",
+            "Categoria": "devops",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Control de versiones, CI/CD y gestión de releases"
+          },
+          {
+            "Servicio": "Azure Data Factory",
+            "Categoria": "integration",
+            "Uso_estimado": "medio",
+            "Criticidad": "media",
+            "Justificacion": "Orquestación de ingesta y exportación de datos"
+          },
+          {
+            "Servicio": "Azure SQL Database",
+            "Categoria": "database",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Persistencia de logs y metadatos de ejecución"
+          },
+          {
+            "Servicio": "Azure Monitor",
+            "Categoria": "monitoring",
+            "Uso_estimado": "medio",
+            "Criticidad": "media",
+            "Justificacion": "Monitoreo y auditoría de ejecuciones y accesos"
+          },
+          {
+            "Servicio": "Azure Private Endpoint",
+            "Categoria": "networking",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Aislamiento de red y acceso privado a servicios"
+          },
+          {
+            "Servicio": "Azure Logic Apps",
+            "Categoria": "integration",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Notificación y automatización de flujos post-ejecución"
+          },
+          {
+            "Servicio": "Azure Entra ID",
+            "Categoria": "security",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Gobernanza de identidad y control de acceso (RBAC)"
+          },
+          {
+            "Servicio": "Azure Storage Account",
+            "Categoria": "storage",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Almacenamiento temporal y compartido para artefactos"
+          },
+          {
+            "Servicio": "Azure Virtual Network",
+            "Categoria": "networking",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Segmentación y aislamiento de recursos"
+          }
+        ]
+      },
+      {
+        "name": "4. ESTIMACIÓN FUNCIONAL",
+        "rows": [
+          {
+            "Modulo": "Pipelines ML",
+            "Submodulo": "Entrenamiento",
+            "Funcionalidad": "Migrar notebook de entrenamiento a pipeline",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 40,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Pipelines ML",
+            "Submodulo": "Entrenamiento",
+            "Funcionalidad": "Automatizar ejecución periódica de entrenamiento",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 24,
+            "Prioridad": "alta",
+            "Dependencias": "Migración notebook"
+          },
+          {
+            "Modulo": "Pipelines ML",
+            "Submodulo": "Entrenamiento",
+            "Funcionalidad": "Registrar métricas y artefactos en MLflow",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "alta",
+            "Dependencias": "Automatización entrenamiento"
+          },
+          {
+            "Modulo": "Pipelines ML",
+            "Submodulo": "Scoring",
+            "Funcionalidad": "Migrar notebook de scoring a pipeline",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 32,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Pipelines ML",
+            "Submodulo": "Scoring",
+            "Funcionalidad": "Automatizar ejecución batch de scoring",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 20,
+            "Prioridad": "alta",
+            "Dependencias": "Migración notebook scoring"
+          },
+          {
+            "Modulo": "Pipelines ML",
+            "Submodulo": "Scoring",
+            "Funcionalidad": "Validación de métricas de scoring",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 8,
+            "Prioridad": "alta",
+            "Dependencias": "Automatización scoring"
+          },
+          {
+            "Modulo": "Integración de Datos",
+            "Submodulo": "Ingesta",
+            "Funcionalidad": "Lectura de datos desde Data Lake",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 18,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Integración de Datos",
+            "Submodulo": "Exportación",
+            "Funcionalidad": "Escritura de resultados en capa Gold",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 16,
+            "Prioridad": "alta",
+            "Dependencias": "Lectura de datos"
+          },
+          {
+            "Modulo": "Integración de Datos",
+            "Submodulo": "Consolidación",
+            "Funcionalidad": "Generación de dataset final con IPID y probabilidades",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 20,
+            "Prioridad": "alta",
+            "Dependencias": "Exportación resultados"
+          },
+          {
+            "Modulo": "Integración de Datos",
+            "Submodulo": "API",
+            "Funcionalidad": "Integración con sistemas EPM vía API",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "alta",
+            "Esfuerzo_horas": 24,
+            "Prioridad": "alta",
+            "Dependencias": "Consolidación dataset"
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Identidad",
+            "Funcionalidad": "Configuración de RBAC y acceso privado",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Secretos",
+            "Funcionalidad": "Gestión de secretos y credenciales",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 8,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Auditoría",
+            "Funcionalidad": "Auditoría de accesos y ejecuciones",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Gobernanza",
+            "Submodulo": "Versionamiento",
+            "Funcionalidad": "Versionamiento de modelos y código",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 14,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Gobernanza",
+            "Submodulo": "Documentación",
+            "Funcionalidad": "Documentación técnica y operativa",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Gobernanza",
+            "Submodulo": "Monitoreo",
+            "Funcionalidad": "Monitoreo de ejecución y alertas",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "DevOps",
+            "Submodulo": "CI/CD",
+            "Funcionalidad": "Despliegue automatizado de pipelines",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 14,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "DevOps",
+            "Submodulo": "Testing",
+            "Funcionalidad": "Pruebas unitarias y validación de calidad",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Notificaciones",
+            "Submodulo": "Alertas",
+            "Funcionalidad": "Notificación de ejecución y fallos",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 8,
+            "Prioridad": "baja",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Infraestructura",
+            "Submodulo": "Provisionamiento",
+            "Funcionalidad": "Configuración de ambientes y recursos",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "media",
+            "Dependencias": null
+          }
+        ]
+      },
+      {
+        "name": "5. ESTRATEGIA DE IMPLEMENTACIÓN",
+        "rows": [
+          {
+            "Fase": "1. Levantamiento y análisis de requerimientos",
+            "Objetivo": "Definir alcance, restricciones y requerimientos técnicos",
+            "Entregables": "Documento de requerimientos, plan de trabajo",
+            "Duracion_semanas": 3,
+            "Dependencias": null
+          },
+          {
+            "Fase": "2. Diseño de arquitectura y seguridad",
+            "Objetivo": "Diseñar arquitectura de solución y controles de seguridad",
+            "Entregables": "Arquitectura detallada, matriz de seguridad",
+            "Duracion_semanas": 3,
+            "Dependencias": "Fase 1"
+          },
+          {
+            "Fase": "3. Migración y desarrollo de pipelines ML",
+            "Objetivo": "Migrar notebooks y desarrollar pipelines de entrenamiento y scoring",
+            "Entregables": "Pipelines ML productivos",
+            "Duracion_semanas": 6,
+            "Dependencias": "Fase 2"
+          },
+          {
+            "Fase": "4. Integración con Data Lake y sistemas EPM",
+            "Objetivo": "Implementar integración de datos y APIs",
+            "Entregables": "Procesos de ingesta y exportación, APIs",
+            "Duracion_semanas": 5,
+            "Dependencias": "Fase 3"
+          },
+          {
+            "Fase": "5. Implementación de seguridad y gobernanza",
+            "Objetivo": "Configurar RBAC, Private Endpoints, Key Vault y auditoría",
+            "Entregables": "Controles de seguridad y auditoría",
+            "Duracion_semanas": 3,
+            "Dependencias": "Fase 4"
+          },
+          {
+            "Fase": "6. Pruebas, validación y documentación",
+            "Objetivo": "Realizar pruebas unitarias, validación de métricas y documentación",
+            "Entregables": "Resultados de pruebas, documentación técnica",
+            "Duracion_semanas": 3,
+            "Dependencias": "Fase 5"
+          },
+          {
+            "Fase": "7. Despliegue productivo y transferencia",
+            "Objetivo": "Desplegar solución y transferir conocimiento a EPM",
+            "Entregables": "Solución en producción, manuales, capacitación",
+            "Duracion_semanas": 2,
+            "Dependencias": "Fase 6"
+          }
+        ]
+      },
+      {
+        "name": "6. PLAN DE EQUIPO",
+        "rows": [
+          {
+            "Rol": "Líder de proyecto",
+            "Seniority": "lead",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 24,
+            "Justificacion": "Gestión integral del proyecto y coordinación con EPM"
+          },
+          {
+            "Rol": "Arquitecto de soluciones cloud",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.4,
+            "Duracion_semanas": 12,
+            "Justificacion": "Diseño de arquitectura y seguridad en Azure"
+          },
+          {
+            "Rol": "Ingeniero de datos",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.8,
+            "Duracion_semanas": 16,
+            "Justificacion": "Desarrollo de integración y procesamiento de datos"
+          },
+          {
+            "Rol": "Científico de datos",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.7,
+            "Duracion_semanas": 14,
+            "Justificacion": "Migración y ajuste de modelo ML, validación de métricas"
+          },
+          {
+            "Rol": "Desarrollador backend",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.7,
+            "Duracion_semanas": 12,
+            "Justificacion": "Desarrollo de APIs y lógica de integración"
+          },
+          {
+            "Rol": "DevOps Engineer",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 10,
+            "Justificacion": "Automatización de CI/CD y despliegue"
+          },
+          {
+            "Rol": "Especialista en seguridad cloud",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.3,
+            "Duracion_semanas": 8,
+            "Justificacion": "Configuración de RBAC, Private Endpoints y Key Vault"
+          },
+          {
+            "Rol": "QA/Test Engineer",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 8,
+            "Justificacion": "Pruebas unitarias, validación de calidad y documentación"
+          },
+          {
+            "Rol": "Documentador técnico",
+            "Seniority": "junior",
+            "Cantidad": 1,
+            "Dedicacion": 0.3,
+            "Duracion_semanas": 6,
+            "Justificacion": "Elaboración de manuales y documentación operativa"
+          },
+          {
+            "Rol": "Soporte de infraestructura",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.2,
+            "Duracion_semanas": 6,
+            "Justificacion": "Provisionamiento y configuración de recursos Azure"
+          },
+          {
+            "Rol": "Analista funcional",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.4,
+            "Duracion_semanas": 6,
+            "Justificacion": "Levantamiento de requerimientos y validación con usuario"
+          },
+          {
+            "Rol": "Scrum Master",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.2,
+            "Duracion_semanas": 12,
+            "Justificacion": "Facilitación de ceremonias ágiles y seguimiento"
+          }
+        ]
+      },
+      {
+        "name": "7- Riesgos",
+        "rows": [
+          {
+            "ID": "R001",
+            "Titulo": "Retraso en integración con sistemas EPM",
+            "Definicion_Riesgo": "Demoras en la definición o disponibilidad de APIs corporativas para integración de resultados",
+            "Categoria": "operativo",
+            "Probabilidad": 0.4,
+            "Impacto_Financiero": 12000000,
+            "Reserva_Proyecto": 4800000,
+            "Estrategia_Mitigacion": "Gestión temprana con equipos EPM, acuerdos de interfaz",
+            "Responsable": "Líder de proyecto",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R002",
+            "Titulo": "Fallas en automatización de pipelines ML",
+            "Definicion_Riesgo": "Errores en la migración de notebooks a pipelines productivos pueden afectar la ejecución periódica",
+            "Categoria": "tecnico",
+            "Probabilidad": 0.3,
+            "Impacto_Financiero": 8000000,
+            "Reserva_Proyecto": 2400000,
+            "Estrategia_Mitigacion": "Pruebas exhaustivas y validación incremental",
+            "Responsable": "Científico de datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R003",
+            "Titulo": "Incumplimiento de estándares de seguridad",
+            "Definicion_Riesgo": "Configuración incorrecta de RBAC o Private Endpoints puede exponer datos sensibles",
+            "Categoria": "seguridad",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 15000000,
+            "Reserva_Proyecto": 3000000,
+            "Estrategia_Mitigacion": "Revisión de arquitectura y pruebas de seguridad",
+            "Responsable": "Especialista en seguridad cloud",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R004",
+            "Titulo": "Falta de alineación con estándares EPM",
+            "Definicion_Riesgo": "Desviaciones de los lineamientos corporativos pueden retrasar aprobaciones",
+            "Categoria": "cumplimiento",
+            "Probabilidad": 0.25,
+            "Impacto_Financiero": 6000000,
+            "Reserva_Proyecto": 1500000,
+            "Estrategia_Mitigacion": "Validación continua con arquitectura EPM",
+            "Responsable": "Arquitecto de soluciones cloud",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R005",
+            "Titulo": "Problemas de calidad de datos",
+            "Definicion_Riesgo": "Datos incompletos o inconsistentes pueden afectar la precisión del modelo",
+            "Categoria": "datos",
+            "Probabilidad": 0.35,
+            "Impacto_Financiero": 9000000,
+            "Reserva_Proyecto": 3150000,
+            "Estrategia_Mitigacion": "Validaciones y limpieza de datos en pipelines",
+            "Responsable": "Ingeniero de datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R006",
+            "Titulo": "Sobrecostos por uso de servicios Azure",
+            "Definicion_Riesgo": "Consumo inesperado de recursos administrados puede incrementar costos",
+            "Categoria": "costos",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 7000000,
+            "Reserva_Proyecto": 1400000,
+            "Estrategia_Mitigacion": "Monitoreo y alertas de consumo, optimización de recursos",
+            "Responsable": "DevOps Engineer",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R007",
+            "Titulo": "Falta de trazabilidad en modelos y datos",
+            "Definicion_Riesgo": "No implementar versionamiento puede dificultar auditoría y reproducibilidad",
+            "Categoria": "tecnico",
+            "Probabilidad": 0.15,
+            "Impacto_Financiero": 5000000,
+            "Reserva_Proyecto": 750000,
+            "Estrategia_Mitigacion": "Uso obligatorio de MLflow y Azure DevOps",
+            "Responsable": "Científico de datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R008",
+            "Titulo": "Demoras en provisión de recursos Azure",
+            "Definicion_Riesgo": "Procesos internos de EPM pueden retrasar la habilitación de suscripciones y servicios",
+            "Categoria": "proveedor",
+            "Probabilidad": 0.3,
+            "Impacto_Financiero": 6000000,
+            "Reserva_Proyecto": 1800000,
+            "Estrategia_Mitigacion": "Gestión anticipada con área de TI EPM",
+            "Responsable": "Líder de proyecto",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R009",
+            "Titulo": "Errores en integración de datos",
+            "Definicion_Riesgo": "Fallos en la ingesta o exportación pueden afectar la generación del dataset final",
+            "Categoria": "datos",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 4000000,
+            "Reserva_Proyecto": 800000,
+            "Estrategia_Mitigacion": "Pruebas de integración y monitoreo de procesos",
+            "Responsable": "Ingeniero de datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R010",
+            "Titulo": "Falta de adopción por usuarios finales",
+            "Definicion_Riesgo": "Usuarios operativos no adoptan el uso de los resultados del modelo",
+            "Categoria": "operativo",
+            "Probabilidad": 0.1,
+            "Impacto_Financiero": 3000000,
+            "Reserva_Proyecto": 300000,
+            "Estrategia_Mitigacion": "Capacitación y acompañamiento en transferencia",
+            "Responsable": "Analista funcional",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R011",
+            "Titulo": "Cambios en requerimientos de negocio",
+            "Definicion_Riesgo": "Modificaciones en el alcance pueden requerir retrabajo",
+            "Categoria": "cronograma",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 5000000,
+            "Reserva_Proyecto": 1000000,
+            "Estrategia_Mitigacion": "Gestión de cambios y control de alcance",
+            "Responsable": "Líder de proyecto",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          }
+        ]
+      }
+    ]
+  },
+  "recommendation_bundle": {
+    "recommended_pattern": {
+      "pattern_id": "data-lake-analytics",
+      "pattern_name": "Data Lake para Analítica",
+      "confidence": 0.93,
+      "rationale": "El proyecto requiere migrar modelos experimentales a producción, automatizar pipelines de entrenamiento y scoring, versionar modelos y código, y generar datasets consolidados integrados con sistemas corporativos. El patrón 'Data Lake para Analítica' es el más alineado, ya que soporta almacenamiento masivo, procesamiento batch, machine learning a escala, y data governance, todos requerimientos explícitos del caso de uso. Además, las soluciones similares de mayor score implementan arquitecturas basadas en Data Lake y MLOps sobre Azure, lo que refuerza la pertinencia de este patrón."
+    },
+    "similar_solutions": [
+      {
+        "solution_id": "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7",
+        "process_id": "EPM - RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+        "score": 0.9335256,
+        "summary": "La solución propuesta para el proceso 'Modelo de Predicción de Fallas en Tuberías de Alcantarillado' de EPM implementa una arquitectura moderna y escalable basada en Azure Data Lake Storage Gen2 como repositorio central de datos. Los datos operativos provenientes de fuentes Sigma y Oracle son integrados de forma automatizada mediante Data Factory, garantizando la disponibilidad y calidad de la información para el entrenamiento y evaluación de modelos de machine learning. El núcleo de la solución reside en un modelo predictivo de fallas, cuyo ciclo de vida es gestionado bajo el patrón Champion-Challenger, permitiendo la comparación automática de versiones, la promoción de modelos superiores y la trazabilidad completa de las decisiones y versiones. El sistema automatiza la generación de archivos con probabilidades de deterioro, los cuales son consumidos por las áreas de negocio a través de herramientas de BI como Esri y Power BI, facilitando la toma de decisiones y la programación de intervenciones. La arquitectura soporta la evolución futura hacia analítica avanzada, garantiza la auditabilidad y el rollback de modelos, y se ajusta a las necesidades operativas de EPM, asegurando confiabilidad, eficiencia y sostenibilidad en la gestión predictiva de la infraestructura de alcantarillado."
+      },
+      {
+        "solution_id": "sol-RN-AGU-0567_-_Modelo_Prediccio-115b0caf0a739356",
+        "process_id": "RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+        "score": 0.9260188,
+        "summary": "La solución 'Modelo Predicción Fallas Tuberías Alcantarillado' implementa una arquitectura MLOps moderna sobre Azure Databricks, orientada a la gestión automatizada y gobernada de modelos predictivos para la condición de tuberías. El núcleo de la solución reside en la estrategia Champion–Challenger, que permite la promoción automática de modelos basándose en métricas objetivas, garantizando así la mejora continua y la trazabilidad de los modelos en producción. El flujo de trabajo abarca desde la ingesta y procesamiento de datos en un Data Lake estructurado en capas (Bronze/Silver/Gold), hasta la orquestación de pipelines de entrenamiento y scoring mediante notebooks, con registro y versionamiento de experimentos y modelos a través de MLflow. La integración con Unity Catalog asegura la segregación y control de acceso a los datos en los diferentes ambientes (desarrollo, staging, producción). La arquitectura facilita la interoperabilidad y la seguridad dentro del ecosistema tecnológico de EPM, permitiendo la generación de predicciones confiables y auditables para la toma de decisiones operativas. En resumen, la solución habilita capacidades avanzadas de analítica y machine learning operacionalizadas, con altos estándares de gobernanza, seguridad y escalabilidad."
+      },
+      {
+        "solution_id": "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59",
+        "process_id": "RN-TYD-0762 - Modelo Operativo Datalabs PODA Arboles",
+        "score": 0.9062924,
+        "summary": "La solución propuesta para el Modelo Operativo Datalabs PODA Árboles en EPM implementa una arquitectura DataOps moderna, orientada a la operación mensual de modelos predictivos para la gestión de vegetación. El núcleo de la solución es un Data Lakehouse en Databricks, estructurado por capas funcionales (Bronze, Silver, Gold y Geo), que permite la ingesta automatizada de archivos .csv y shapefiles, su procesamiento, enriquecimiento y posterior análisis. La generación de embeddings semánticos mediante Azure OpenAI potencia la calidad de los datos y habilita capacidades analíticas avanzadas. La gobernanza y trazabilidad de los datos están garantizadas por Unity Catalog, que controla el acceso a nivel de rol, tabla y columna, y asegura el cumplimiento de políticas internas y externas, además de la auditoría y administración de ambientes segregados (desarrollo, pruebas, producción). La orquestación de flujos y la ejecución de modelos se realiza en Databricks, siguiendo prácticas MLOps para asegurar estabilidad y trazabilidad. Los resultados y predicciones se exponen de manera visual y accesible a través de Power BI, facilitando la toma de decisiones basada en datos. La arquitectura es escalable, segura y permite la integración de nuevas fuentes y modelos, soportando la evolución futura del proceso de gestión de poda de árboles en EPM."
+      }
+    ],
+    "technical_recommendations": [
+      {
+        "layer": "data",
+        "recommendation": "Implementar un Data Lake centralizado (por ejemplo, Azure Data Lake Storage Gen2) como repositorio único para datos operativos, históricos y resultados de scoring, asegurando integración con fuentes Sigma, Oracle y otros sistemas corporativos.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7",
+          "sol-RN-AGU-0567_-_Modelo_Prediccio-115b0caf0a739356"
+        ]
+      },
+      {
+        "layer": "app",
+        "recommendation": "Migrar los notebooks experimentales a pipelines automatizados de entrenamiento y scoring utilizando herramientas como Azure ML o Databricks, habilitando ejecución periódica y bajo demanda.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7",
+          "sol-RN-AGU-0567_-_Modelo_Prediccio-115b0caf0a739356"
+        ]
+      },
+      {
+        "layer": "integration",
+        "recommendation": "Automatizar la integración de resultados de scoring con sistemas corporativos y herramientas de BI (por ejemplo, Esri, Power BI), generando archivos estructurados con identificadores únicos (IPID) y probabilidades de falla.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7"
+        ]
+      },
+      {
+        "layer": "data",
+        "recommendation": "Implementar versionamiento de modelos y datasets utilizando herramientas como MLflow, asegurando trazabilidad, auditabilidad y rollback de modelos.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-RN-AGU-0567_-_Modelo_Prediccio-115b0caf0a739356"
+        ]
+      },
+      {
+        "layer": "security",
+        "recommendation": "Gestionar secretos y credenciales de forma segura, utilizando servicios de gestión de secretos cloud (por ejemplo, Azure Key Vault) y control de acceso granular (por ejemplo, Unity Catalog).",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-RN-AGU-0567_-_Modelo_Prediccio-115b0caf0a739356",
+          "sol-RN-TYD-0762_-_Modelo_Operativo-9c08db008ae04d59"
+        ]
+      },
+      {
+        "layer": "effort",
+        "recommendation": "Planificar esfuerzo para pruebas unitarias, validación de métricas (precisión, recall, estabilidad), documentación técnica y operativa, y cumplimiento de estándares de calidad de código.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-EPM_-_RN-AGU-0567_-_Modelo_Pre-9a556673ae31ffd7"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "question": "¿Qué herramientas y tecnologías específicas están aprobadas o preferidas por EPM para la orquestación de pipelines y el versionamiento de modelos?",
+        "field": "herramientas_orquestacion_versionamiento",
+        "reason": "No se especifica en los requerimientos ni en el perfil de solución actual, y la selección puede depender de lineamientos corporativos."
+      },
+      {
+        "question": "¿Cuál es la frecuencia exacta de ejecución y reentrenamiento del modelo (por ejemplo, diaria, semanal, bajo demanda)?",
+        "field": "frecuencia_ejecucion_reentrenamiento",
+        "reason": "El requerimiento menciona ejecución periódica o bajo demanda, pero no se detalla la frecuencia ni los triggers operativos."
+      },
+      {
+        "question": "¿Qué sistemas corporativos específicos requieren integración para el consumo de resultados y cómo es el formato de integración (API, archivos, base de datos)?",
+        "field": "sistemas_corporativos_integracion",
+        "reason": "Se menciona integración obligatoria pero no se detallan los sistemas ni los mecanismos de integración requeridos."
+      }
+    ]
+  },
+  "warnings": [],
+  "retrieval_confidence": 1.0,
+  "search_query_used": "Despliegue productivo de modelo ML para predicción de fallas en redes de alcantarillado EPM requiere escalar a ambiente productivo un modelo de machine learning previamente desarrollado en fase exploratoria, cuyo objetivo es estimar la probabilidad de falla en redes de tuberías de alcantarillado. Actualmente el modelo existe en notebooks experimentales sin arquitectura de despliegue formal, automatización ni integración con sistemas corporativos. Se requiere diseñar, implementar y poner en producción una solución escalable que permita ejecutar el modelo periódicamente, reentrenarlo con datos actualizados, versionar modelos, integrar resultados con sistemas corporativos y generar archivos estructurados con identificadores únicos (IPID) y probabilidades de falla. servicios_publicos Optimizar la priorización de intervenciones en redes Reducir costos de mantenimiento correctivo Mejorar la planificación de inversiones en infraestructura Convertir solución analítica en activo productivo gobernado Migrar notebooks experimentales a entorno productivo Automatizar pipelines de entrenamiento y scoring Integrar con Data Lake corporativo Implementar versionamiento de modelos y experimentos Ejecutar modelo predictivo de manera periódica o bajo demanda Reentrenar modelo con datos actualizados Generar dataset final consolidado automáticamente Cumplir estándares corporativos de EPM Integración obligatoria con sistemas corporativos existentes Implementar control de versiones de código y modelos Gestión segura de secretos y credenciales Validación de métricas (precisión, recall, estabilidad) Documentación técnica y operativa obligatoria Pruebas unitarias y calidad de código requeridas Data Lake corporativo Notebooks experimentales (fase exploratoria) Sistemas corporativos EPM (integración requerida) Almacenamiento corporativo",
+  "processes_analyzed": [
+    "RFI",
+    "Insumo",
+    "EPM - RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+    "Oferta",
+    "RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado"
+  ]
+}

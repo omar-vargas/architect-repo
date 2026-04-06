@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "server": "serversql-coa-dev-westus-02.database.windows.net",
+    "database": "sqldb-est-proy-dev-eastus-001",
+    "inspection_date": "2026-03-09T16:00:00Z",
+    "sample_size": 5,
+    "note": "Esquema inferido basado en requisitos - ejecutar inspect_sql_schema.py para obtener esquema real"
+  },
+  "tables": [
+    {
+      "schema": "dbo",
+      "name": "projects",
+      "full_name": "dbo.projects",
+      "columns": [
+        {"name": "project_id", "data_type": "int", "nullable": false, "position": 1},
+        {"name": "client_name", "data_type": "nvarchar", "max_length": 200, "nullable": false, "position": 2},
+        {"name": "project_name", "data_type": "nvarchar", "max_length": 500, "nullable": false, "position": 3},
+        {"name": "sector", "data_type": "nvarchar", "max_length": 100, "nullable": true, "position": 4},
+        {"name": "project_type", "data_type": "nvarchar", "max_length": 100, "nullable": true, "position": 5},
+        {"name": "complexity_level", "data_type": "nvarchar", "max_length": 50, "nullable": true, "position": 6},
+        {"name": "start_date", "data_type": "date", "nullable": true, "position": 7},
+        {"name": "end_date", "data_type": "date", "nullable": true, "position": 8},
+        {"name": "total_effort_hours", "data_type": "decimal", "nullable": true, "position": 9},
+        {"name": "team_size", "data_type": "int", "nullable": true, "position": 10},
+        {"name": "created_at", "data_type": "datetime", "nullable": false, "position": 11}
+      ],
+      "primary_keys": ["project_id"],
+      "foreign_keys": [],
+      "row_count": 0,
+      "sample_data": []
+    },
+    {
+      "schema": "dbo",
+      "name": "components",
+      "full_name": "dbo.components",
+      "columns": [
+        {"name": "component_id", "data_type": "int", "nullable": false, "position": 1},
+        {"name": "project_id", "data_type": "int", "nullable": false, "position": 2},
+        {"name": "component_name", "data_type": "nvarchar", "max_length": 200, "nullable": false, "position": 3},
+        {"name": "component_type", "data_type": "nvarchar", "max_length": 100, "nullable": true, "position": 4},
+        {"name": "technology", "data_type": "nvarchar", "max_length": 200, "nullable": true, "position": 5},
+        {"name": "description", "data_type": "nvarchar", "max_length": 1000, "nullable": true, "position": 6},
+        {"name": "effort_hours", "data_type": "decimal", "nullable": true, "position": 7}
+      ],
+      "primary_keys": ["component_id"],
+      "foreign_keys": [
+        {
+          "constraint_name": "FK_components_projects",
+          "column_name": "project_id",
+          "referenced_schema": "dbo",
+          "referenced_table": "projects",
+          "referenced_column": "project_id"
+        }
+      ],
+      "row_count": 0,
+      "sample_data": []
+    },
+    {
+      "schema": "dbo",
+      "name": "effort_by_phase",
+      "full_name": "dbo.effort_by_phase",
+      "columns": [
+        {"name": "effort_phase_id", "data_type": "int", "nullable": false, "position": 1},
+        {"name": "project_id", "data_type": "int", "nullable": false, "position": 2},
+        {"name": "phase_name", "data_type": "nvarchar", "max_length": 200, "nullable": false, "position": 3},
+        {"name": "phase_order", "data_type": "int", "nullable": true, "position": 4},
+        {"name": "duration_weeks", "data_type": "decimal", "nullable": true, "position": 5},
+        {"name": "effort_hours", "data_type": "decimal", "nullable": true, "position": 6},
+        {"name": "deliverables", "data_type": "nvarchar", "max_length": 1000, "nullable": true, "position": 7}
+      ],
+      "primary_keys": ["effort_phase_id"],
+      "foreign_keys": [
+        {
+          "constraint_name": "FK_effort_by_phase_projects",
+          "column_name": "project_id",
+          "referenced_schema": "dbo",
+          "referenced_table": "projects",
+          "referenced_column": "project_id"
+        }
+      ],
+      "row_count": 0,
+      "sample_data": []
+    },
+    {
+      "schema": "dbo",
+      "name": "effort_by_role",
+      "full_name": "dbo.effort_by_role",
+      "columns": [
+        {"name": "effort_role_id", "data_type": "int", "nullable": false, "position": 1},
+        {"name": "project_id", "data_type": "int", "nullable": false, "position": 2},
+        {"name": "role_name", "data_type": "nvarchar", "max_length": 200, "nullable": false, "position": 3},
+        {"name": "seniority", "data_type": "nvarchar", "max_length": 50, "nullable": true, "position": 4},
+        {"name": "quantity", "data_type": "int", "nullable": true, "position": 5},
+        {"name": "dedication", "data_type": "decimal", "nullable": true, "position": 6},
+        {"name": "duration_weeks", "data_type": "decimal", "nullable": true, "position": 7},
+        {"name": "effort_hours", "data_type": "decimal", "nullable": true, "position": 8}
+      ],
+      "primary_keys": ["effort_role_id"],
+      "foreign_keys": [
+        {
+          "constraint_name": "FK_effort_by_role_projects",
+          "column_name": "project_id",
+          "referenced_schema": "dbo",
+          "referenced_table": "projects",
+          "referenced_column": "project_id"
+        }
+      ],
+      "row_count": 0,
+      "sample_data": []
+    },
+    {
+      "schema": "dbo",
+      "name": "team_context",
+      "full_name": "dbo.team_context",
+      "columns": [
+        {"name": "team_context_id", "data_type": "int", "nullable": false, "position": 1},
+        {"name": "project_id", "data_type": "int", "nullable": false, "position": 2},
+        {"name": "context_type", "data_type": "nvarchar", "max_length": 100, "nullable": true, "position": 3},
+        {"name": "context_key", "data_type": "nvarchar", "max_length": 200, "nullable": true, "position": 4},
+        {"name": "context_value", "data_type": "nvarchar", "max_length": 1000, "nullable": true, "position": 5},
+        {"name": "notes", "data_type": "nvarchar", "max_length": 2000, "nullable": true, "position": 6}
+      ],
+      "primary_keys": ["team_context_id"],
+      "foreign_keys": [
+        {
+          "constraint_name": "FK_team_context_projects",
+          "column_name": "project_id",
+          "referenced_schema": "dbo",
+          "referenced_table": "projects",
+          "referenced_column": "project_id"
+        }
+      ],
+      "row_count": 0,
+      "sample_data": []
+    }
+  ]
+}

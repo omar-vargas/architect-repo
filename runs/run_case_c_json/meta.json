@@ -1,0 +1,22 @@
+{
+  "run_id": "run_case_c_json",
+  "timestamp": "2026-03-04T16:33:48.446022+00:00",
+  "flags": {
+    "mode": "json",
+    "exclude_process_id": "REEMPLAZAR_PROCESS_ID_C",
+    "exclude_process_ids": [
+      "REEMPLAZAR_PROCESS_ID_C"
+    ],
+    "enable_dual_recommendation": true
+  },
+  "indice_consultado": "coa-propuestas-dev",
+  "indices_usados": {
+    "fase_a": "coa-propuestas-dev",
+    "fase_b": "coa-propuestas-dev",
+    "fase_c_global_solutions": "coa-soluciones-dev",
+    "fase_c_patterns_catalog": "patterns-catalog"
+  },
+  "query_used": null,
+  "processes_analyzed": [],
+  "retrieval_confidence": null
+}

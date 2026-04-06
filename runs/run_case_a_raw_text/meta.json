@@ -1,0 +1,28 @@
+{
+  "run_id": "run_case_a_raw_text",
+  "timestamp": "2026-03-04T16:30:44.392816+00:00",
+  "flags": {
+    "mode": "raw_text",
+    "exclude_process_id": "REEMPLAZAR_PROCESS_ID_A",
+    "exclude_process_ids": [
+      "REEMPLAZAR_PROCESS_ID_A"
+    ],
+    "enable_dual_recommendation": true
+  },
+  "indice_consultado": "coa-propuestas-dev",
+  "indices_usados": {
+    "fase_a": "coa-propuestas-dev",
+    "fase_b": "coa-propuestas-dev",
+    "fase_c_global_solutions": "coa-soluciones-dev",
+    "fase_c_patterns_catalog": "patterns-catalog"
+  },
+  "query_used": "Implementación de modelo analítico de predicción de fallas en redes para producción EPM solicita la transición de un modelo analítico de predicción de fallas en redes, actualmente desarrollado en notebooks exploratorios, hacia un entorno de producción robusto y gobernado. El proyecto requiere la construcción de una arquitectura que permita la automatización de pipelines de datos y modelos, asegurando controles de calidad en cada etapa del proceso. Además, se debe garantizar la integración con los sistemas corporativos existentes para facilitar el acceso y uso de los resultados del modelo por diferentes áreas de la organización. La solución debe proporcionar trazabilidad completa de las ejecuciones, permitiendo auditar y rastrear el desempeño y resultados del modelo. El objetivo principal es optimizar la operación y mantenimiento de las redes, reducir tiempos de respuesta ante fallas y mejorar la calidad del servicio ofrecido a los clientes, todo bajo un marco de automatización y gobernanza tecnológica. servicios_publicos Reducir tiempos de respuesta ante fallas en redes Optimizar la operación y mantenimiento de infraestructuras Mejorar la calidad del servicio ofrecido a los clientes Incrementar la eficiencia mediante automatización de procesos analíticos Despliegue de modelo analítico en ambiente de producción Automatización de pipelines de datos y modelos Implementación de controles de calidad para el modelo Integración con sistemas corporativos existentes Trazabilidad y registro de ejecuciones del modelo Migración desde notebooks exploratorios a arquitectura gobernada Cumplimiento de estándares corporativos de integración Garantizar la trazabilidad de todas las ejecuciones Automatización de procesos sin intervención manual notebooks exploratorios sistemas corporativos",
+  "processes_analyzed": [
+    "RFI",
+    "RFP",
+    "oferta",
+    "Oferta",
+    "Pliego"
+  ],
+  "retrieval_confidence": 1.0
+}

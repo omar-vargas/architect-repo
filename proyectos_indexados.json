@@ -1,0 +1,809 @@
+{
+  "metadata": {
+    "index_name": "coa-propuestas-dev",
+    "total_projects": 35,
+    "total_chunks": 1296
+  },
+  "projects": [
+    {
+      "process_id": "Alterna Angular",
+      "total_chunks": 24,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "GlobalMVM - Propuesta Migracion SP - Angular.docx",
+        "GlobalMVM - Propuesta Migracion SP - Angular.pdf",
+        "Precio - Propuesta alternativa Angular.xlsx",
+        "XM-MigraciónSharepoint Registro Fronteras - Anexo Técnico-V2.docx",
+        "XM-MigraciónSharepoint Registro Fronteras -EstimaciónEsfuerzo-V3.xlsx"
+      ],
+      "total_documents": 5
+    },
+    {
+      "process_id": "Alterna Migracion SP",
+      "total_chunks": 26,
+      "doc_types": [
+        "documento_insumo",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "Bibliotecas-ModeloRelacional.xlsx",
+        "GlobalMVM - Propuesta Migración Sharepoint Registro Fronteras.docx",
+        "GlobalMVM - Propuesta Migración Sharepoint Registro Fronteras.pdf",
+        "Precio - Propuesta alternativa.xlsx",
+        "XM-MigraciónSharepoint Registro Fronteras - Anexo Técnico.docx",
+        "XM-MigraciónSharepoint Registro Fronteras -EstimaciónEsfuerzo-V2.xlsx"
+      ],
+      "total_documents": 6
+    },
+    {
+      "process_id": "AnalistaDllo-IntegracionSDIWeShop",
+      "total_chunks": 2,
+      "doc_types": [
+        "propuesta_comercial",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "Postobón WeShop - Servicio Analista Desarrollo.pdf"
+      ],
+      "total_documents": 1
+    },
+    {
+      "process_id": "Arquitectura",
+      "total_chunks": 3,
+      "doc_types": [
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 1,
+      "doc_names": [
+        "Propuesta 2 - Nueva solución.pdf",
+        "PropuestaTecnica-1.pdf",
+        "PropuestaTécnica-2.pdf"
+      ],
+      "total_documents": 3
+    },
+    {
+      "process_id": "Certificaciones",
+      "total_chunks": 9,
+      "doc_types": [
+        "comunicacion",
+        "minuta_contrato"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "AIRE - Certificado 5621000591 Soporte OPEN.pdf",
+        "Certificacion - C00452021 - Migracion.pdf",
+        "EPM - Certificacion CW143672 - Migracion.docx",
+        "EPM - Contrato CW143672.pdf",
+        "EPM - Contrato CW25782.pdf",
+        "LogicPod - Certificacion - Gobernanza.docx",
+        "LogicPod - Certificacion - Gobernanza.pdf",
+        "XM - Certificacion Contrato 46_3347.pdf"
+      ],
+      "total_documents": 8
+    },
+    {
+      "process_id": "Directa",
+      "total_chunks": 7,
+      "doc_types": [
+        "documento_tecnico"
+      ],
+      "total_doc_types": 1,
+      "doc_names": [
+        "005-Especificaciones técnicas nuevas.pdf"
+      ],
+      "total_documents": 1
+    },
+    {
+      "process_id": "Donaciones",
+      "total_chunks": 63,
+      "doc_types": [
+        "arquitectura_solucion",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "Postobon - Aplicacion Donaciones - v2.docx",
+        "Postobon - Aplicacion Donaciones - v2.pdf",
+        "Postobon - Aplicacion Donaciones.docx",
+        "Postobon - Aplicacion Donaciones.pdf",
+        "Postobon-Donaciones-PropuestaTécnicaAltoNivel.docx",
+        "Postobón-Donaciones-EstimaciónEsfuerzoV1.xlsx",
+        "Postobón-Donaciones-EstimaciónEsfuerzoV2.xlsx"
+      ],
+      "total_documents": 7
+    },
+    {
+      "process_id": "EPM - RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+      "total_chunks": 19,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "EPM - ModeloCondiciónTuberias-Propuesta - V2.pdf",
+        "EPM-ModeloCondiciónTuberias-EstimaciónEsfuerzo-V2.xlsx"
+      ],
+      "total_documents": 2
+    },
+    {
+      "process_id": "EPM - RN-GAS-0454 - Certificacion Instalacion Redes de Gas",
+      "total_chunks": 17,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "EPM-CertificaciónRedGas-EstimaciónEsfuerzo-V2.xlsx",
+        "RN-GAS-0454 - CertificacionRedesGasV3.pdf"
+      ],
+      "total_documents": 2
+    },
+    {
+      "process_id": "EPM - RN-GEN-0372-01  -IDO Fase II",
+      "total_chunks": 4,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "IDO Fase II - v4.pdf",
+        "Precio-IDO Fase II-Ajustada.xlsx"
+      ],
+      "total_documents": 2
+    },
+    {
+      "process_id": "Facturas Aire",
+      "total_chunks": 14,
+      "doc_types": [
+        "documento_insumo",
+        "otro"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "FACTURA 109698.pdf",
+        "FACTURA 109804.pdf",
+        "FACTURA 109898.pdf",
+        "FACTURA 110045.pdf",
+        "FACTURA 110129.pdf",
+        "FACTURA 110295.pdf",
+        "FACTURA 110525.pdf",
+        "FACTURA 110599.pdf",
+        "FACTURA 110641.pdf",
+        "FACTURA 110736.pdf",
+        "FACTURA 110804.pdf",
+        "FACTURA 110885.pdf",
+        "FACTURA 111238.pdf",
+        "Relacion de facturas.xlsx"
+      ],
+      "total_documents": 14
+    },
+    {
+      "process_id": "FlujoAprobacionNC-Fase2",
+      "total_chunks": 2,
+      "doc_types": [
+        "propuesta_comercial"
+      ],
+      "total_doc_types": 1,
+      "doc_names": [
+        "Propuesta - FlujoAprobacionesNotaCredito Fase 2.pdf",
+        "Propuesta - NotaCreditoFlujoAprobaciones Fase 2 V2.pdf"
+      ],
+      "total_documents": 2
+    },
+    {
+      "process_id": "HV",
+      "total_chunks": 24,
+      "doc_types": [
+        "documento_insumo",
+        "estimacion_esfuerzo",
+        "hoja_vida"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "FrontEnd - HojaVidaXM-RubenMunoz.pdf",
+        "HV-GlobalMVM - AlexanderCaballero.pdf",
+        "HV-GlobalMVM - CarlosMadrid.pdf",
+        "HV-GlobalMVM - JesusLeonardoCarroll.pdf",
+        "HV-GlobalMVM - JohnBairoGomez.pdf",
+        "HojaVidaXM - AlejandroRizo.pdf",
+        "HojaVidaXM - CarlosFranco.pdf",
+        "HojaVidaXM - JohnHeilerMartinezCubillos-Soportes.pdf",
+        "HojaVidaXM - JohnHeilerMartinezCubillos.pdf",
+        "HojaVidaXM - RichardAlexanderRuiz.pdf",
+        "HojaVidaXM - VictorStevenCastillo.pdf",
+        "HojaVidaXM - WilmarAlexanderGalvis.pdf",
+        "HojaVidaXM-EdwarJoseGuzmanGarcerant.pdf",
+        "HojaVidaXM-FabianCoronel.pdf",
+        "HojaVidaXM-YohalcisPalencia.pdf",
+        "MigSha_EquipoTrabajo.xlsx",
+        "Soportes - AntonioLuisPonce.pdf",
+        "Soportes - EdwarJoseGuzmanGarcerant.pdf",
+        "Soportes - RichardAlexanderRuiz.pdf",
+        "Soportes - Yohalcis Palencia.pdf",
+        "Soportes-Wilmar Alexander Galvis.pdf"
+      ],
+      "total_documents": 21
+    },
+    {
+      "process_id": "HubFinanzas",
+      "total_chunks": 30,
+      "doc_types": [
+        "arquitectura_solucion",
+        "formulario_tecnico",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "Consolidado Preguntas hub finanzas junio 2025.xlsx",
+        "Formato Licitación - Hub Finanzas junio 2025.docx",
+        "Formato Preguntas y Respuestas.xlsx",
+        "Formulario Propuestas - Hub Finanzas junio 2025.xlsx",
+        "GlobalMVM - ISAHubFinanzas.docx",
+        "GlobalMVM - ISAHubFinanzas.pdf"
+      ],
+      "total_documents": 6
+    },
+    {
+      "process_id": "Insumo",
+      "total_chunks": 5,
+      "doc_types": [
+        "documento_insumo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "20241107- Digitalización IDO.docx",
+        "Hallazgos y mejoras Servicio extracción Licitaciones.docx",
+        "Hallazgos y mejoras de modelos forecasting y ML ML.docx"
+      ],
+      "total_documents": 3
+    },
+    {
+      "process_id": "Insumos",
+      "total_chunks": 13,
+      "doc_types": [
+        "estimacion_esfuerzo"
+      ],
+      "total_doc_types": 1,
+      "doc_names": [
+        "Estimacion de migracion REGFRO.xlsx",
+        "XM-Fronteras-Propuesta01-SP_Online.xlsx",
+        "XM-Fronteras-Propuesta01-SP_Server.xlsx",
+        "XM-Fronteras-Propuesta02-NuevoStack.xlsx"
+      ],
+      "total_documents": 4
+    },
+    {
+      "process_id": "MIGRACIÓN",
+      "total_chunks": 42,
+      "doc_types": [
+        "comunicacion",
+        "minuta_contrato",
+        "propuesta_comercial"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "AIRE - Contrato C00452021.pdf",
+        "Certificacion - C00452021 - Migracion.pdf",
+        "EPM Contrato CW143672 MigracionOpen.pdf",
+        "VEOLIA - RD43500UCO_EN_1358321_49991_729.pdf",
+        "XM - Certificacion Contrato 46_3347.pdf",
+        "XM - Contrato 43_772.pdf",
+        "XM - Contrato 46_3347 - OE 4510020823.pdf",
+        "XM - Contrato 46_3347 - OE 4510021870.pdf",
+        "XM - Contrato 46_3347 - OE 4510022438.pdf",
+        "XM - Contrato 46_3347 - OE 4510023788.pdf",
+        "XM - Contrato 46_3347 - OE 4510024642.pdf",
+        "XM - Contrato 46_3347 - OE 4510025472.pdf"
+      ],
+      "total_documents": 12
+    },
+    {
+      "process_id": "MT-GTI-0309 - EvolucionSuperApp-FaseII",
+      "total_chunks": 11,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "MT-GTI-0309 Propuesta SuperApp-FaseII - v2.docx",
+        "MT-GTI-0309 Propuesta SuperApp-FaseII - v2.pdf",
+        "MT-GTI-0309 Propuesta SuperApp-FaseII.docx",
+        "MT-GTI-0309 Propuesta SuperApp-FaseII.pdf",
+        "Precio-Superapp Multifilial.xlsx"
+      ],
+      "total_documents": 5
+    },
+    {
+      "process_id": "MT-GTI-0309 - EvolucionSuperApp-FaseIII",
+      "total_chunks": 6,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "MT-GTI-0309 Propuesta SuperApp-FaseII - v3.docx",
+        "MT-GTI-0309 Propuesta SuperApp-FaseII - v3.pdf",
+        "Precio-Superapp Multifilial-FaseIII.xlsx"
+      ],
+      "total_documents": 3
+    },
+    {
+      "process_id": "MT-GTI-0317 - EvaluacionTecnologicaCER",
+      "total_chunks": 3,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "MT-GTI-0317 - EvaluacionAppCER.docx",
+        "MT-GTI-0317 - EvaluacionAppCER.pdf",
+        "Precio-EvaluacionAppCER.xlsx"
+      ],
+      "total_documents": 3
+    },
+    {
+      "process_id": "Oferta",
+      "total_chunks": 200,
+      "doc_types": [
+        "arquitectura_solucion",
+        "documento_insumo",
+        "estimacion_esfuerzo",
+        "formulario_tecnico",
+        "hoja_vida",
+        "presentacion",
+        "propuesta_comercial",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 8,
+      "doc_names": [
+        "Aguas Nacionales GEI 4RI.pdf",
+        "Aguas Nacionales propuesta motobombas V1.pdf",
+        "AguasNacionales - Eficiencia-4RI.docx",
+        "AguasNacionales - Eficiencia-4RI.pdf",
+        "AguasNacionales-Eficiencia-V1.xlsx",
+        "Aguas_Nacionales_Propuesta_v4.docx",
+        "Aguas_Nacionales_Propuesta_v4.pdf",
+        "Aguas_Nacionales_Propuesta_v5.docx",
+        "Aguas_Nacionales_Propuesta_v6.docx",
+        "Aguas_Nacionales_Propuesta_v6.pdf",
+        "Anexo 03 - Formato Preguntas -  Hub Vías 2025.docx",
+        "Anexo 04 - Formulario Propuestas - Hub Vías 2025.xlsx",
+        "Cronogramas gobierno de datos y migración Afinia.xlsx",
+        "CuestionarioMigración.xlsx",
+        "EPM-CertificaciónRedGas-EstimaciónEsfuerzo-V1.xlsx",
+        "EPM-Prefactira-CostosAzure.xlsx",
+        "EPM-Prefactura-EstimaciónEsfuerzo-V0.xlsx",
+        "ExportedEstimate-CostosPrefactura-V2.xlsx",
+        "ExportedEstimate-CostosPrefactura.xlsx",
+        "ExportedEstimate.xlsx",
+        "FORMULARIO EXCEL- INFORMACION_TECNICA_PROYECTO CONSIT.xlsx",
+        "FORMULARIO-INFORMACION_TECNICA_MIGRACIÓN SHAREPOINT- REGISTRO FRONTERAS.xlsx",
+        "FORMULARIO-INFORMACION_TECNICA_PROY MODERNIZACION A LA MEDIDA.xlsx",
+        "Formulario C.1.B.xlsx",
+        "Formulario Propuestas - AnalisisDatosMICI.xlsx",
+        "Formulario de Propuestas - Finanzas.xlsx",
+        "HojaVidaXM - AlejandroRizo.pdf",
+        "HojaVidaXM - BrahiamAndreyRamirez.pdf",
+        "HojaVidaXM - CarlosFranco.pdf",
+        "HojaVidaXM - DiegoJaramillo.pdf",
+        "HojaVidaXM - FabioJimenezJimenez.pdf",
+        "HojaVidaXM - JohnHeilerMartinezCubillos.pdf",
+        "HojaVidaXM - JuanFelipeOsorio.pdf",
+        "HojaVidaXM - OrlandoBatistaZuniga.pdf",
+        "HojaVidaXM - RicardoCadavid.pdf",
+        "HojaVidaXM - RicardoJoseCuan.pdf",
+        "HojaVidaXM - RichardAlexanderRuiz.pdf",
+        "HojaVidaXM - VictorHernandezCuartas.pdf",
+        "HojaVidaXM - VictorStevenCastillo.pdf",
+        "HojaVidaXM - WilmarAlexanderGalvis.pdf",
+        "HojaVidaXM_David Andres Garzon.pdf",
+        "HojaVidaXM_StevenDavidReales.pdf",
+        "ISA-AgresividadCorrosiva.xlsx",
+        "ISA-AnalisisRiesgo.xlsx",
+        "ISA-ConsolidacionDeuda.xlsx",
+        "MT-GTI-0302 - Cotizacion Operacion.docx",
+        "MT-GTI-0302 - Facturacion Filiales.docx",
+        "MT-GTI-0302 - Facturacion Filiales.pdf",
+        "MT-GTI~1.docx",
+        "Precio - AnaliticaVias.xlsx",
+        "Precio - P3 - MICI y Finanzas.xlsx",
+        "Precio.xlsx",
+        "ProyecciónModelosIA.xlsx",
+        "XM - Modernizacion Medida-2025-03-EstimaciónEsfuerzoVer1.xlsx"
+      ],
+      "total_documents": 54
+    },
+    {
+      "process_id": "Pliego",
+      "total_chunks": 114,
+      "doc_types": [
+        "arquitectura_solucion",
+        "comunicacion",
+        "documento_insumo",
+        "estimacion_esfuerzo",
+        "formulario_tecnico",
+        "informe_tecnico",
+        "propuesta_comercial",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 8,
+      "doc_names": [
+        "202503-CT-2013-002297-A650-R1-CW255508-CHEC-Core-V0.xlsx",
+        "202503Internet_CHEC.xlsx",
+        "9015-Concepto de Arquitectura.pdf",
+        "ADENDO 1-MIGRACIÓN SHAREPOINT.xlsx",
+        "ADENDO 1-PROY MODERNIZACIÓN A LA MEDIDA.xlsx",
+        "ADENDO 3_MIGRACIÓN SHAREPOINT REGISTRO FRONTERAS_VF.xlsx",
+        "Anexo 01 - Proyeccion_flujos_20Junio_2025.pdf",
+        "Anexo 02 - Proyecciones_20Junio_2025 – VF.xlsx",
+        "Anexo 03 - Formato Preguntas -  Hub Vías 2025.docx",
+        "Anexo 04 - Formulario Propuestas - Hub Vías 2025.xlsx",
+        "Consolidado Preguntas hub finanzas junio 2025.xlsx",
+        "FORMATO- ACLARACIONES Y MODIFCACIONES.xlsx",
+        "FORMULARIO EXCEL- INFORMACION_TECNICA_PROYECTO CONSIT.xlsx",
+        "FORMULARIO-INFORMACION_TECNICA_MIGRACIÓN SHAREPOINT- REGISTRO FRONTERAS.xlsx",
+        "FORMULARIO-INFORMACION_TECNICA_PROY MODERNIZACION A LA MEDIDA.xlsx",
+        "Formato Prefactura.xlsx",
+        "Formato Preguntas y Respuestas.xlsx",
+        "Formulario C.1.B.xlsx",
+        "Formulario Propuestas - AnalisisDatosMICI.xlsx",
+        "Formulario de Propuestas - Finanzas.xlsx",
+        "Hub Finanzas marzo 2025.docx",
+        "INVITACION_SOLICITID_OFERTA_MIGRACIÓN SHAREPOINT- REGISTRO FRONTERAS.pdf",
+        "INVITACION_SOLICITID_OFERTA_PROY MODERNIZACIÓN A LA MEDIDA.pdf",
+        "INVITACION_SOLICITID_OFERTA_PROYECTO CONSIT.pdf",
+        "MICI.docx",
+        "MT-GTI-0302 - ProcesoActual.docx",
+        "Preguntas aguas.docx",
+        "Proyección de tráfico vehicular - Licitacion Hub Vías 2025 v2.docx",
+        "RN-THD-1065 - Verificación Req Reclutamiento con IA_v1.docx",
+        "Respuesta preguntas MICI.xlsx",
+        "Respuestas HUB Finanzas.xlsx",
+        "Situacion Aguas Nacionales.docx",
+        "Situacion Aguas Nacionales.pdf",
+        "estudio-bello-hta-a-rp-01-10-c02-r2.pdf"
+      ],
+      "total_documents": 34
+    },
+    {
+      "process_id": "Postobon - Fugas Comerciales - CCV",
+      "total_chunks": 17,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "Postobon - Fugas Comerciales CCV - v4.pdf",
+        "Postobón - FugasComerciales-EstimaciónEsfuerzo-V2.xlsx"
+      ],
+      "total_documents": 2
+    },
+    {
+      "process_id": "RFI",
+      "total_chunks": 118,
+      "doc_types": [
+        "acta",
+        "documento_insumo",
+        "documento_tecnico",
+        "estimacion_esfuerzo",
+        "formulario_tecnico",
+        "hoja_vida",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 7,
+      "doc_names": [
+        "001- Cuestionario Investigación de mercado.xlsx",
+        "001- Generalidades Especificaciones técnicas (1).docx",
+        "005_Especificaciones_Tecnicas.pdf",
+        "20210707 -CIS - Lecciones Aprendidas.xlsx",
+        "Anexo 4 - Informacion Migracion.xlsx",
+        "Comparación de Documentos especificaciones tecnicas.docx",
+        "Cronogramas gobierno de datos y migración Afinia.xlsx",
+        "Estimación Migracion Afinia.xlsx",
+        "Estimación Migracion Air-E.xlsx",
+        "Estrategia de migración Open SmartFlex.pdf",
+        "GlobalMVM - Consistencia datos.docx",
+        "GlobalMVM - Consistencia datos.pdf",
+        "GlobalMVM - Cotizacion Migracion Open.docx",
+        "GlobalMVM - Gobierno-DataLake-Migracion.docx",
+        "GlobalMVM - Gobierno-DataLake-Migracion.pdf",
+        "GlobalMVM - Gobierno-MigracionV2.docx",
+        "GlobalMVM - Gobierno-MigracionV2.pdf",
+        "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN V3-RolesRicardo.docx",
+        "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN V3.docx",
+        "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN.docx",
+        "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN.pdf",
+        "HV - Equipo de trabajo.pdf",
+        "Propuesta de Implementación de Gobierno de Datos.docx",
+        "Propuesta_Migracion_ AIR-e 2021.docx",
+        "notas reunion oferta unica Afina.docx"
+      ],
+      "total_documents": 25
+    },
+    {
+      "process_id": "RFP",
+      "total_chunks": 139,
+      "doc_types": [
+        "comunicacion",
+        "documento_insumo",
+        "documento_tecnico",
+        "formulario_tecnico",
+        "hoja_vida",
+        "informe_tecnico",
+        "minuta_contrato",
+        "otro",
+        "propuesta_comercial",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 10,
+      "doc_names": [
+        "003-Plantilla de Cotización.xlsx",
+        "005-Anexo Seguridad de la Información y Ciberseguridad.xlsx",
+        "005-Especificaciones técnicas.pdf",
+        "01 - Certificado Existencia y Representacion Legal.pdf",
+        "018-CONDICIONES GENERALES CONTRATACION BIENES Y SERVICIOS.pdf",
+        "019-CONDICIONES_PARTICULARES_SERVICIOS_No. 51103225T1.pdf",
+        "02 - Certificado Pago Parafiscales.pdf",
+        "03 - ConstanciaAfiliacionEmpresa-ARL-2025.pdf",
+        "04 - Formulario LA-FT.pdf",
+        "04 - Formulario LA-FT.xlsx",
+        "05- Certificacion Contratos.pdf",
+        "06 - ACO-BECHMARK-CERT-MVM-CMMI N5-2023.pdf",
+        "07 - CERTIFICADO ISO 9001 - GLOBAL MVM.pdf",
+        "08 - Carta de Presentacion.docx",
+        "08 - Carta de Presentacion.pdf",
+        "09 - Certificado REDAM.pdf",
+        "10 - Estándares mínimos SG-SST-ARL-2025.pdf",
+        "11 - 003-Plantilla de Cotización.xlsx",
+        "12 - 005-Anexo Seguridad de la Información y Ciberseguridad.xlsx",
+        "13 - GlobalMVM Propuesta Gobernanza - Calidad - Migracion.pdf",
+        "13 - HV - Equipo de trabajo.pdf",
+        "6. MO.00123.RH-SST Manual para Contratistas.pdf",
+        "CODIGO DE ETICA AFINIA.pdf",
+        "Formulario LA-FT.xlsx",
+        "Modelo carta de crédito standby Ingles.docx",
+        "Modelo carta de crédito standby español.docx",
+        "PL.00014.CI Política de Derechos Humanos Caribemar de la Costa.pdf",
+        "PL.00018.GQ Política de Calidad.pdf",
+        "PL.00024.TR Politica RSE.pdf",
+        "Política de Gestión de Activos.pdf"
+      ],
+      "total_documents": 30
+    },
+    {
+      "process_id": "RN-AGU-0567 - Modelo Prediccion Fallas Tuberías  Alcantarillado",
+      "total_chunks": 46,
+      "doc_types": [
+        "arquitectura_solucion",
+        "documento_tecnico",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 4,
+      "doc_names": [
+        "EPM - ModeloCondiciónTuberias-Propuesta - V2.docx",
+        "EPM - ModeloCondiciónTuberias-Propuesta - V2.pdf",
+        "EPM - ModeloCondiciónTuberias-PropuestaComercial-V1.docx",
+        "EPM-ModeloCondiciónTuberias-EstimaciónEsfuerzo-V1.xlsx",
+        "EPM-ModeloCondiciónTuberias-EstimaciónEsfuerzo-V2.xlsx",
+        "ExportedEstimate (1).xlsx",
+        "MLOPS EN DATABRICKS.pdf"
+      ],
+      "total_documents": 7
+    },
+    {
+      "process_id": "RN-COM-1846 - Asesor empresarial personalizado",
+      "total_chunks": 20,
+      "doc_types": [
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 2,
+      "doc_names": [
+        "Asesor Empresarial Personalizado.docx",
+        "GlobalMVM_AsesEmprEPM.pdf",
+        "Precio-AsesorEmpresarialPersonalizado.xlsx",
+        "RN-COM-1846 - AsesorEmpresarialPersonalizado.docx",
+        "RN-COM-1846 - AsesorEmpresarialPersonalizado.pdf"
+      ],
+      "total_documents": 5
+    },
+    {
+      "process_id": "RN-COM-1990 - Evolucion Arquitectura EMA",
+      "total_chunks": 14,
+      "doc_types": [
+        "arquitectura_solucion",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "EPM - ReArquitectura EMA.docx",
+        "EPM - ReArquitectura EMA.pdf",
+        "EPM-ReArquitectura EMA.xlsx"
+      ],
+      "total_documents": 3
+    },
+    {
+      "process_id": "RN-CRC-0055 Identidad Corporativa",
+      "total_chunks": 66,
+      "doc_types": [
+        "arquitectura_solucion",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "EPM-IdentidadCorporativa-CostosNube-V2.xlsx",
+        "EPM-IdentidadCorporativa-CostosNube.xlsx",
+        "EPM-IdentidadCorporativa-CostosNubeVer2.xlsx",
+        "EPM-IdentidadCorporativa-EstimaciónEsfuerzoV3.xlsx",
+        "EPM-IdentidadCorporativa-EstimaciónEsfuerzoV4.xlsx",
+        "EPM-IdentidadCorporativa-EstimaciónEsfuerzoV5.xlsx",
+        "EPM-IdentidadCorporativa-EstimaciónEsfuerzoV6.xlsx",
+        "EPM-identidadCorporativa-PropuestaTécnica-V2.docx",
+        "EPM-identidadCorporativa-PropuestaTécnica.docx",
+        "Precio-RN-CRC-0055 Identidad Corporativav4.xlsx",
+        "RN-CRC-0055 Identidad Corporativa - v4.docx",
+        "RN-CRC-0055 Identidad Corporativa - v4.pdf",
+        "RN-CRC-0055 Identidad Corporativa - v5.1.pdf",
+        "RN-CRC-0055 Identidad Corporativa - v5.docx"
+      ],
+      "total_documents": 14
+    },
+    {
+      "process_id": "RN-THD-1065 Reclutamiento",
+      "total_chunks": 20,
+      "doc_types": [
+        "arquitectura_solucion",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "EPM-Reclutamiento-EstimaciónEsfuerzo-V1.xlsx",
+        "EPM-ReclutamientoExportedEstimate.xlsx",
+        "RN-THD-1065 Reclutamiento.docx",
+        "RN-THD-1065 Reclutamiento.pdf"
+      ],
+      "total_documents": 4
+    },
+    {
+      "process_id": "RN-TYD-0753-1 Alquiler Infraestructura - Postes",
+      "total_chunks": 9,
+      "doc_types": [
+        "arquitectura_solucion",
+        "documento_tecnico",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 4,
+      "doc_names": [
+        "EPM-AlquilerInfraestructura-AnalisisPowerApps.docx",
+        "EPM-AlquilerInfraestructura-Arquitectura-V2.docx",
+        "EPM-AlquilerInfraestructura-Arquitectura.docx",
+        "Precio - Alquiler Infraestructura - Postes-1.xlsx",
+        "RN-TYD-0753-1 - Alquiler Infraestructura - Postes.docx",
+        "RN-TYD-0753-1 - Alquiler Infraestructura - Postes.pdf"
+      ],
+      "total_documents": 6
+    },
+    {
+      "process_id": "RN-TYD-0753-2 Alquiler Infraestructura - Postes-Fase III",
+      "total_chunks": 59,
+      "doc_types": [
+        "arquitectura_solucion",
+        "documento_insumo",
+        "estimacion_esfuerzo",
+        "propuesta_comercial",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 5,
+      "doc_names": [
+        "AlquilerInfraestructuraRedEnergia-HusFaseIII.xlsx",
+        "EPM - AlquilerInfraestructura-Fase3-EstimaciónEsfuerzo-V2.xlsx",
+        "EPM - AlquilerInfraestructura-Fase3-EstimaciónEsfuerzo-V3.xlsx",
+        "EPM - AlquilerInfraestructura-Fase3-EstimaciónEsfuerzo.xlsx",
+        "EPM-AlquilerInfraestructura-Aprovisionamiento.xlsx",
+        "EPM-AlquilerInfraestructura-Arquitectura-V3.docx",
+        "EPM-AlquilerInfraestructura-Arquitectura-V4.docx",
+        "EPM-AlquilerInfraestructura-Costos-AmbienteAzure.xlsx",
+        "Precio - Alquiler Infraestructura - Postes-III.xlsx",
+        "RN-TYD-0753-2 - Alquiler Infraestructura - Postes-FaseIII.docx",
+        "RN-TYD-0753-2 - Alquiler Infraestructura - Postes-FaseIII.pdf",
+        "RN-TYD-0753-2 - Alquiler Infraestructura - Postes-FaseIII_v2.pdf",
+        "RN-TYD-0753-2 - AlquilerInfraestructura - Control de cambios.pdf",
+        "RN-TYD-0753-2 - AlquilerInfraestructura - v3.docx",
+        "RN-TYD-0753-2 - AlquilerInfraestructura - v3.pdf"
+      ],
+      "total_documents": 15
+    },
+    {
+      "process_id": "RN-TYD-0762 - Modelo Operativo Datalabs PODA Arboles",
+      "total_chunks": 32,
+      "doc_types": [
+        "arquitectura_solucion",
+        "estimacion_esfuerzo",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 3,
+      "doc_names": [
+        "Copia de EPM-InfraEstimate-PODANube.xlsx",
+        "EPM - Poda Árbolesl-EstimaciónEsfuerzo.xlsx",
+        "EPM - Poda Árbolesl-EstimaciónEsfuerzoV2.xlsx",
+        "EPM-PODA-CostosAzure.xlsx",
+        "Migración Modelo Operativo Poda Árboles-V2.docx",
+        "Migración Modelo Operativo Poda Árboles.docx",
+        "Precio-PodasArboles.xlsx",
+        "RN-TYD-0762 - Modelo operativo para Datalabs Poda arboles.docx",
+        "RN-TYD-0762 - Modelo operativo para Datalabs Poda arboles.pdf",
+        "RN-TYD-0762 - Modelo operativo para Datalabs Poda v2.1.pdf",
+        "RN-TYD-0762 - Modelo operativo para Datalabs Poda v2.docx"
+      ],
+      "total_documents": 11
+    },
+    {
+      "process_id": "SOPORTE SISTEMAS COMERCIAL",
+      "total_chunks": 53,
+      "doc_types": [
+        "comunicacion",
+        "documento_insumo",
+        "minuta_contrato",
+        "propuesta_comercial"
+      ],
+      "total_doc_types": 4,
+      "doc_names": [
+        "AIRE - Certificado 5621000591 Soporte OPEN.pdf",
+        "AIRE - Contrato C02592022.pdf",
+        "AIRE - Pedido 5621000591.pdf",
+        "EPM - Contrato CW143672.pdf",
+        "EPM - Contrato CW25782 - Open.pdf",
+        "GASESDELCARIBE - Contrato SF-015-2022.pdf",
+        "VEOLIA - R43512_PAOD0001_2587143_PDF.pdf",
+        "VEOLIA - RD43500UCO_EN_2111860_71595_2805.pdf",
+        "VEOLIA - RD43500UCO_EN_2708503_89884_5377.pdf",
+        "VEOLIA - RD43500UCO_EN_3628100_147307_8953.pdf",
+        "VEOLIA - RD43500UCO_EN_4012172_172703_5214.pdf",
+        "VEOLIA - RD43500UCO_EN_4077668_177261_2064.pdf"
+      ],
+      "total_documents": 12
+    },
+    {
+      "process_id": "oferta",
+      "total_chunks": 65,
+      "doc_types": [
+        "documento_insumo",
+        "documento_tecnico",
+        "estimacion_esfuerzo",
+        "minuta_contrato",
+        "propuesta_tecnica"
+      ],
+      "total_doc_types": 5,
+      "doc_names": [
+        "005-Especificaciones técnicas.pdf",
+        "018-CONDICIONES GENERALES CONTRATACION BIENES Y SERVICIOS.pdf",
+        "019-CONDICIONES_PARTICULARES_SERVICIOS_No. 51103225T1.pdf",
+        "Análisis de Diferencias especificaciones tecnicas.docx",
+        "Estimación Migracion Afinia final.xlsx",
+        "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN V4.docx"
+      ],
+      "total_documents": 6
+    }
+  ]
+}

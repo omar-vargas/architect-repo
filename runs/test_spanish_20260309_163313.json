@@ -1,0 +1,1089 @@
+{
+  "estimation_id": "TEST-SPANISH-001",
+  "solution_profile": {
+    "project_type": "web_application",
+    "complexity_level": "medium",
+    "pattern_id": null,
+    "architecture_patterns": [
+      {
+        "pattern_name": "Arquitectura de Microservicios",
+        "description": "Separación de funcionalidades en servicios independientes que se comunican mediante APIs, facilitando la escalabilidad y el mantenimiento.",
+        "rationale": "Permite integrar fácilmente con sistemas existentes como ERP SAP y POS, y soporta automatización de procesos y reportería en tiempo real."
+      },
+      {
+        "pattern_name": "Arquitectura de N-capas",
+        "description": "Separación lógica en capas de presentación, lógica de negocio y acceso a datos, facilitando la modularidad y el mantenimiento.",
+        "rationale": "Adecuada para aplicaciones web empresariales con integración a sistemas externos y control de acceso."
+      }
+    ],
+    "technology_stack": {
+      "frontend": [
+        "React",
+        "TypeScript"
+      ],
+      "backend": [
+        ".NET Core 8",
+        "Azure Functions"
+      ],
+      "database": [
+        "Azure SQL Database"
+      ],
+      "infrastructure": [
+        "Azure App Service",
+        "Azure Storage",
+        "Azure Key Vault"
+      ],
+      "integration": [
+        "Azure Logic Apps",
+        "Azure API Management"
+      ],
+      "devops": [
+        "Azure DevOps",
+        "GitHub Actions"
+      ]
+    },
+    "solution_summary": "Sistema web para la gestión de inventarios en el sector retail, con integración al ERP SAP y al sistema de ventas POS, permitiendo automatización de procesos, reportería en tiempo real y control eficiente de inventarios.",
+    "key_differentiators": [
+      "Integración directa con ERP SAP y sistema POS",
+      "Automatización de procesos manuales de inventario",
+      "Reporterías en tiempo real para toma de decisiones",
+      "Escalabilidad para soportar hasta 100 usuarios concurrentes y 50,000 productos"
+    ],
+    "technical_challenges": [
+      "Integración segura y eficiente con el ERP SAP",
+      "Automatización de procesos sin afectar la operación actual",
+      "Garantizar la consistencia de datos entre sistemas",
+      "Cumplimiento del plazo de 3 meses con recursos limitados"
+    ],
+    "compliance_requirements": [
+      "Cumplimiento de políticas de gestión de activos y calidad del cliente",
+      "Protección de datos sensibles de inventario y ventas",
+      "Auditoría de accesos y operaciones"
+    ],
+    "scalability_considerations": "La solución está diseñada para escalar horizontalmente en Azure App Service y soportar el crecimiento de usuarios y productos, utilizando servicios gestionados y desacoplando componentes mediante microservicios.",
+    "gaps": [
+      {
+        "question": "¿Cuál es el patrón arquitectónico preferido por el cliente para la integración con el ERP SAP?",
+        "field": "pattern_id",
+        "reason": "No se especifica un patrón arquitectónico preferido por el cliente ni en los requisitos ni en la evidencia curada."
+      },
+      {
+        "question": "¿Existen requerimientos específicos de auditoría o trazabilidad de inventarios?",
+        "field": "compliance_requirements",
+        "reason": "No se detallan requerimientos específicos de auditoría en los documentos disponibles."
+      }
+    ]
+  },
+  "confidence_scores": {
+    "solution_profile": 0.85
+  },
+  "curated_context": [
+    {
+      "process_id": "RFP",
+      "doc_id": "019-CONDICIONES_PARTICULARES_SERVICIOS_No. 51103225T1",
+      "doc_name": "unknown",
+      "doc_type": "minuta_contrato",
+      "chunk_index": 1,
+      "score": 0.8298359,
+      "content": "previsto en: I. Condiciones Generales Contratación Bienes y Servicios II. Solicitud de ofertas y en sus anexos. III. Especificaciones técnicas IV. Política de Gestión de Activos V. Política de Calidad Este documento contiene las condiciones con base en las cuales EL CONTRATANTE inicia el trámite de solicitud de ofertas descrito más adelante. El interesado debe verificarlas completamente y en caso de dudas, solicitar las aclaraciones que considere pertinentes. El proponente, al efectuar dicho análisis, no debe entender que lo que no ha sido regulado expresamente en los documentos del proceso está permitido. El hecho de que los interesados no se informen y documenten debidamente sobre los detalles y condiciones bajo los cuales se contratará, no se considerará como excusa válida para la eventual formulación de posteriores reclamaciones. Con l a presentación de la oferta el representante legal o apoderado de la persona jurídica, el representante de la forma asociativa, o la persona natural, según corresponda, manifestará que ha analizado todos los documentos de la solicitud de ofertas y obtenido todas las aclaraciones necesarias sobre los puntos que consideraba inciertos o dudosos. 1.2. Objeto Servicio especializado de diseño, implementación y puesta en marcha de un modelo de gobernanza, calidad y migración de datos . 1.3. Alcance y localización de los servicios o de las actividades El alcance incluye la ejecución de actividades propias del objeto del contrato, entre otras, comprende el cumplimiento de los procesos: Gobernanza con el nivel de madurez 3, Calidad y Migración de los datos alineado con las mejores prácticas de los marcos de referencia DAMA -DMBOK, ISO 9001 y DMM. Las características técnicas y de diseño se detallan el en Anexo Técnico (Especificaciones Técnicas). Servicios 2025 -02-15 Servicios Página 6 de 52 Localización de los servicios o actividades El servicio se prestará en la ciudad de Cartagena en sede Chambacú, bajo la modalidad presencial y virtual según la naturaleza de las actividades a realizar por parte del proveedor. 1.4. Etapas y plazos de la solicitud de ofertas La solicitud de ofertas se desarrollará en las etapas y dentro de los plazos que se indican a continuación , además se deberá tener en cuenta lo indicado en las Condiciones Generales Contratación Bienes y Servicios: Apertura 05/09/2025 Es el momento en el que se abre la convocatoria para la recepción de ofertas, son enviadas a través del correo electrónico al oferente. Aclaración Las inquietudes relacionadas con la solicitud de ofertas deben formularse a través del servicio de mensajería del sistema de información. Término para formular consultas o solicitudes de aclaración, acorde con lo indicado en las Condiciones Generales Contratación Bienes y Servicios. Toda aclaración deberá ser formulada y enviada por medio del correo electrónico juan.martelo@afinia.com.co El plazo fijado para formular consultas, solicitudes, dudas e inquietudes es hasta el 09 de septiembre de 2025 – 6:00 p.m. (Hora Legal Colombiana). http://horalegal.inm.gov.co/ Pasado este plazo no se recibirán, ni se tendrán en cuenta objeciones a las condiciones de contratación. Adendas, Respuesta Observaciones y Aclaraciones Las respuestas y aclaraciones, al igual que las adendas serán enviadas por medio del correo electrónico juan.martelo@afinia.com.co , y se expedirán como máximo 2 días antes de la fecha de cierre para la recepción de ofertas, salvo las que se expidan para ampliar la fecha de vencimiento para la recepción de ofertas, las que se podrán emitir hasta un (1) día hábil antes de la fecha de c ierre para la recepción de las ofertas. Cierre La oferta técnica y económica se deberá entregar por medio del correo electrónico juan.martelo@afinia.com.co a más tardar el 15 de septiembre de 2025 (Hora Legal Colombiana). http://horalegal.inm.gov.co/ Servicios 2025 -02-15 Servicios Página 7 de 52 Se deberá diligenciar directamente en la Plantilla Excel enviada por medio de correo e"
+    },
+    {
+      "process_id": "Pliego",
+      "doc_id": "9015-Concepto de Arquitectura",
+      "doc_name": "unknown",
+      "doc_type": "arquitectura_solucion",
+      "chunk_index": 4,
+      "score": 0.8591755,
+      "content": "automatizaciones dentro de la misma herramienta , lo cual se requiere en varias partes del proceso para implementar tareas repetitivas y humanas que hoy asume el proceso. 7.4 Ajustar aplicación actual “Liquidación Fabrica Software ” Esta alternativa consiste en que a partir de un desarrollo existente se adicionen otras funcionalidades requeridas para que se c ubra la gestión de fa cturación de servicios prestados a las filiales. La aplicación actual apoya la liquidación de los servicios provistos por contratos de fabricación de software, soportando funcionalidades como la gestión de requerimientos de desarrollo y soporte, solicitudes de cotización, respuesta de los proveedores a las cotizaciones, administr ación de actas de trabajo, actas de aceptación y liquidación, visualización y control de los ANS (Acuerdos de Niveles de Servicio) establecidos para la ejecución de los contratos. Adicionalmente, esta aplicación está desarrollada en C#.NET como lenguaje de programación para el Front y la capa de negocios y como motor de base de datos se soporta en SQL Server 2019. A nivel de componentes de tecnología se cuenta con soporte y no se tiene obsolescencia , además la aplicación es Web Onpremis es que corre en los navegadores soportados por EPM . Ventajas • Permite la autenticación por medio del Directorio Activo. • Ya se tiene una base sobre la cual construir nuevas funcionalidades, además se cuenta con el conocimiento y dominio del desarrollo por parte del equipo de TI de EPM. • Se disminuye el costo y esfuerzo, por lo anteriormente mencionado. • Se garantiza la trazabilidad y logs de auditoría. • Se puede habilitar la capacidad multiempresa. Desventajas EPM – DIRECCIÓN ESTRATEGIA Y ARQUITECTURA Concepto de Arquitectura Análisis de alternativas – Optimización herramientas proceso de fa cturación servicios filiales VERSIÓN < 1.0> PÁGINA 13 de 1 7 • La solución actual no se soporta con componentes de nube. • Esfuerzos de desarrollo, soporte, actualización y mantenimiento en comparación con otras alternativas. • Las automatizaciones que se realicen deberán licenciarse de forma independiente ya que no hay una integración nativa de tecn ologías. • La aplicación está hecha a la medida de contratación de fábrica de software, esto quiere decir que EPM actúa en calidad de contratante de servicios y no de contratista como lo e xige hoy la naturaleza del proceso y necesidad que se está revisando. • Hay que realizar varios ajustes como, por ejemplo: Validación de los contratos (ARIBA y NEON) y esto implica adherir más desarrollo en términos de integraciones. • Este sistema no llega hasta la tarea de prefacturación, lo cual es una de las funcionalidades base del proceso. • Hay que construir integraciones con Qlik, ERP y otros sistemas, lo cual compromete la estabilidad y funcionamiento actual. • Así se hagan los ajustes solicitados a esta aplicación, la manualidad que hoy asume el proceso no se eliminaría ya que no hay forma de real izar la depuración de archivos de Excel. • Cuando se generan las actas de trabajo para las fábricas de software se hacen con unas plantillas fijas hechas a la medida del contrato con fábrica. Si fuéramos a utilizar esta aplicación para el proceso de facturación de servicios a las filiales, implicaría modificar la arquitectura de la solución y el modelo de datos. 8 EVALUAC IÓN COMPARATIV A DE ALTERNATIVAS Como parte d e este análisis , se debe realizar una validación funcional y de capacidades que deberá tener la solución a proponer, con el fin de garantizar el cubrimiento de las necesidades de manera integral. Esto debido a que varias alternativas analizadas cumplen con la mayoría de las capacidades requeridas . Para es ta evaluación se deben tener en cuenta los siguientes aspectos : 8.1 Resumen de historias de usuarios y capacidades requeridas • H1: Integración con ARIBA para obtener información de las actas de transacción. Esta necesidad incluye la actualización del modelo actual para que apunte a la nueva fuent"
+    },
+    {
+      "process_id": "Pliego",
+      "doc_id": "Hub Finanzas marzo 2025",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 0,
+      "score": 0.85402715,
+      "content": "DOCUMENTO DE CONDICIONES PARA SOLICITAR, EVALUAR Y ADJUDICAR ÓRDENES DE ENTREGA DE PROYECTOS INVITACIÓN En desarrollo de los contratos abiertos de Analítica le invitamos a presentar oferta Técnica de acuerdo con los precios establecidos en el contrato, para la prestación de servicios asociados a las soluciones no vinculadas con el ERP SAP de ISA y sus empresas. Las ofertas deberán ser presentadas el día 07 de abril del 2025, a más tardar al mediodía, hora de la República de Colombia. ALCANCE DE LA SOLICITUD El alcance de la presente solicitud comprende la prestación de servicios descritos a continuación: CONDICIONES TÉCNICAS Proyecto 1. Automatización Consolidación Deuda El proceso actual de consolidación de deuda en ISA requiere la recopilación y conciliación manual de datos provenientes de múltiples filiales, lo que consume una cantidad significativa de horas hombre y presenta riesgos de errores humanos. La necesidad de un proyecto de mejora radica en automatizar y optimizar este proceso, liberando tiempo para el personal y mitigando riesgos asociados con la manipulación manual de datos. Alcance: El proyecto abarcará la creación de una base de datos centralizada y automatizada que consolide la información de deuda de todas las filiales de ISA. Esta base de datos se integrará con las herramientas existentes como SAC, SAP BW y BPC, permitiendo la actualización y consulta de datos en tiempo real. Además, se desarrollarán reportes automatizados y tableros de control para facilitar la visualización y análisis de la información consolidada. Funcionalidades: Integración de Datos: Conexión automática con SAC, SAP BW y BPC para la extracción y actualización de datos de deuda. Base de Datos Centralizada: Almacenamiento de toda la información de deuda en una base de datos única y accesible. Automatización de Reportes: Generación automática de reportes trimestrales y anuales, así como reportes personalizados según las necesidades de los usuarios. Tableros de Control: Visualización interactiva de datos a través de tableros de control en Power BI, permitiendo un análisis detallado y actualizado. Conciliación Automática: Herramientas para la conciliación automática de saldos y costos amortizados, reduciendo la necesidad de intervención manual. Resultados Esperados: Disminución significativa del tiempo dedicado a la recopilación y conciliación manual de datos. Reducción de errores humanos y mejora en la precisión de los datos consolidados. Facilitar la toma de decisiones estratégicas mediante el acceso a datos precisos y actualizados. Criterios de Aceptación: Integración Completa: La solución debe integrarse completamente con SAC, SAP BW y BPC, permitiendo la extracción y actualización automática de datos. La información consolidada debe ser precisa y estar libre de errores. Generación de reportes: Los informes mensuales, trimestrales y anuales deben generarse automáticamente y estar disponibles en el tablero de BI y para descargar en formato Excel. Este tablero de BI debe ser intuitivo y accesible para todos los usuarios autorizados, permitiendo un análisis detallado y actualizado. Proyecto 2. Earnings at Risk (EaR) Contexto: Desde ISA se realiza de manera periódica el análisis de impacto de variables de riesgo de mercado en cada una de las compañías relevantes tanto en la utilidad neta como en el flujo de caja, tanto a nivel individual como a nivel consolidado. En ese proceso se analizan las compañías relevantes (alrededor de 10 empresas, incluyendo aquellas que mantienen subsidiarias y/o concesionarias) y se determina mediante el apoyo de Excel y de la herramienta @Risk, tocando los modelos de cada compañía. Por lo anterior, se busca: Mejorar el proceso de recolección y centralización de información de variables de riesgo de mercado analizado para cada compañía. Estructurar de manera técnica la forma de integrar esquemas alternos de P&G y de flujo de caja por empresa para minimizar la necesidad de modelar las variaciones a través de los "
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN V3",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 1,
+      "score": 0.8499318,
+      "content": "abarca la configuración, soporte y evolución del sistema encargado de gestionar los procesos comerciales de energía, agua y gas, incluyendo modalidades prepago y facturación de terceros. También se incluyen integraciones para la gestión de servicios, cobros y financiaciones, así como la participación en actualizaciones de versión o migraciones futuras. Los servicios ofrecidos comprenden desarrollo a la medida —desde el levantamiento de requisitos hasta la puesta en producción— y soporte técnico y funcional para garantizar la operación continua del sistema. Esto incluye atención de incidentes, mantenimiento perfectivo, generación de reportes, carga de datos, desarrollo de scripts y transferencia de conocimiento. Además, se han implementado prácticas modernas como el versionamiento en GIT, despliegue continuo con Azure y análisis de calidad de código con SonarQube. Entre los logros destacados se encuentran más de 5.997 solicitudes atendidas, 270 desarrollos finalizados con 100% de cumplimiento en fechas de entrega, y un 98% de efectividad en la atención de incidencias en menos de 24 horas. También se han logrado mejoras funcionales y técnicas significativas, como la optimización de procesos contables y de impresión, y la conformación de células ágiles de trabajo que han incrementado la velocidad y calidad de las entregas. PROMIGAS S.A. E.S.P Global MVM desde el 2024 como Partner Platinum de OPEN, venimos prestando los servicios sobre la plataforma Open SmartFlex desarrollando dos contratos a través de Promigas para SURTIGAS, uno cuyo objeto es Célula especializada para servicios de soporte y desarrollo por bolsa de horas sobre la plataforma OSF 7.07 para STG”, OC 7500004899, y un segundo contrato cuyo objeto es el desarrollo del requerimiento, REQ1: Visita de Gestión por Pago, sobre el sistema OSF 7.07 también para STG, OC 7500005047, para realizar el levantamiento del requerimiento, ejecutar análisis, diseño, desarrollo, pruebas, entrega en pruebas y garantía, ambos contratos están actualmente en desarrollo. EMCALI EICE – ESP Durante el año 2023 según Aceptación de oferta AO No. 200-AO-2089-2023 y el 2024 hasta diciembre 31 de 2024, según aceptación de oferta AO No. 200-PS-1518-2024 se prestaron los servicios de soporte sobre OSF 6.01.004 al contrato con Emcali cuyo objeto es prestar servicios profesionales especializados de ingeniería en tecnologías de la información y las comunicaciones, para realizar levantamiento de requerimientos, ejecutar análisis, diseño, desarrollo, pruebas, implementación y garantía del servicio de nivel 2 junto con su respectivo mantenimiento para el aplicativo Open SmartFlex versión 6.1.004, incluyendo el servicio de capacitación a áreas funcionales, transferencia de conocimiento a áreas técnicas de sistemas, con la respectiva documentación técnica y funcional ”Asesorías, Consultorías, Desarrollos de Ingeniería y soporte del Software Open Smartflex”. VEOLIA HOLDING COLOMBIA SA Proyecto 1: Actualmente está realizando un desarrollo personalizado que sea parametrizable sobre Open SmartFlex 8.0, para la recepción y conciliación con los diferentes operadores que a nivel nacional comparten información de la facturación conjunta mensualmente con Veolia correspondiente a facturación, cartera y recaudo, del uno a uno de los usuarios. Esta información la recibe Veolia de múltiples operadores y en diferentes tipos de archivos, lo cuales se deben transformar y dejar en las tablas de OSF 8.0 (facturas, cuentas cobro, cargos, pagos) para que posteriormente Veolia pueda correr los procesos y reportes requeridos Proyecto 2: Estamos realizando los servicios de la \"migración\" sobre Open SmartFlex 7.08.22, de toda la información inherente a facturación de Aseo de las localidades de Agua chica y Pelaya desde la base de datos Origen OSF 7.08.22 Norte de Santander hacia Base de datos destino OSF 7.08.22 Santander, ambas en productivo, con información actualizada y sobre de la versión OSF 7.08.22 EMDUPAR S.A. E.S.P. / AMB "
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN V3-RolesRicardo",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 1,
+      "score": 0.8499318,
+      "content": "abarca la configuración, soporte y evolución del sistema encargado de gestionar los procesos comerciales de energía, agua y gas, incluyendo modalidades prepago y facturación de terceros. También se incluyen integraciones para la gestión de servicios, cobros y financiaciones, así como la participación en actualizaciones de versión o migraciones futuras. Los servicios ofrecidos comprenden desarrollo a la medida —desde el levantamiento de requisitos hasta la puesta en producción— y soporte técnico y funcional para garantizar la operación continua del sistema. Esto incluye atención de incidentes, mantenimiento perfectivo, generación de reportes, carga de datos, desarrollo de scripts y transferencia de conocimiento. Además, se han implementado prácticas modernas como el versionamiento en GIT, despliegue continuo con Azure y análisis de calidad de código con SonarQube. Entre los logros destacados se encuentran más de 5.997 solicitudes atendidas, 270 desarrollos finalizados con 100% de cumplimiento en fechas de entrega, y un 98% de efectividad en la atención de incidencias en menos de 24 horas. También se han logrado mejoras funcionales y técnicas significativas, como la optimización de procesos contables y de impresión, y la conformación de células ágiles de trabajo que han incrementado la velocidad y calidad de las entregas. PROMIGAS S.A. E.S.P Global MVM desde el 2024 como Partner Platinum de OPEN, venimos prestando los servicios sobre la plataforma Open SmartFlex desarrollando dos contratos a través de Promigas para SURTIGAS, uno cuyo objeto es Célula especializada para servicios de soporte y desarrollo por bolsa de horas sobre la plataforma OSF 7.07 para STG”, OC 7500004899, y un segundo contrato cuyo objeto es el desarrollo del requerimiento, REQ1: Visita de Gestión por Pago, sobre el sistema OSF 7.07 también para STG, OC 7500005047, para realizar el levantamiento del requerimiento, ejecutar análisis, diseño, desarrollo, pruebas, entrega en pruebas y garantía, ambos contratos están actualmente en desarrollo. EMCALI EICE – ESP Durante el año 2023 según Aceptación de oferta AO No. 200-AO-2089-2023 y el 2024 hasta diciembre 31 de 2024, según aceptación de oferta AO No. 200-PS-1518-2024 se prestaron los servicios de soporte sobre OSF 6.01.004 al contrato con Emcali cuyo objeto es prestar servicios profesionales especializados de ingeniería en tecnologías de la información y las comunicaciones, para realizar levantamiento de requerimientos, ejecutar análisis, diseño, desarrollo, pruebas, implementación y garantía del servicio de nivel 2 junto con su respectivo mantenimiento para el aplicativo Open SmartFlex versión 6.1.004, incluyendo el servicio de capacitación a áreas funcionales, transferencia de conocimiento a áreas técnicas de sistemas, con la respectiva documentación técnica y funcional ”Asesorías, Consultorías, Desarrollos de Ingeniería y soporte del Software Open Smartflex”. VEOLIA HOLDING COLOMBIA SA Proyecto 1: Actualmente está realizando un desarrollo personalizado que sea parametrizable sobre Open SmartFlex 8.0, para la recepción y conciliación con los diferentes operadores que a nivel nacional comparten información de la facturación conjunta mensualmente con Veolia correspondiente a facturación, cartera y recaudo, del uno a uno de los usuarios. Esta información la recibe Veolia de múltiples operadores y en diferentes tipos de archivos, lo cuales se deben transformar y dejar en las tablas de OSF 8.0 (facturas, cuentas cobro, cargos, pagos) para que posteriormente Veolia pueda correr los procesos y reportes requeridos Proyecto 2: Estamos realizando los servicios de la \"migración\" sobre Open SmartFlex 7.08.22, de toda la información inherente a facturación de Aseo de las localidades de Agua chica y Pelaya desde la base de datos Origen OSF 7.08.22 Norte de Santander hacia Base de datos destino OSF 7.08.22 Santander, ambas en productivo, con información actualizada y sobre de la versión OSF 7.08.22 EMDUPAR S.A. E.S.P. / AMB "
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM - Cotizacion Migracion Open",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 3,
+      "score": 0.8481243,
+      "content": "de performance, pruebas de seguridad, pruebas integrales, revisiones pares, instalación, configuración, capacitación y puesta en producción de nuevos módulos o personalizaciones, estabilización o evolución y mejoramiento de la aplicación. Servicios de soporte de aplicaciones y paquetes de software de TI: El servicio de soporte atiende tareas que surgen de la operación diaria del aplicativo o paquetes que requiere atención inmediata para garantizar el buen funcionamiento. Las actividades de este servicio de soporte de aplicaciones y paquetes de software de TI son: Atención y solución de incidentes, problemas y disponibilidad con aplicaciones o paquetes de software: los servicios se prestan cuando se da un mal funcionamiento de la aplicación, la no disponibilidad (parcial o total) de la aplicación, pérdida de información (puede implicar acceder y/o modificar datos), errores de usuarios o de integración con otros aplicativos, configuración de infraestructura (servidores, bases de datos o sistema operativo), es decir, actividades que se realizan para encontrar y corregir un error en una función o característica de la aplicación o en una parametrización, configuración y/o personalización de un paquete de software. Estos incidentes son recibidos a través de la mesa de servicios del Centro de Servicios Compartido donde se hace un análisis de la solicitud, un escalamiento a desarrollo o se da una solución, una consulta a los arquitectos o diseñadores de la aplicación, cuando sea necesario, de modo que se pueda solucionar el incidente y se brinden las soluciones acordes a las definiciones de ésta. Se debe mantener, además, el servicio disponible para los usuarios internos o externos. Mantenimiento Perfectivo: Actividad que es realizada con el objetivo de mejorar funciones o características de un producto de software para hacerlo más eficiente, más efectivo o fácil de mantener, como, por ejemplo: afinaciones de los aplicativos para mejorar el rendimiento o mejoramiento de los esquemas de seguridad, mejoras estéticas en los aplicativos, solución causa-raíz, entre otros. Otras actividades como: generación de reportes específicos por demanda, carga y conversión de información, desarrollo de scripts para modificación de información. Soporte funcional como resolución de consultas sobre aspectos funcionales, técnicos y operativos de los aplicativos, visitas y acompañamiento en sitio a los clientes y usuarios de TI. Monitoreo de la aplicación, interacción y coordinación con otros proveedores vinculados con el aplicativo. Revisión de la configuración y parametrización de los sistemas operativos, motores de base de datos e infraestructura de servidores con el fin de que el aplicativo funcione adecuadamente de acuerdo con los diseños y arquitecturas. Transferencia de conocimiento: A través de estos servicios se habilitan actividades de transferencia de conocimiento en temas relacionados con procesos y marcos teóricos asociados al desarrollo y soporte de servicios de aplicaciones de TI, o con los mismos servicios de aplicaciones desarrollados o soportados por el cliente. Servicios de implantación de paquetes de software: Las actividades y procesos de este servicio incluyen la formulación de la visión y caso de negocio, ingeniería de requisitos, diseño general y detallado de la arquitectura del paquete (incluye arquitectura de infraestructura TI), parametrización, integración con otros paquetes o aplicativos, personalización del paquete, pruebas, instalación, configuración, capacitación y estabilización, así como su evolución y actualización de versiones y mejoramiento de las personalizaciones. Otros servicios especializados: Adicional a los servicios previamente mencionados, se podrán solicitar, entre otras, actividades tales como: Revisión de entregables de otros proveedores de este contrato, revisiones técnicas especializadas de arquitecturas de soluciones, análisis de optimización del portafolio de aplicaciones, análisis de la experiencia del c"
+    },
+    {
+      "process_id": "RFI",
+      "doc_id": "GlobalMVM-Propuesta AFINIA SERVICIO DE GOBERNANZA CALIDAD Y MIGRACIÓN",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 4,
+      "score": 0.8476745,
+      "content": "de Registro de Fronteras desde una plataforma basada en SharePoint 2010 hacia una arquitectura moderna. Se destaca particularmente el uso de inteligencia artificial y automatización en el modelamiento de datos, validación de integridad, optimización de consultas, control de consistencia y monitoreo predictivo de cargas de trabajo, lo que permite anticipar fa llos, optimizar el rendimiento de APIs y garantizar migraciones de datos limpias y confiable s. Propuesta Gobierno de Datos y Migración Sistema Comercial Página 13 de 43 En conjunto, se trata de un proyecto de alta criticidad tecnológica y estratégica, que transforma un sistema vital para la operación institucional en una plataforma robusta, flexible y sostenible en el tiempo, eliminando totalmente la dependencia de ShareP oint y adoptando estándares modernos de seguridad, trazabilidad y eficiencia apoyados en IA y cloud computing. 1.6 Clientes Referencia Global MVM presta sus servicios en cuatro pilares estratégicos que responden a las necesidades del negocio de CARIBEMAR DE LA COSTA S.A.S. E.S.P. (en Adelante AFINIA ), como lo son: 1. Aceleración Estratégica con IA: Definir y trazar la ruta más rápida y efectiva para la transformación digital , desde la planificación , diseñ o de una arquitectura inteligente y escalable. 2. Potenciamiento con Inteligencia Artificial y Datos: Inyectamos inteligencia en los procesos y plataformas para desbloquear un nuevo nivel de eficiencia y toma de decisiones. 3. Ingeniería de Soluciones de Próxima Generación: Diseña r, Construi r e Implementa r las herramientas y servicios digitales incrementalmente . En desarrollo se incorporan tecnologías avanzadas convergentes para aplicaciones y también sistemas digitales integrados y seguros, listos para ser potenciados con inteligencia que posibilitan la transformación de los negocios energéticos. 4. Operación y Evolución de Sistemas Digitales: Se potencializa la inversión tecnológica para que genere valor a largo plazo. Más que un soporte se busca la mejora continua de las plataformas. Global MVM presenta a los clientes del sector eléctrico de varios países y en las diferentes funciones de la cadena de valor del sector eléctrico que reciben nuestros servicios Propuesta Gobierno de Datos y Migración Sistema Comercial Página 14 de 43 Figura No 3. Principales Clientes del Sector Eléctrico de Global MVM 2. Entendimiento Necesidad En la actualidad, los datos se han convertido en un activo estratégico para las organizaciones. La creciente digitalización, la demanda por decisiones basadas en evidencia y la necesidad de cumplir con regulaciones requieren una gestión formal y eficiente de los datos. Actualmente, AFINIA cuenta con una base de datos comercial que contiene aproximadamente 6 terabytes de información, con un índice estimado de confiabilidad del 60%. Este nivel de calidad compromete el uso estratégico de los datos, limita la toma de decisiones acertadas y gene ra riesgos operativos y reputacionales. Por tal motivo, Global MVM presenta una propuesta con tres componentes: Gobierno de datos y Migración (ingesta) de datos comerciales . 3. Propuesta Técnica GLOBAL MVM ha llevado a cabo una revisión detallada y comprensiva de las necesidades y requisitos establecidos por AFINIA , conforme al documento de especificaciones técnicas “005_Especificaciones_Tecnicas.pdf”. A partir de este análisis, y con base en sus capacidades técnicas y experiencia en proyectos similares, GLOBAL MVM presenta la siguiente propuesta, en la cual se detallan las actividades necesarias para la ejecución del servicio de Gobernanza, Calidad y Migración de Datos . La propuesta ha sido diseñada para dar cumplimiento integral a los requerimientos definidos por AFINIA , incorporando metodologías, entregables y prácticas alineadas con los objetivos del proyecto. Asimismo, GLOBAL MVM manifiesta su aceptación expresa del seguimiento y reporte de los Indicadores Clave de Desempeño (KPIs) definidos en la sección 5.4 del documento de es"
+    },
+    {
+      "process_id": "RN-TYD-0753-2 Alquiler Infraestructura - Postes-Fase III",
+      "doc_id": "EPM-AlquilerInfraestructura-Arquitectura-V4",
+      "doc_name": "unknown",
+      "doc_type": "arquitectura_solucion",
+      "chunk_index": 2,
+      "score": 0.84631395,
+      "content": "on-premise. Permite la integración de sistemas internos sin comprometer la red local. Sistemas on-premise (MDE y Activos Cercanos): aplicaciones internas corporativas que son consumidas mediante endpoints seguros a través de API Management y un gateway híbrido. Flujo Operativo 1. Carga inicial desde Power App: el usuario selecciona y envía un archivo .zip que incluye imágenes, un shapefile con coordenadas geográficas, y un documento .docx. 2. Procesamiento en Web App: Se descomprime el archivo. Se extraen datos desde el .docx usando OpenXML. Las imágenes y archivos se almacenan en la capa Bronze del Data Lake. Se publican los metadatos iniciales en SQL Server. 2a. Consulta y actualización de resultados: la misma Web App permite al usuario consultar información procesada previamente desde SQL o desde los modelos. 3. Publicación de evento: la Web App publica un mensaje en Service Bus notificando que los datos están listos para procesamiento. 4. Ejecución del procesamiento: la Function App escucha el evento y lanza un Job en Databricks. 5. Procesamiento en notebooks: Se ejecutan notebooks de clasificación, similitud y tipo. Se realiza consulta a la API de Google Street View para obtener imágenes comparativas. Se valida visualmente cada imagen mediante Azure Custom Vision. 6. Persistencia del resultado: Los resultados se escriben en Delta Tables en Silver y Gold. En paralelo, el notebook realiza un HTTP PATCH hacia la Web App, enviando los datos finales para ser persistidos en SQL Server. 7. Consulta a sistemas on-premise: durante o después del proceso, la Web App puede consultar los sistemas MDE y Activos Cercanos a través de API Management para enriquecer los datos. Gobierno y monitoreo: Unity Catalog mantiene el control de acceso, versionado y estructura de los datos almacenados. Application Insights y los logs operativos permiten trazar todo el ciclo del pipeline. Extracción de datos de fuentes documentos Word y/o PDF Como parte del proceso de ingestión inicial, la solución contempla la extracción automática de información contenida en documentos adjuntos al archivo ZIP, los cuales pueden ser tanto en formato Word (.docx) como PDF. Para documentos Word, se emplea la librería OpenXML SDK, que permite acceder de manera estructurada a los textos, tablas y metadatos. En el caso de documentos PDF, se considera el uso de librerías como PdfPig o iText7 dentro del ecosistema .NET, orientadas a la lectura y extracción de texto digital. Sin embargo, dado que la estructura y calidad de los archivos pueden variar, será necesario realizar pruebas de concepto sobre muestras reales para evaluar la precisión de la extracción. Si el resultado no garantiza un nivel aceptable de certeza o los documentos presentan formatos no estructurados (escaneados o con ruido visual), se deberá considerar el uso de Azure Document Intelligence, que ofrece capacidades de lectura semántica avanzada y extracción basada en modelos entrenados sobre documentos complejos. Se considera el uso de Python en lugar del C#, para ello se deberá realizar la identificación de las liberarías que permitan realizar la extracción de los datos de archivos PDF y/o Word. Consideraciones Gestión de Accesos: Configurar roles en AAD para implementar el principio de privilegio mínimo. Documentación: Generar guías de uso y mantenimiento para garantizar una adopción fluida por parte de los usuarios. Rotación de Secretos: Configurar políticas de rotación automática en Azure Key Vault. Supuestos Las imágenes y documentos cargados estarán en formatos compatibles con los servicios de Azure Custom Vision y Computer Vision. Los servicios en la nube de Azure, incluidos Service Bus, Web Apps, Key Vault y el ecosistema de Databricks , estarán disponibles con alta disponibilidad durante toda la operación del sistema. Los flujos de procesamiento están diseñados para operar con datos provenientes exclusivamente de fuentes internas o controladas. Restricciones Técnicas La solución está limitada a la u"
+    },
+    {
+      "process_id": "RN-TYD-0753-2 Alquiler Infraestructura - Postes-Fase III",
+      "doc_id": "RN-TYD-0753-2 - AlquilerInfraestructura - v3",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 0,
+      "score": 0.8454484,
+      "content": "Propuesta de Servicios Contrato de Fábrica de Software Contrato EPM CW287481 Grupo 2: Disruptivas 1 de 19 1. Información general Fecha elaboración 13 de junio de 2025 Cliente EPM Unidad informática Dirección Soluciones Digitales Sistema de información Proyecto Actualización de la red alquiler infraestructura Analista de Evaluación Javier Ignacio Morales Guerra Servicio solicitado Desarrollo de software Proceso solicitado DERS RN-TYD-0753 -2 Costeo Tiempo y materiales Código Solicitud 10039 Líder Técnico Germán Augusto Niebles Álvarez 2. Lo que vamos a resolver Actualmente, EPM cuenta con una infraestructura de postes que se alquila a diferentes cableoperadores. Durante el proceso de validación de la información, es necesario corroborar los postes usados por los diferentes proveedores para actualizar la informaci ón de la red en el Modelo Digital de Energía. Esta validación de información toma mucho tiempo por lo que se hace necesario automatizar la comparación de imágenes tomadas en campo por los diferentes contratistas vs las imágenes almacenadas en EPM, usando m odelos de inteligencia artificial para el reconocimiento de imágenes. 3. Alcance Desarrollo fase III con las siguientes actividades: Actualización del Modelo Digital de Energía usando como base el proceso definido. • Que exista el software que ejecute el proceso definido. • El diagrama implementado estará en ambiente no productivo y en ambiente productivo. • Contará con las evidencias de las pruebas unitarias y las pruebas integrales. • Deberá tener los artefactos en Azure DevOps. • Cada punto de ejecución del proceso debe ser registrado en un almacenamiento. Interfaz de carga de un shapefile • Interfaz web para cargar el shapefile. • En la carga se debe llevar el zip al sistema de almacenamiento. • Se debe efectuar una descompresión del zip para que quede estandarizado. También las fotos y el pdf o word Crear los componentes requeridos en Databricks para ejecutar la similitud • El proceso de similitud deberá ejecutarse en databricks como un servicio. • Deberá estar en los ambientes no productivo y productivo. • Deberá tener el código en Azure DevOps. • Deberá tener pruebas unitarias y pruebas integrales. Propuesta de Servicios Contrato de Fábrica de Software Contrato EPM CW287481 Grupo 2: Disruptivas 2 de 19 Interfaz de comparación de valores y Actualización de la Bitácora • Debe tener un detalle de lo ejecutado en la carga del zip principal. Debe mostrar los logs de todo lo que se procesó. • Debe tener una página que muestre por bloques de registros (por ejemplo 4 registros - configurable), las fotos, el indicador de si la foto cumple y todos los atributos descritos en la pantalla (ver “ Tablero de interacción con la bitácora” descrito en la sección 8. Anexos. • No es un reporte, es un a interfaz de comparación y actualización de lo que quedó registrado en la bitácora. Generación de archivos txt • Habilitar una página para que, dada una solicitud cargada, se puedan generar los archivos de atributos generales, arrendamiento y normas usando los resultados actualizados en la bitácora. Almacenamiento de fotos del GPS • Se deben almacenar las fotos en el lago de datos y que queden identificadas con el FID del poste localizado en el proceso de alquiler. Despliegue de los servicios Custom Vision • Desplegar los servicios Custom Vision en ambiente de Producción. Este documento presenta la arquitectura candidata para la solución de análisis de similitud de imágenes en el contexto del proceso de alquiler de infraestructura. La propuesta busca integrar de forma controlada y segura los diferentes componentes técnicos que permiten automatizar la recepción, procesamiento, clasificación y exposición de resultados basados en imágenes georreferenciadas, utilizando tecnologías de Microsoft Azure y servicios cognitivos. La solución se estructura sobre una lógica moderna orientada a microservicios y procesamiento distribuido, garantizando trazabilidad, escalabilidad y gobernanza de da"
+    },
+    {
+      "process_id": "RFP",
+      "doc_id": "13 - GlobalMVM Propuesta Gobernanza - Calidad - Migracion",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 13,
+      "score": 0.84445184,
+      "content": "o superior al 70%, según los valores establecidos entre el cliente y el fabricante del sistema NCIS. Si la efectividad es menor, se añadirá un ciclo adicional de pruebas por cada 10 puntos porcentuales por debajo del 70%. Por ejemplo: o Entre 60% y 69%: se suma 1 ciclo adicional, o Entre 50% y 59%: se suman 2 ciclos adicionales, o Entre 40% y 49%: se suman 3 ciclos adicionales, y así sucesivamente. Durante la fase de estabilización, se promueve la mejora continua mediante el monitoreo de incidentes y ajustes incrementales, con el fin de consolidar la calidad y efectividad del sistema NCIS en operación. Propuesta Gobierno de Datos y Migración Sistema Comercial Página 38 de 38 7.1 Condiciones Económicas y Comerciales 1. Los valores son en pesos colombianos y no incluyen impuestos. 2. Esta propuesta está vigente por 90 días. 3. El valor anterior incluye los precios y tarifas para el 2025 y 2026. 4. El horario para la prestación del servicio de implementación es de lunes a viernes de 8 am a 5 pm hora Colombia, no incluye los festivos y horas de disponibilidad. De requerirse, estás serán cotizadas por parte de Global MVM de manera independiente 5. La prestación del servicio de manera general será realizada de forma remota, con visitas presenciales programadas durante la ejecución del proyecto . 6. Esta propuesta no incluye actividades de configuración de hardware o software de servidores o redes ON premise. 7. Los cambios de alcance o de funcionalidades deben ser solicitados formalmente y el impacto debe ser aprobado por AFINIA y Global MVM. En caso de requerirse servicios adicionales a los definidos Global MVM presentará una propuesta comercial y AFINIA realiza rá la aprobación y respectiva formalización."
+    },
+    {
+      "process_id": "RN-TYD-0753-2 Alquiler Infraestructura - Postes-Fase III",
+      "doc_id": "EPM-AlquilerInfraestructura-Arquitectura-V3",
+      "doc_name": "unknown",
+      "doc_type": "arquitectura_solucion",
+      "chunk_index": 2,
+      "score": 0.84342116,
+      "content": "on-premise. Permite la integración de sistemas internos sin comprometer la red local. Sistemas on-premise (MDE y Activos Cercanos): aplicaciones internas corporativas que son consumidas mediante endpoints seguros a través de API Management y un gateway híbrido. Flujo Operativo 1. Carga inicial desde Power App: el usuario selecciona y envía un archivo .zip que incluye imágenes, un shapefile con coordenadas geográficas, y un documento .docx. 2. Procesamiento en Web App: Se descomprime el archivo. Se extraen datos desde el .docx usando OpenXML. Las imágenes y archivos se almacenan en la capa Bronze del Data Lake. Se publican los metadatos iniciales en SQL Server. 2a. Consulta de resultados: la misma Web App permite al usuario consultar información procesada previamente desde SQL o desde los modelos. 3. Publicación de evento: la Web App publica un mensaje en Service Bus notificando que los datos están listos para procesamiento. 4. Ejecución del procesamiento: la Function App escucha el evento y lanza un Job en Databricks. 5. Procesamiento en notebooks: Se ejecutan notebooks de clasificación, similitud y tipo. Se realiza consulta a la API de Google Street View para obtener imágenes comparativas. Se valida visualmente cada imagen mediante Azure Custom Vision. 6. Persistencia del resultado: Los resultados se escriben en Delta Tables en Silver y Gold. En paralelo, el notebook realiza un HTTP PATCH hacia la Web App, enviando los datos finales para ser persistidos en SQL Server. 7. Consulta a sistemas on-premise: durante o después del proceso, la Web App puede consultar los sistemas MDE y Activos Cercanos a través de API Management para enriquecer los datos. Gobierno y monitoreo: Unity Catalog mantiene el control de acceso, versionado y estructura de los datos almacenados. Application Insights y los logs operativos permiten trazar todo el ciclo del pipeline. Extracción de datos de fuentes documentos Word y/o PDF Como parte del proceso de ingestión inicial, la solución contempla la extracción automática de información contenida en documentos adjuntos al archivo ZIP, los cuales pueden ser tanto en formato Word (.docx) como PDF. Para documentos Word, se emplea la librería OpenXML SDK, que permite acceder de manera estructurada a los textos, tablas y metadatos. En el caso de documentos PDF, se considera el uso de librerías como PdfPig o iText7 dentro del ecosistema .NET, orientadas a la lectura y extracción de texto digital. Sin embargo, dado que la estructura y calidad de los archivos pueden variar, será necesario realizar pruebas de concepto sobre muestras reales para evaluar la precisión de la extracción. Si el resultado no garantiza un nivel aceptable de certeza o los documentos presentan formatos no estructurados (escaneados o con ruido visual), se deberá considerar el uso de Azure Document Intelligence, que ofrece capacidades de lectura semántica avanzada y extracción basada en modelos entrenados sobre documentos complejos. Consideraciones Gestión de Accesos: Configurar roles en AAD para implementar el principio de privilegio mínimo. Documentación: Generar guías de uso y mantenimiento para garantizar una adopción fluida por parte de los usuarios. Rotación de Secretos: Configurar políticas de rotación automática en Azure Key Vault. Supuestos Las imágenes y documentos cargados estarán en formatos compatibles con los servicios de Azure Custom Vision y Computer Vision. Los servicios en la nube de Azure, incluidos Service Bus, Web Apps, Key Vault y el ecosistema de Databricks , estarán disponibles con alta disponibilidad durante toda la operación del sistema. Los flujos de procesamiento están diseñados para operar con datos provenientes exclusivamente de fuentes internas o controladas. Restricciones Técnicas La solución está limitada a la utilización de tecnologías y servicios proporcionados por Microsoft Azure, siguiendo los lineamientos corporativos de EPM. Adicionalmente, el diseño debe ajustarse a los costos operativos definidos para e"
+    },
+    {
+      "process_id": "RFP",
+      "doc_id": "13 - GlobalMVM Propuesta Gobernanza - Calidad - Migracion",
+      "doc_name": "unknown",
+      "doc_type": "propuesta_tecnica",
+      "chunk_index": 1,
+      "score": 0.8419597,
+      "content": "empresa altamente innovadora. Premio Competitividad Exportadora – Fedesoft Condecoración Manuel Murillo Toro – Ministerio de la Información y las Comunicaciones Es miembro de las juntas directivas de los grupos de estudio del sector eléctrico CIGRÉ y del Clúster de Energía Sostenible de Medellín y Antioquia. Propuesta Gobierno de Datos y Migración Sistema Comercial Página 6 de 38 Tiene la más alta certificación de OPEN, Open Platinum Services Partner, lo que permite apoyar a las empresas de servicios públicos más grandes de Colombia usuarias del Open Smart Flex (Sistema de Información de Clientes – CIS). Es Partner de la solución de medición de hidrología Aquatic Informatics. 1.3 Experiencia en soporte en MVM Energy Suite Desde su entrada en operación en el año 2016, GLOBAL MVM tiene un producto propio que se clasifica como una solución digital para clientes y se denomina MVM Energy Suite. MVM Energy Suite ha permitido que los comercializadores, suministradores calificados y generadores de energía en el mercado mayorista garanticen y mejoren la prestación del servicio, cumplir con la normatividad vigente del sector eléctrico relacionada con la facturación, gestión de la telemedida, pronósticos, facturación electrónica, contr atos y generar ofertas con valor a los clientes de energía, gestionar oportunamente la información con el operador y administrador del mercado, ofrecer servicios de valor agregado a sus clientes, mantener la sostenibilidad y competitividad del negocio, pro teger los ingresos del negocio mediante la liquidación oportuna y precisa de los todos los conceptos de pago. A través de MVM Energy Suite, sus nuestros clientes generan anualmente más de 40.000 facturas y administran más de 2.800 contratos, los cuales representan una carga significativa para el sistema. Esta experiencia nos permite comprender en profundidad los modelos de datos asociados a la gestión comercial de clientes del sector eléctrico en Colombia y México. Figura 2. Casos de Éxito Energy Suite 1.4 Experiencia en Soporte en Open Smart Flex Open Smartflex es una plataforma integral diseñada por OPEN INTELLIGENCE para empresas de servicios públicos y telecomunicaciones, que facilita la gestión de procesos clave como facturación, atención al cliente, cobranzas, operaciones comerciales y gestión de datos de medidores inteligentes. Ofrece soluciones como un Customer Information System (CIS), un Customer Self -Service portal (CSS), y Meter Data Management (MDM). Propuesta Gobierno de Datos y Migración Sistema Comercial Página 7 de 38 En esencia, Open Smartflex busca optimizar las operaciones, mejorar la experiencia del cliente y permitir la implementación de nuevas estrategias comerciales. GLOBAL MVM es el principal partner de OPEN INTELLIGENCE, lo que le permite brindar soporte y servicios a algunas de las empresas de servicios públicos más emblemáticas de Colombia. Esta posición estratégica nos ha dotado de una sólida capacidad para compre nder modelos de datos y reglas de sistemas de información con alta escalabilidad y diversidad. Estas empresas son: Empresas Públicas de Medellín EPM Desde 2018, Global MVM presta servicios de soporte, mantenimiento, evolución y desarrollo de personalizaciones sobre el producto Open SmartFlex para EPM. Este servicio abarca la configuración, soporte y evolución del sistema encargado de gestionar los procesos comerciales de energía, agua y gas, incluyendo modalidades prepago y facturación de terceros. También se incluyen integraciones para la gestión de servicios, cobros y financiaciones, así como la participación en actualizaciones de versión o migracione s futuras. Los servicios ofrecidos comprenden desarrollo a la medida —desde el levantamiento de requisitos hasta la puesta en producción — y soporte técnico y funcional para garantizar la operación continua del sistema. Esto incluye atención de incidentes, mantenimien to perfectivo, generación de reportes, carga de datos, desarrollo de scripts y transferencia de con"
+    }
+  ],
+  "workbook_json": {
+    "sheets": [
+      {
+        "name": "1. Info General",
+        "rows": [
+          {
+            "Campo": "Nombre del Proyecto",
+            "Valor": "Sistema de Gestión de Inventarios"
+          },
+          {
+            "Campo": "Cliente",
+            "Valor": "Cliente de Prueba S.A."
+          },
+          {
+            "Campo": "Sector",
+            "Valor": "Retail"
+          },
+          {
+            "Campo": "Objetivo Principal",
+            "Valor": "Mejorar el control de inventario y reducir pérdidas por desabastecimiento"
+          },
+          {
+            "Campo": "Usuarios Esperados",
+            "Valor": 100
+          },
+          {
+            "Campo": "Productos Gestionados",
+            "Valor": 50000
+          },
+          {
+            "Campo": "Sistemas Existentes",
+            "Valor": "ERP SAP, Sistema de ventas POS"
+          },
+          {
+            "Campo": "Plazo de Entrega",
+            "Valor": "3 meses"
+          },
+          {
+            "Campo": "Presupuesto",
+            "Valor": "Limitado"
+          },
+          {
+            "Campo": "Tipo de Solución",
+            "Valor": "Aplicación web integrada"
+          },
+          {
+            "Campo": "Automatización",
+            "Valor": "Automatización de procesos manuales"
+          },
+          {
+            "Campo": "Integración",
+            "Valor": "Integración con ERP y POS"
+          }
+        ]
+      },
+      {
+        "name": "2. TECNICO",
+        "rows": [
+          {
+            "EPICAS": "Gestión de Inventarios",
+            "Feature": "Visualización de inventario",
+            "Componente_tecnico": "Frontend Web",
+            "Tecnologia": "React + TypeScript",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 8,
+            "Desarrollo": 24,
+            "Calidad": 8
+          },
+          {
+            "EPICAS": "Gestión de Inventarios",
+            "Feature": "Actualización de stock",
+            "Componente_tecnico": "API REST",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 20,
+            "Calidad": 7
+          },
+          {
+            "EPICAS": "Gestión de Inventarios",
+            "Feature": "Carga masiva de productos",
+            "Componente_tecnico": "Backend",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 18,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Gestión de Inventarios",
+            "Feature": "Reporte de inventario",
+            "Componente_tecnico": "Frontend Web",
+            "Tecnologia": "React + TypeScript",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 5,
+            "Desarrollo": 12,
+            "Calidad": 5
+          },
+          {
+            "EPICAS": "Gestión de Inventarios",
+            "Feature": "Gestión de ubicaciones",
+            "Componente_tecnico": "Backend",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 5,
+            "Desarrollo": 14,
+            "Calidad": 5
+          },
+          {
+            "EPICAS": "Gestión de Inventarios",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_batos": null,
+            "Levantamiento_de_requisito": 30,
+            "Desarrollo": 88,
+            "Calidad": 31
+          },
+          {
+            "EPICAS": "Integración con ERP",
+            "Feature": "Sincronización de productos",
+            "Componente_tecnico": "Azure Logic Apps",
+            "Tecnologia": "Azure Logic Apps",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 16,
+            "Calidad": 6
+          },
+          {
+            "EPICAS": "Integración con ERP",
+            "Feature": "Sincronización de stock",
+            "Componente_tecnico": "Azure Functions",
+            "Tecnologia": "Azure Functions",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 6,
+            "Desarrollo": 14,
+            "Calidad": 5
+          },
+          {
+            "EPICAS": "Integración con ERP",
+            "Feature": "Integración con POS",
+            "Componente_tecnico": "Azure API Management",
+            "Tecnologia": "Azure API Management",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 5,
+            "Desarrollo": 12,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Integración con ERP",
+            "Feature": "Notificaciones de errores",
+            "Componente_tecnico": "Backend",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 10,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Integración con ERP",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_batos": null,
+            "Levantamiento_de_requisito": 21,
+            "Desarrollo": 52,
+            "Calidad": 19
+          },
+          {
+            "EPICAS": "Seguridad y Acceso",
+            "Feature": "Autenticación de usuarios",
+            "Componente_tecnico": "Servicio de Autenticación",
+            "Tecnologia": "Azure AD",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 10,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Seguridad y Acceso",
+            "Feature": "Gestión de roles",
+            "Componente_tecnico": "Backend",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 8,
+            "Calidad": 3
+          },
+          {
+            "EPICAS": "Seguridad y Acceso",
+            "Feature": "Auditoría de accesos",
+            "Componente_tecnico": "Backend",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": "Azure SQL Database",
+            "Levantamiento_de_requisito": 3,
+            "Desarrollo": 7,
+            "Calidad": 3
+          },
+          {
+            "EPICAS": "Seguridad y Acceso",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_batos": null,
+            "Levantamiento_de_requisito": 11,
+            "Desarrollo": 25,
+            "Calidad": 10
+          },
+          {
+            "EPICAS": "Reporterías y Analítica",
+            "Feature": "Dashboard de inventario",
+            "Componente_tecnico": "Frontend Web",
+            "Tecnologia": "React + TypeScript",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 4,
+            "Desarrollo": 10,
+            "Calidad": 4
+          },
+          {
+            "EPICAS": "Reporterías y Analítica",
+            "Feature": "Exportación de reportes",
+            "Componente_tecnico": "Backend",
+            "Tecnologia": ".NET Core 8",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 3,
+            "Desarrollo": 8,
+            "Calidad": 3
+          },
+          {
+            "EPICAS": "Reporterías y Analítica",
+            "Feature": "Alertas de inventario bajo",
+            "Componente_tecnico": "Azure Functions",
+            "Tecnologia": "Azure Functions",
+            "Base_de_datos": null,
+            "Levantamiento_de_requisito": 3,
+            "Desarrollo": 7,
+            "Calidad": 3
+          },
+          {
+            "EPICAS": "Reporterías y Analítica",
+            "Feature": "TOTAL",
+            "Componente_tecnico": null,
+            "Tecnologia": null,
+            "Base_de_batos": null,
+            "Levantamiento_de_requisito": 10,
+            "Desarrollo": 25,
+            "Calidad": 10
+          }
+        ]
+      },
+      {
+        "name": "3. Servicios Azure",
+        "rows": [
+          {
+            "Servicio": "Azure App Service",
+            "Categoria": "compute",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Hospedaje de la aplicación web principal para acceso de usuarios."
+          },
+          {
+            "Servicio": "Azure SQL Database",
+            "Categoria": "database",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Almacenamiento estructurado de inventarios, usuarios y transacciones."
+          },
+          {
+            "Servicio": "Azure Storage",
+            "Categoria": "storage",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Almacenamiento de archivos de carga masiva y respaldos."
+          },
+          {
+            "Servicio": "Azure Logic Apps",
+            "Categoria": "integration",
+            "Uso_estimado": "medio",
+            "Criticidad": "alta",
+            "Justificacion": "Orquestación de flujos de integración con ERP SAP y POS."
+          },
+          {
+            "Servicio": "Azure API Management",
+            "Categoria": "integration",
+            "Uso_estimado": "bajo",
+            "Criticidad": "alta",
+            "Justificacion": "Exposición y gestión segura de APIs para integración con sistemas externos."
+          },
+          {
+            "Servicio": "Azure Functions",
+            "Categoria": "compute",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Ejecución de tareas automatizadas y procesamiento de eventos."
+          },
+          {
+            "Servicio": "Azure Key Vault",
+            "Categoria": "security",
+            "Uso_estimado": "bajo",
+            "Criticidad": "alta",
+            "Justificacion": "Gestión segura de secretos y credenciales de integración."
+          },
+          {
+            "Servicio": "Azure Monitor",
+            "Categoria": "monitoring",
+            "Uso_estimado": "medio",
+            "Criticidad": "media",
+            "Justificacion": "Monitoreo de la salud y desempeño de la solución."
+          },
+          {
+            "Servicio": "Azure DevOps",
+            "Categoria": "devops",
+            "Uso_estimado": "medio",
+            "Criticidad": "media",
+            "Justificacion": "Automatización de despliegues y gestión del ciclo de vida del desarrollo."
+          },
+          {
+            "Servicio": "Azure Active Directory",
+            "Categoria": "security",
+            "Uso_estimado": "bajo",
+            "Criticidad": "alta",
+            "Justificacion": "Autenticación y control de acceso de usuarios."
+          },
+          {
+            "Servicio": "Azure Virtual Network",
+            "Categoria": "networking",
+            "Uso_estimado": "bajo",
+            "Criticidad": "media",
+            "Justificacion": "Aislamiento y seguridad de la red para los servicios de la solución."
+          }
+        ]
+      },
+      {
+        "name": "4. ESTIMACIÓN FUNCIONAL",
+        "rows": [
+          {
+            "Modulo": "Inventarios",
+            "Submodulo": "Consulta",
+            "Funcionalidad": "Visualización de inventario",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 24,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Inventarios",
+            "Submodulo": "Actualización",
+            "Funcionalidad": "Actualización de stock",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 20,
+            "Prioridad": "alta",
+            "Dependencias": "Carga masiva de productos"
+          },
+          {
+            "Modulo": "Inventarios",
+            "Submodulo": "Carga Masiva",
+            "Funcionalidad": "Carga masiva de productos",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 18,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Inventarios",
+            "Submodulo": "Ubicaciones",
+            "Funcionalidad": "Gestión de ubicaciones",
+            "Tipo_funcionalidad": "core",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 14,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Inventarios",
+            "Submodulo": "Reportes",
+            "Funcionalidad": "Reporte de inventario",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "ERP",
+            "Funcionalidad": "Sincronización de productos",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 16,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "ERP",
+            "Funcionalidad": "Sincronización de stock",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 14,
+            "Prioridad": "alta",
+            "Dependencias": "Sincronización de productos"
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "POS",
+            "Funcionalidad": "Integración con POS",
+            "Tipo_funcionalidad": "integracion",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Integración",
+            "Submodulo": "Notificaciones",
+            "Funcionalidad": "Notificaciones de errores",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Acceso",
+            "Funcionalidad": "Autenticación de usuarios",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Roles",
+            "Funcionalidad": "Gestión de roles",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 8,
+            "Prioridad": "media",
+            "Dependencias": "Autenticación de usuarios"
+          },
+          {
+            "Modulo": "Seguridad",
+            "Submodulo": "Auditoría",
+            "Funcionalidad": "Auditoría de accesos",
+            "Tipo_funcionalidad": "seguridad",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 7,
+            "Prioridad": "media",
+            "Dependencias": "Gestión de roles"
+          },
+          {
+            "Modulo": "Reporterías",
+            "Submodulo": "Dashboard",
+            "Funcionalidad": "Dashboard de inventario",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Reporterías",
+            "Submodulo": "Exportación",
+            "Funcionalidad": "Exportación de reportes",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 8,
+            "Prioridad": "media",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Reporterías",
+            "Submodulo": "Alertas",
+            "Funcionalidad": "Alertas de inventario bajo",
+            "Tipo_funcionalidad": "analitica",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 7,
+            "Prioridad": "alta",
+            "Dependencias": null
+          },
+          {
+            "Modulo": "Soporte",
+            "Submodulo": "Calidad",
+            "Funcionalidad": "Pruebas de integración",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 12,
+            "Prioridad": "alta",
+            "Dependencias": "Integración con ERP"
+          },
+          {
+            "Modulo": "Soporte",
+            "Submodulo": "Calidad",
+            "Funcionalidad": "Pruebas de usuario",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "media",
+            "Esfuerzo_horas": 10,
+            "Prioridad": "alta",
+            "Dependencias": "Pruebas de integración"
+          },
+          {
+            "Modulo": "Soporte",
+            "Submodulo": "Capacitación",
+            "Funcionalidad": "Capacitación a usuarios",
+            "Tipo_funcionalidad": "soporte",
+            "Complejidad": "baja",
+            "Esfuerzo_horas": 8,
+            "Prioridad": "media",
+            "Dependencias": null
+          }
+        ]
+      },
+      {
+        "name": "5. ESTRATEGIA DE IMPLEMENTACIÓN",
+        "rows": [
+          {
+            "Fase": "Levantamiento de Requisitos",
+            "Objetivo": "Recolectar y validar los requisitos funcionales y técnicos",
+            "Entregables": "Documento de requisitos, matriz de trazabilidad",
+            "Duracion_semanas": 2,
+            "Dependencias": null
+          },
+          {
+            "Fase": "Diseño de Solución",
+            "Objetivo": "Definir la arquitectura y diseño técnico de la solución",
+            "Entregables": "Diagramas de arquitectura, especificaciones técnicas",
+            "Duracion_semanas": 1,
+            "Dependencias": "Levantamiento de Requisitos"
+          },
+          {
+            "Fase": "Desarrollo Backend y APIs",
+            "Objetivo": "Construir los servicios backend y APIs de integración",
+            "Entregables": "Servicios backend, APIs documentadas",
+            "Duracion_semanas": 3,
+            "Dependencias": "Diseño de Solución"
+          },
+          {
+            "Fase": "Desarrollo Frontend",
+            "Objetivo": "Implementar la interfaz web para usuarios",
+            "Entregables": "Aplicación web funcional",
+            "Duracion_semanas": 2,
+            "Dependencias": "Desarrollo Backend y APIs"
+          },
+          {
+            "Fase": "Integración con ERP y POS",
+            "Objetivo": "Configurar y validar la integración con sistemas existentes",
+            "Entregables": "Integraciones operativas, reportes de pruebas",
+            "Duracion_semanas": 2,
+            "Dependencias": "Desarrollo Backend y APIs"
+          },
+          {
+            "Fase": "Pruebas y Calidad",
+            "Objetivo": "Realizar pruebas funcionales, de integración y usuario",
+            "Entregables": "Resultados de pruebas, incidencias resueltas",
+            "Duracion_semanas": 2,
+            "Dependencias": "Integración con ERP y POS"
+          },
+          {
+            "Fase": "Capacitación y Puesta en Producción",
+            "Objetivo": "Capacitar usuarios y desplegar la solución",
+            "Entregables": "Usuarios capacitados, sistema en producción",
+            "Duracion_semanas": 1,
+            "Dependencias": "Pruebas y Calidad"
+          }
+        ]
+      },
+      {
+        "name": "6. PLAN DE EQUIPO",
+        "rows": [
+          {
+            "Rol": "Líder Técnico",
+            "Seniority": "lead",
+            "Cantidad": 1,
+            "Dedicacion": 1.0,
+            "Duracion_semanas": 12,
+            "Justificacion": "Responsable de la arquitectura y coordinación técnica del proyecto."
+          },
+          {
+            "Rol": "Desarrollador Backend",
+            "Seniority": "senior",
+            "Cantidad": 2,
+            "Dedicacion": 1.0,
+            "Duracion_semanas": 10,
+            "Justificacion": "Implementación de servicios backend y APIs de integración."
+          },
+          {
+            "Rol": "Desarrollador Frontend",
+            "Seniority": "mid",
+            "Cantidad": 2,
+            "Dedicacion": 1.0,
+            "Duracion_semanas": 8,
+            "Justificacion": "Desarrollo de la interfaz web para usuarios."
+          },
+          {
+            "Rol": "Ingeniero de Integración",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.8,
+            "Duracion_semanas": 8,
+            "Justificacion": "Configuración y validación de integración con ERP y POS."
+          },
+          {
+            "Rol": "Ingeniero de QA",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.8,
+            "Duracion_semanas": 6,
+            "Justificacion": "Ejecución de pruebas funcionales y de integración."
+          },
+          {
+            "Rol": "Analista de Requisitos",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.6,
+            "Duracion_semanas": 3,
+            "Justificacion": "Levantamiento y validación de requisitos del cliente."
+          },
+          {
+            "Rol": "Especialista DevOps",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.5,
+            "Duracion_semanas": 8,
+            "Justificacion": "Automatización de despliegues y gestión de infraestructura en Azure."
+          },
+          {
+            "Rol": "Administrador de Base de Datos",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.4,
+            "Duracion_semanas": 6,
+            "Justificacion": "Gestión y optimización de la base de datos."
+          },
+          {
+            "Rol": "Especialista en Seguridad",
+            "Seniority": "senior",
+            "Cantidad": 1,
+            "Dedicacion": 0.3,
+            "Duracion_semanas": 4,
+            "Justificacion": "Definición de controles de acceso y protección de datos."
+          },
+          {
+            "Rol": "Capacitador",
+            "Seniority": "mid",
+            "Cantidad": 1,
+            "Dedicacion": 0.2,
+            "Duracion_semanas": 2,
+            "Justificacion": "Capacitación a usuarios finales en el uso del sistema."
+          }
+        ]
+      },
+      {
+        "name": "7- Riesgos",
+        "rows": [
+          {
+            "ID": "R001",
+            "Titulo": "Retraso en la integración con ERP SAP",
+            "Definicion_Riesgo": "Dificultades técnicas o de acceso a servicios del ERP pueden retrasar la integración.",
+            "Categoria": "tecnico",
+            "Probabilidad": 0.4,
+            "Impacto_Financiero": 8000000,
+            "Reserva_Proyecto": 3200000,
+            "Estrategia_Mitigacion": "Planificar pruebas tempranas y coordinación con el equipo SAP.",
+            "Responsable": "Líder Técnico",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R002",
+            "Titulo": "Desbordamiento de alcance",
+            "Definicion_Riesgo": "Solicitudes adicionales del cliente pueden afectar el cronograma y presupuesto.",
+            "Categoria": "operativo",
+            "Probabilidad": 0.3,
+            "Impacto_Financiero": 5000000,
+            "Reserva_Proyecto": 1500000,
+            "Estrategia_Mitigacion": "Control de cambios estricto y validación de alcance en cada fase.",
+            "Responsable": "Líder Técnico",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R003",
+            "Titulo": "Fallas en la automatización de procesos",
+            "Definicion_Riesgo": "Errores en la automatización pueden causar inconsistencias en inventario.",
+            "Categoria": "tecnico",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 3000000,
+            "Reserva_Proyecto": 600000,
+            "Estrategia_Mitigacion": "Pruebas exhaustivas y monitoreo continuo de procesos.",
+            "Responsable": "Ingeniero de QA",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R004",
+            "Titulo": "Problemas de seguridad en integración",
+            "Definicion_Riesgo": "Vulnerabilidades en la integración pueden exponer datos sensibles.",
+            "Categoria": "seguridad",
+            "Probabilidad": 0.15,
+            "Impacto_Financiero": 4000000,
+            "Reserva_Proyecto": 600000,
+            "Estrategia_Mitigacion": "Implementar controles de acceso y cifrado de datos.",
+            "Responsable": "Especialista en Seguridad",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R005",
+            "Titulo": "Capacitación insuficiente a usuarios",
+            "Definicion_Riesgo": "Los usuarios pueden cometer errores por desconocimiento del sistema.",
+            "Categoria": "operativo",
+            "Probabilidad": 0.25,
+            "Impacto_Financiero": 2000000,
+            "Reserva_Proyecto": 500000,
+            "Estrategia_Mitigacion": "Realizar sesiones de capacitación y documentación clara.",
+            "Responsable": "Capacitador",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R006",
+            "Titulo": "Falta de recursos técnicos",
+            "Definicion_Riesgo": "Limitaciones en el equipo pueden retrasar el desarrollo.",
+            "Categoria": "costos",
+            "Probabilidad": 0.2,
+            "Impacto_Financiero": 3500000,
+            "Reserva_Proyecto": 700000,
+            "Estrategia_Mitigacion": "Asignar recursos críticos y priorizar tareas esenciales.",
+            "Responsable": "Líder Técnico",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R007",
+            "Titulo": "Inconsistencias en datos de inventario",
+            "Definicion_Riesgo": "Errores en la migración o sincronización pueden afectar la operación.",
+            "Categoria": "datos",
+            "Probabilidad": 0.18,
+            "Impacto_Financiero": 2500000,
+            "Reserva_Proyecto": 450000,
+            "Estrategia_Mitigacion": "Validación y pruebas de integridad de datos.",
+            "Responsable": "Administrador de Base de Datos",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R008",
+            "Titulo": "Incumplimiento de plazo",
+            "Definicion_Riesgo": "No finalizar el proyecto en 3 meses afecta la operación del cliente.",
+            "Categoria": "cronograma",
+            "Probabilidad": 0.3,
+            "Impacto_Financiero": 6000000,
+            "Reserva_Proyecto": 1800000,
+            "Estrategia_Mitigacion": "Monitoreo semanal y ajustes de planificación.",
+            "Responsable": "Líder Técnico",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R009",
+            "Titulo": "Fallas en servicios de Azure",
+            "Definicion_Riesgo": "Interrupciones en servicios en la nube pueden afectar la disponibilidad.",
+            "Categoria": "proveedor",
+            "Probabilidad": 0.1,
+            "Impacto_Financiero": 2000000,
+            "Reserva_Proyecto": 200000,
+            "Estrategia_Mitigacion": "Configurar alta disponibilidad y planes de contingencia.",
+            "Responsable": "Especialista DevOps",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          },
+          {
+            "ID": "R010",
+            "Titulo": "Incumplimiento de políticas de calidad",
+            "Definicion_Riesgo": "No cumplir con las políticas del cliente puede generar sanciones.",
+            "Categoria": "cumplimiento",
+            "Probabilidad": 0.12,
+            "Impacto_Financiero": 1500000,
+            "Reserva_Proyecto": 180000,
+            "Estrategia_Mitigacion": "Revisión continua de cumplimiento y auditoría interna.",
+            "Responsable": "Ingeniero de QA",
+            "Estado": "abierto",
+            "Fecha_Identificacion": "2026-03-09"
+          }
+        ]
+      }
+    ]
+  },
+  "recommendation_bundle": {
+    "recommended_pattern": {
+      "pattern_id": "real-time-streaming",
+      "pattern_name": "Procesamiento en Tiempo Real",
+      "confidence": 0.83,
+      "rationale": "El proyecto requiere reportería en tiempo real y automatización de procesos, además de integración con sistemas ERP y POS. El patrón 'Procesamiento en Tiempo Real' es el más alineado, ya que permite ingesta y análisis de datos con baja latencia, habilitando dashboards y reportes instantáneos, lo cual responde directamente a los drivers de negocio y técnicos. Otros patrones como 'Arquitectura Orientada a Eventos' o 'Data Lake para Analítica' son relevantes pero menos prioritarios dado el foco en la inmediatez de la información."
+    },
+    "similar_solutions": [
+      {
+        "solution_id": "sol-Insumos-4e581159598132a9",
+        "process_id": "Insumos",
+        "score": 0.8690091,
+        "summary": "La solución propuesta para el proceso 'Insumos' contempla una modernización integral de la arquitectura actual, soportando tanto entornos on-premise (SharePoint Server) como en la nube (SharePoint Online) y una alternativa con un nuevo stack tecnológico basado en microfrontends con React y backend en .NET. Se prioriza la migración de flujos de trabajo, listas y bibliotecas, así como la integración de servicios externos mediante APIs, garantizando la interoperabilidad y la continuidad operativa. El diseño modular permite la implementación de microfrontends desacoplados, facilitando la evolución y el mantenimiento del sistema. La automatización de la configuración de entornos y despliegues se gestiona mediante pipelines DevOps, optimizando los tiempos de entrega y asegurando la calidad del software. La solución incorpora patrones arquitectónicos modernos como microservicios, API Gateway y microfrontends, permitiendo escalabilidad, flexibilidad y una experiencia de usuario mejorada. El esfuerzo estimado cubre análisis, diseño, migración, integración y pruebas, involucrando perfiles técnicos especializados en arquitectura, desarrollo .NET y JS, DevOps y UX/UI. En resumen, la propuesta habilita una plataforma robusta, escalable y alineada con las mejores prácticas de la industria para la gestión eficiente de insumos."
+      },
+      {
+        "solution_id": "sol-Insumo-ed55b50c43db603f",
+        "process_id": "Insumo",
+        "score": 0.8662348,
+        "summary": "La solución propuesta para Empresas Públicas de Medellín automatiza la descarga, extracción y almacenamiento de información contenida en los Informes Diarios de Operación (IDO) de la plataforma XM. El objetivo principal es eliminar la dependencia de procesos manuales, incrementando la eficiencia, precisión y disponibilidad de los datos clave para reportes y análisis estratégicos. El sistema descarga diariamente los archivos IDO, extrae los datos relevantes y los almacena en formato xls, facilitando su posterior análisis. Se implementan mecanismos de autenticación segura y protección básica de la información, alineados con los requerimientos de seguridad de la organización. La arquitectura propuesta es escalable, permitiendo adaptaciones o expansiones futuras según las necesidades del negocio. La integración con la plataforma XM se realiza de manera automatizada y segura, garantizando la continuidad y confiabilidad del flujo de datos. En resumen, la solución optimiza el proceso de gestión de información operativa, reduce riesgos asociados a errores humanos y posiciona a la organización para responder ágilmente a futuros retos de información."
+      },
+      {
+        "solution_id": "sol-AnalistaDllo-IntegracionSDIWeShop",
+        "process_id": "AnalistaDllo-IntegracionSDIWeShop",
+        "score": 0.8653637,
+        "summary": "La solución propuesta para el proceso 'AnalistaDllo-IntegracionSDIWeShop' se centra en estabilizar y robustecer la integración entre los sistemas SDI y WeShop de Postobón. Se plantea una arquitectura de integración basada en microservicios, donde un servicio de integración central orquesta los flujos de negocio y gestiona el intercambio de datos entre ambas plataformas. El diseño contempla una capa de presentación (WeShop Frontend) que interactúa con el servicio de integración mediante APIs REST, mientras que la comunicación con el sistema SDI se realiza a través de adaptadores especializados y protocolos como SOAP, garantizando la interoperabilidad. La solución incluye mecanismos de monitoreo y trazabilidad para asegurar la visibilidad y el control de las transacciones, así como prácticas de seguridad para el manejo de la información. Además, se considera la automatización de validaciones y conciliaciones, facilitando la gestión de errores y la escalabilidad del entorno. El enfoque modular y documentado permite una fácil evolución y soporte, alineándose con buenas prácticas de DevOps y asegurando la entrega de artefactos técnicos de calidad."
+      }
+    ],
+    "technical_recommendations": [
+      {
+        "layer": "app",
+        "recommendation": "Adoptar una arquitectura modular basada en microservicios y microfrontends para facilitar la escalabilidad, mantenibilidad y despliegue independiente de componentes clave del sistema de inventarios.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-Insumos-4e581159598132a9"
+        ]
+      },
+      {
+        "layer": "integration",
+        "recommendation": "Implementar integración en tiempo real con el ERP SAP y el sistema POS mediante APIs y mecanismos de ingesta de datos streaming, asegurando baja latencia y consistencia de la información.",
+        "priority": "high",
+        "evidence_refs": [
+          "real-time-streaming",
+          "sol-Insumos-4e581159598132a9"
+        ]
+      },
+      {
+        "layer": "data",
+        "recommendation": "Utilizar procesamiento de datos en streaming para alimentar dashboards y reportes en tiempo real, habilitando la toma de decisiones inmediata y la detección de anomalías en inventarios.",
+        "priority": "high",
+        "evidence_refs": [
+          "real-time-streaming"
+        ]
+      },
+      {
+        "layer": "infra",
+        "recommendation": "Aprovechar servicios cloud para el despliegue rápido y escalable, considerando opciones serverless o contenedores para optimizar costos y tiempos de entrega.",
+        "priority": "medium",
+        "evidence_refs": [
+          "sol-Insumos-4e581159598132a9"
+        ]
+      },
+      {
+        "layer": "security",
+        "recommendation": "Asegurar la autenticación y autorización en los puntos de integración y acceso a datos, siguiendo buenas prácticas de protección de información sensible.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-Insumo-ed55b50c43db603f"
+        ]
+      },
+      {
+        "layer": "effort",
+        "recommendation": "Priorizar la automatización de despliegues y pruebas mediante pipelines CI/CD para cumplir con el plazo de 3 meses y optimizar la entrega continua.",
+        "priority": "high",
+        "evidence_refs": [
+          "sol-Insumos-4e581159598132a9"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "question": "¿Qué tecnologías específicas (lenguajes, frameworks, plataformas cloud) están disponibles o preferidas por el cliente?",
+        "field": "solution_stack",
+        "reason": "No se especifican tecnologías concretas, lo que puede afectar la selección final de componentes y servicios."
+      },
+      {
+        "question": "¿Cuál es el volumen estimado de datos y la frecuencia de actualización requerida para la reportería en tiempo real?",
+        "field": "data_volume_and_frequency",
+        "reason": "El dimensionamiento de la arquitectura de streaming depende de estos parámetros."
+      },
+      {
+        "question": "¿Existen requerimientos regulatorios o de compliance específicos para el manejo de datos?",
+        "field": "compliance",
+        "reason": "No se menciona si hay normativas sectoriales o legales que condicionen la arquitectura."
+      }
+    ]
+  },
+  "warnings": [],
+  "retrieval_confidence": 0.5961411225806452,
+  "search_query_used": "Sistema de Gestión de Inventarios Sistema web para gestión de inventarios con integración a ERP y reportería en tiempo real. retail Mejorar control de inventario Reducir pérdidas por desabastecimiento Automatizar procesos manuales Integrar con sistema ERP existente Presupuesto limitado Plazo de 3 meses ERP SAP Sistema de ventas POS",
+  "processes_analyzed": [
+    "RFI",
+    "Pliego",
+    "RN-TYD-0753-2 Alquiler Infraestructura - Postes-Fase III",
+    "Insumos",
+    "RFP"
+  ]
+}

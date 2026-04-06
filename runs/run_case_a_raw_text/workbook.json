@@ -1,0 +1,848 @@
+{
+  "sheets": [
+    {
+      "name": "1. Info General",
+      "rows": [
+        {
+          "Campo": "Proyecto",
+          "Valor": "Implementación de modelo analítico de predicción de fallas en redes para producción"
+        },
+        {
+          "Campo": "Cliente",
+          "Valor": "EPM"
+        },
+        {
+          "Campo": "Sector",
+          "Valor": "servicios_publicos"
+        },
+        {
+          "Campo": "Objetivo Principal",
+          "Valor": "Optimizar operación y mantenimiento de redes mediante analítica avanzada y automatización"
+        },
+        {
+          "Campo": "Alcance",
+          "Valor": "Migración de modelo analítico a producción, automatización de pipelines, integración y visualización"
+        },
+        {
+          "Campo": "Usuarios Finales",
+          "Valor": "Áreas operativas y analíticas internas"
+        },
+        {
+          "Campo": "Sistemas Existentes",
+          "Valor": "notebooks exploratorios, sistemas corporativos"
+        },
+        {
+          "Campo": "Escala Esperada",
+          "Valor": "Corporativa, procesamiento de datos de redes, ejecución frecuente"
+        },
+        {
+          "Campo": "Restricciones",
+          "Valor": "Migración desde notebooks, cumplimiento de estándares, trazabilidad, automatización"
+        },
+        {
+          "Campo": "Fecha de Inicio Estimada",
+          "Valor": "2026-04-01"
+        },
+        {
+          "Campo": "Duración Estimada (meses)",
+          "Valor": 8
+        },
+        {
+          "Campo": "Responsable del Proyecto",
+          "Valor": "Líder Analítica EPM"
+        }
+      ]
+    },
+    {
+      "name": "2. TECNICO",
+      "rows": [
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Ingesta de datos operativos",
+          "Componente_tecnico": "Data Pipeline",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_datos": "Azure Data Lake Storage Gen2",
+          "Levantamiento_de_requisito": 16,
+          "Desarrollo": 40,
+          "Calidad": 12
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Transformación y limpieza de datos",
+          "Componente_tecnico": "Data Pipeline",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_datos": "Azure Data Lake Storage Gen2",
+          "Levantamiento_de_requisito": 12,
+          "Desarrollo": 36,
+          "Calidad": 10
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Orquestación de flujos",
+          "Componente_tecnico": "Orquestador",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_batos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 24,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Automatización de ejecución de modelos",
+          "Componente_tecnico": "ML Pipeline",
+          "Tecnologia": "Azure Machine Learning",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 10,
+          "Desarrollo": 32,
+          "Calidad": 10
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Control de calidad de datos",
+          "Componente_tecnico": "Data Quality",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Control de calidad de modelos",
+          "Componente_tecnico": "ML Quality",
+          "Tecnologia": "Azure Machine Learning",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Trazabilidad de ejecuciones",
+          "Componente_tecnico": "Logging & Audit",
+          "Tecnologia": "Azure Monitor",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 16,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "Notificación de resultados",
+          "Componente_tecnico": "Notification Service",
+          "Tecnologia": "Azure Functions",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 12,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Automatización de Pipelines",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 76,
+          "Desarrollo": 196,
+          "Calidad": 70
+        },
+        {
+          "EPICAS": "Integración y Seguridad",
+          "Feature": "Integración con sistemas corporativos",
+          "Componente_tecnico": "API Integration",
+          "Tecnologia": "API Management",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 12,
+          "Desarrollo": 32,
+          "Calidad": 10
+        },
+        {
+          "EPICAS": "Integración y Seguridad",
+          "Feature": "Autenticación y autorización",
+          "Componente_tecnico": "Identity Management",
+          "Tecnologia": "Azure Entra ID",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 20,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Integración y Seguridad",
+          "Feature": "Aislamiento de red y endpoints privados",
+          "Componente_tecnico": "Networking",
+          "Tecnologia": "Azure Private Endpoint",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 16,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Integración y Seguridad",
+          "Feature": "Gestión de secretos y credenciales",
+          "Componente_tecnico": "Key Management",
+          "Tecnologia": "Azure Key Vault",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 12,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Integración y Seguridad",
+          "Feature": "Gobernanza de acceso y RBAC",
+          "Componente_tecnico": "Access Control",
+          "Tecnologia": "Azure Entra ID",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 12,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Integración y Seguridad",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 38,
+          "Desarrollo": 92,
+          "Calidad": 36
+        },
+        {
+          "EPICAS": "Visualización y Consumo",
+          "Feature": "Publicación de resultados en Power BI",
+          "Componente_tecnico": "Dashboard",
+          "Tecnologia": "Power BI",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 20,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Visualización y Consumo",
+          "Feature": "Diseño de dashboards analíticos",
+          "Componente_tecnico": "Dashboard",
+          "Tecnologia": "Power BI",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Visualización y Consumo",
+          "Feature": "Consumo de resultados vía API",
+          "Componente_tecnico": "API REST",
+          "Tecnologia": ".NET Core 8",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Visualización y Consumo",
+          "Feature": "Documentación de endpoints y resultados",
+          "Componente_tecnico": "API Docs",
+          "Tecnologia": "Swagger",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 12,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Visualización y Consumo",
+          "Feature": "Transferencia de conocimiento",
+          "Componente_tecnico": "Training",
+          "Tecnologia": "Teams/Docs",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 8,
+          "Calidad": 4
+        },
+        {
+          "EPICAS": "Visualización y Consumo",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 36,
+          "Desarrollo": 76,
+          "Calidad": 34
+        }
+      ]
+    },
+    {
+      "name": "3. Servicios Azure",
+      "rows": [
+        {
+          "Servicio": "Azure Data Factory",
+          "Categoria": "integration",
+          "Uso_estimado": "alto",
+          "Criticidad": "alta",
+          "Justificacion": "Orquestación y automatización de pipelines de datos y modelos"
+        },
+        {
+          "Servicio": "Azure Data Lake Storage Gen2",
+          "Categoria": "storage",
+          "Uso_estimado": "alto",
+          "Criticidad": "alta",
+          "Justificacion": "Almacenamiento escalable y gobernado para datos bronce/plata/oro"
+        },
+        {
+          "Servicio": "Azure Synapse Analytics",
+          "Categoria": "database",
+          "Uso_estimado": "medio",
+          "Criticidad": "media",
+          "Justificacion": "Procesamiento analítico y consultas avanzadas sobre datos integrados"
+        },
+        {
+          "Servicio": "Azure Machine Learning",
+          "Categoria": "ai_ml",
+          "Uso_estimado": "medio",
+          "Criticidad": "alta",
+          "Justificacion": "Automatización de entrenamiento, despliegue y monitoreo de modelos"
+        },
+        {
+          "Servicio": "Power BI",
+          "Categoria": "ai_ml",
+          "Uso_estimado": "medio",
+          "Criticidad": "media",
+          "Justificacion": "Visualización y consumo de resultados analíticos"
+        },
+        {
+          "Servicio": "Azure Key Vault",
+          "Categoria": "security",
+          "Uso_estimado": "bajo",
+          "Criticidad": "alta",
+          "Justificacion": "Gestión segura de secretos y credenciales"
+        },
+        {
+          "Servicio": "Azure Private Endpoint",
+          "Categoria": "networking",
+          "Uso_estimado": "bajo",
+          "Criticidad": "alta",
+          "Justificacion": "Aislamiento de red y acceso privado a servicios"
+        },
+        {
+          "Servicio": "Azure Monitor",
+          "Categoria": "monitoring",
+          "Uso_estimado": "medio",
+          "Criticidad": "media",
+          "Justificacion": "Trazabilidad, logging y monitoreo de ejecuciones"
+        },
+        {
+          "Servicio": "API Management",
+          "Categoria": "integration",
+          "Uso_estimado": "bajo",
+          "Criticidad": "media",
+          "Justificacion": "Exposición segura de APIs para integración corporativa"
+        },
+        {
+          "Servicio": "Azure SQL Database",
+          "Categoria": "database",
+          "Uso_estimado": "bajo",
+          "Criticidad": "media",
+          "Justificacion": "Persistencia de resultados y auditoría"
+        },
+        {
+          "Servicio": "Azure DevOps",
+          "Categoria": "devops",
+          "Uso_estimado": "medio",
+          "Criticidad": "media",
+          "Justificacion": "Automatización de CI/CD y gestión de releases"
+        },
+        {
+          "Servicio": "Azure Entra ID",
+          "Categoria": "security",
+          "Uso_estimado": "alto",
+          "Criticidad": "alta",
+          "Justificacion": "Gestión de identidades y control de acceso RBAC"
+        }
+      ]
+    },
+    {
+      "name": "4. ESTIMACIÓN FUNCIONAL",
+      "rows": [
+        {
+          "Modulo": "Pipelines de Datos",
+          "Submodulo": "Ingesta",
+          "Funcionalidad": "Carga automática de datos operativos",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 40,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Pipelines de Datos",
+          "Submodulo": "Transformación",
+          "Funcionalidad": "Normalización y limpieza de datos",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "alta",
+          "Esfuerzo_horas": 36,
+          "Prioridad": "alta",
+          "Dependencias": "Ingesta"
+        },
+        {
+          "Modulo": "Pipelines de Datos",
+          "Submodulo": "Calidad",
+          "Funcionalidad": "Validación de calidad de datos",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 18,
+          "Prioridad": "alta",
+          "Dependencias": "Transformación"
+        },
+        {
+          "Modulo": "Pipelines de Datos",
+          "Submodulo": "Orquestación",
+          "Funcionalidad": "Automatización de flujos",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 24,
+          "Prioridad": "alta",
+          "Dependencias": "Calidad"
+        },
+        {
+          "Modulo": "Modelo Analítico",
+          "Submodulo": "Entrenamiento",
+          "Funcionalidad": "Entrenamiento automatizado de modelo",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "alta",
+          "Esfuerzo_horas": 32,
+          "Prioridad": "alta",
+          "Dependencias": "Orquestación"
+        },
+        {
+          "Modulo": "Modelo Analítico",
+          "Submodulo": "Validación",
+          "Funcionalidad": "Evaluación de desempeño del modelo",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 18,
+          "Prioridad": "alta",
+          "Dependencias": "Entrenamiento"
+        },
+        {
+          "Modulo": "Modelo Analítico",
+          "Submodulo": "Despliegue",
+          "Funcionalidad": "Despliegue controlado en producción",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "alta",
+          "Esfuerzo_horas": 24,
+          "Prioridad": "alta",
+          "Dependencias": "Validación"
+        },
+        {
+          "Modulo": "Modelo Analítico",
+          "Submodulo": "Monitoreo",
+          "Funcionalidad": "Monitoreo de ejecuciones y resultados",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 16,
+          "Prioridad": "media",
+          "Dependencias": "Despliegue"
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "API",
+          "Funcionalidad": "Exposición de resultados vía API",
+          "Tipo_funcionalidad": "integracion",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 18,
+          "Prioridad": "alta",
+          "Dependencias": "Despliegue"
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Sistemas Corporativos",
+          "Funcionalidad": "Consumo de resultados por sistemas internos",
+          "Tipo_funcionalidad": "integracion",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 14,
+          "Prioridad": "media",
+          "Dependencias": "API"
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Identidad",
+          "Funcionalidad": "Gestión de autenticación y autorización",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 20,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Red",
+          "Funcionalidad": "Aislamiento de red y endpoints privados",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 16,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Gestión de secretos",
+          "Funcionalidad": "Almacenamiento seguro de credenciales",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 12,
+          "Prioridad": "media",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Visualización",
+          "Submodulo": "Dashboards",
+          "Funcionalidad": "Diseño de dashboards en Power BI",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 20,
+          "Prioridad": "alta",
+          "Dependencias": "Despliegue"
+        },
+        {
+          "Modulo": "Visualización",
+          "Submodulo": "Publicación",
+          "Funcionalidad": "Publicación de resultados en Power BI",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 12,
+          "Prioridad": "media",
+          "Dependencias": "Dashboards"
+        },
+        {
+          "Modulo": "Gobernanza",
+          "Submodulo": "Auditoría",
+          "Funcionalidad": "Registro y trazabilidad de ejecuciones",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 16,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Gobernanza",
+          "Submodulo": "Control de acceso",
+          "Funcionalidad": "Definición de roles y permisos RBAC",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 12,
+          "Prioridad": "media",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Notificaciones",
+          "Submodulo": "Alertas",
+          "Funcionalidad": "Notificación automática de resultados",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 10,
+          "Prioridad": "baja",
+          "Dependencias": "Despliegue"
+        },
+        {
+          "Modulo": "Documentación",
+          "Submodulo": "API",
+          "Funcionalidad": "Documentación de endpoints",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 8,
+          "Prioridad": "media",
+          "Dependencias": "API"
+        },
+        {
+          "Modulo": "Documentación",
+          "Submodulo": "Transferencia",
+          "Funcionalidad": "Transferencia de conocimiento a usuarios",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 8,
+          "Prioridad": "media",
+          "Dependencias": null
+        }
+      ]
+    },
+    {
+      "name": "5. ESTRATEGIA DE IMPLEMENTACIÓN",
+      "rows": [
+        {
+          "Fase": "1. Levantamiento y análisis de requerimientos",
+          "Objetivo": "Identificar y documentar requerimientos funcionales y técnicos",
+          "Entregables": "Documento de requerimientos, matriz de integración",
+          "Duracion_semanas": 3,
+          "Dependencias": null
+        },
+        {
+          "Fase": "2. Diseño de arquitectura y seguridad",
+          "Objetivo": "Definir arquitectura de datos, integración y controles de seguridad",
+          "Entregables": "Arquitectura de solución, matriz de seguridad",
+          "Duracion_semanas": 3,
+          "Dependencias": "Fase 1"
+        },
+        {
+          "Fase": "3. Implementación de pipelines y almacenamiento",
+          "Objetivo": "Construir pipelines de ingesta, transformación y almacenamiento",
+          "Entregables": "Pipelines automatizados, data lake estructurado",
+          "Duracion_semanas": 5,
+          "Dependencias": "Fase 2"
+        },
+        {
+          "Fase": "4. Implementación de modelo analítico y monitoreo",
+          "Objetivo": "Desplegar modelo, controles de calidad y monitoreo",
+          "Entregables": "Modelo en producción, monitoreo y alertas",
+          "Duracion_semanas": 5,
+          "Dependencias": "Fase 3"
+        },
+        {
+          "Fase": "5. Integración y visualización",
+          "Objetivo": "Integrar con sistemas corporativos y publicar dashboards",
+          "Entregables": "APIs integradas, dashboards Power BI",
+          "Duracion_semanas": 4,
+          "Dependencias": "Fase 4"
+        },
+        {
+          "Fase": "6. Pruebas, capacitación y transferencia",
+          "Objetivo": "Validar solución, capacitar usuarios y transferir conocimiento",
+          "Entregables": "Plan de pruebas, manuales, sesiones de capacitación",
+          "Duracion_semanas": 3,
+          "Dependencias": "Fase 5"
+        },
+        {
+          "Fase": "7. Puesta en marcha y soporte inicial",
+          "Objetivo": "Asegurar operación estable y soporte post-lanzamiento",
+          "Entregables": "Solución operativa, soporte y ajustes",
+          "Duracion_semanas": 2,
+          "Dependencias": "Fase 6"
+        }
+      ]
+    },
+    {
+      "name": "6. PLAN DE EQUIPO",
+      "rows": [
+        {
+          "Rol": "Líder de Proyecto",
+          "Seniority": "lead",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 8,
+          "Justificacion": "Coordinación general y gestión de stakeholders"
+        },
+        {
+          "Rol": "Arquitecto de Solución",
+          "Seniority": "senior",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 8,
+          "Justificacion": "Diseño de arquitectura, integración y seguridad"
+        },
+        {
+          "Rol": "Ingeniero de Datos",
+          "Seniority": "senior",
+          "Cantidad": 2,
+          "Dedicacion": 1.0,
+          "Duracion_semanas": 8,
+          "Justificacion": "Implementación de pipelines y almacenamiento"
+        },
+        {
+          "Rol": "Científico de Datos",
+          "Seniority": "senior",
+          "Cantidad": 1,
+          "Dedicacion": 1.0,
+          "Duracion_semanas": 6,
+          "Justificacion": "Migración y ajuste del modelo analítico"
+        },
+        {
+          "Rol": "Desarrollador Backend",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.8,
+          "Duracion_semanas": 6,
+          "Justificacion": "Desarrollo de APIs y automatización de procesos"
+        },
+        {
+          "Rol": "Especialista DevOps",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 8,
+          "Justificacion": "Automatización de CI/CD y despliegue"
+        },
+        {
+          "Rol": "Especialista Seguridad Cloud",
+          "Seniority": "senior",
+          "Cantidad": 1,
+          "Dedicacion": 0.3,
+          "Duracion_semanas": 6,
+          "Justificacion": "Implementación de controles de acceso y red"
+        },
+        {
+          "Rol": "Tester QA",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.7,
+          "Duracion_semanas": 6,
+          "Justificacion": "Pruebas funcionales y de calidad"
+        },
+        {
+          "Rol": "Especialista Power BI",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 5,
+          "Justificacion": "Diseño y publicación de dashboards"
+        },
+        {
+          "Rol": "Analista de Negocio",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 4,
+          "Justificacion": "Levantamiento de requerimientos y validación funcional"
+        },
+        {
+          "Rol": "Soporte Técnico",
+          "Seniority": "junior",
+          "Cantidad": 1,
+          "Dedicacion": 0.3,
+          "Duracion_semanas": 4,
+          "Justificacion": "Soporte inicial y atención a incidencias"
+        }
+      ]
+    },
+    {
+      "name": "7- Riesgos",
+      "rows": [
+        {
+          "ID": "R001",
+          "Titulo": "Retrasos en integración con sistemas corporativos",
+          "Definicion_Riesgo": "Demoras en la definición o disponibilidad de interfaces de integración",
+          "Categoria": "proveedor",
+          "Probabilidad": 0.4,
+          "Impacto_Financiero": 12000000,
+          "Reserva_Proyecto": 4800000,
+          "Estrategia_Mitigacion": "Planificación temprana y pruebas de integración anticipadas",
+          "Responsable": "Arquitecto de Solución",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R002",
+          "Titulo": "Calidad insuficiente de datos operativos",
+          "Definicion_Riesgo": "Datos fuente presentan inconsistencias o faltantes que afectan el modelo",
+          "Categoria": "datos",
+          "Probabilidad": 0.3,
+          "Impacto_Financiero": 9000000,
+          "Reserva_Proyecto": 2700000,
+          "Estrategia_Mitigacion": "Implementar controles de calidad y validación temprana",
+          "Responsable": "Ingeniero de Datos",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R003",
+          "Titulo": "Fallas en automatización de pipelines",
+          "Definicion_Riesgo": "Errores en la orquestación automática de procesos",
+          "Categoria": "tecnico",
+          "Probabilidad": 0.2,
+          "Impacto_Financiero": 7000000,
+          "Reserva_Proyecto": 1400000,
+          "Estrategia_Mitigacion": "Pruebas exhaustivas y monitoreo continuo",
+          "Responsable": "Especialista DevOps",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R004",
+          "Titulo": "Incumplimiento de estándares de seguridad",
+          "Definicion_Riesgo": "La solución no cumple con políticas de seguridad de EPM",
+          "Categoria": "seguridad",
+          "Probabilidad": 0.15,
+          "Impacto_Financiero": 8000000,
+          "Reserva_Proyecto": 1200000,
+          "Estrategia_Mitigacion": "Revisión de arquitectura y validación con área de seguridad",
+          "Responsable": "Especialista Seguridad Cloud",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R005",
+          "Titulo": "Sobrecostos por subestimación de esfuerzo",
+          "Definicion_Riesgo": "El esfuerzo real supera la estimación inicial",
+          "Categoria": "costos",
+          "Probabilidad": 0.25,
+          "Impacto_Financiero": 10000000,
+          "Reserva_Proyecto": 2500000,
+          "Estrategia_Mitigacion": "Revisar estimaciones y gestionar cambios formalmente",
+          "Responsable": "Líder de Proyecto",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R006",
+          "Titulo": "Baja adopción por usuarios finales",
+          "Definicion_Riesgo": "Los usuarios no utilizan la solución por falta de capacitación",
+          "Categoria": "operativo",
+          "Probabilidad": 0.2,
+          "Impacto_Financiero": 4000000,
+          "Reserva_Proyecto": 800000,
+          "Estrategia_Mitigacion": "Plan de capacitación y acompañamiento",
+          "Responsable": "Analista de Negocio",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R007",
+          "Titulo": "Cambios en requerimientos de negocio",
+          "Definicion_Riesgo": "Modificaciones en objetivos o alcance durante el proyecto",
+          "Categoria": "cronograma",
+          "Probabilidad": 0.3,
+          "Impacto_Financiero": 6000000,
+          "Reserva_Proyecto": 1800000,
+          "Estrategia_Mitigacion": "Gestión de cambios y comunicación continua",
+          "Responsable": "Líder de Proyecto",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R008",
+          "Titulo": "Fallas en servicios cloud",
+          "Definicion_Riesgo": "Interrupciones o degradación de servicios Azure",
+          "Categoria": "proveedor",
+          "Probabilidad": 0.1,
+          "Impacto_Financiero": 5000000,
+          "Reserva_Proyecto": 500000,
+          "Estrategia_Mitigacion": "Configuración de alta disponibilidad y monitoreo",
+          "Responsable": "Especialista DevOps",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R009",
+          "Titulo": "Exposición accidental de datos sensibles",
+          "Definicion_Riesgo": "Datos confidenciales quedan accesibles por error de configuración",
+          "Categoria": "seguridad",
+          "Probabilidad": 0.08,
+          "Impacto_Financiero": 10000000,
+          "Reserva_Proyecto": 800000,
+          "Estrategia_Mitigacion": "Revisión de permisos y pruebas de penetración",
+          "Responsable": "Especialista Seguridad Cloud",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R010",
+          "Titulo": "Demoras en validación y aprobación",
+          "Definicion_Riesgo": "Retrasos en la validación de entregables por parte del cliente",
+          "Categoria": "operativo",
+          "Probabilidad": 0.15,
+          "Impacto_Financiero": 3000000,
+          "Reserva_Proyecto": 450000,
+          "Estrategia_Mitigacion": "Definir calendario de validaciones y responsables",
+          "Responsable": "Líder de Proyecto",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        }
+      ]
+    }
+  ]
+}

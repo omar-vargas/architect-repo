@@ -1,0 +1,871 @@
+{
+  "sheets": [
+    {
+      "name": "1. Info General",
+      "rows": [
+        {
+          "Campo": "Proyecto",
+          "Valor": "Plataforma de integracion de datos y analitica operacional"
+        },
+        {
+          "Campo": "Cliente",
+          "Valor": "EPM"
+        },
+        {
+          "Campo": "Sector",
+          "Valor": "servicios_publicos"
+        },
+        {
+          "Campo": "Alcance",
+          "Valor": "Integración segura de datos y analítica operacional con trazabilidad y observabilidad"
+        },
+        {
+          "Campo": "Drivers de negocio",
+          "Valor": "Reducir tiempos de respuesta operativa, Mejorar continuidad del servicio"
+        },
+        {
+          "Campo": "Drivers técnicos",
+          "Valor": "Integracion segura entre sistemas, Orquestacion de pipelines de datos"
+        },
+        {
+          "Campo": "Restricciones",
+          "Valor": "Cumplir estandares corporativos de seguridad"
+        },
+        {
+          "Campo": "Sistemas existentes",
+          "Valor": "Sistemas corporativos EPM, Data Lake"
+        },
+        {
+          "Campo": "Escalabilidad esperada",
+          "Valor": "Alta concurrencia y crecimiento incremental"
+        },
+        {
+          "Campo": "Plataforma tecnológica",
+          "Valor": "Microsoft Azure"
+        },
+        {
+          "Campo": "Fecha de generación",
+          "Valor": "2026-03-04"
+        }
+      ]
+    },
+    {
+      "name": "2. TECNICO",
+      "rows": [
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "Ingesta desde sistemas EPM",
+          "Componente_tecnico": "Azure Data Factory",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 16,
+          "Desarrollo": 40,
+          "Calidad": 12
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "Homologación de datos",
+          "Componente_tecnico": "Azure Data Factory",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 10,
+          "Desarrollo": 32,
+          "Calidad": 10
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "Carga a Data Lake",
+          "Componente_tecnico": "Azure Data Lake Storage",
+          "Tecnologia": "ADLS Gen2",
+          "Base_de_datos": "Azure Data Lake Storage Gen2",
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 24,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "Orquestación de pipelines",
+          "Componente_tecnico": "Azure Data Factory",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 12,
+          "Desarrollo": 36,
+          "Calidad": 10
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "Integración con sistemas externos",
+          "Componente_tecnico": "Azure Logic Apps",
+          "Tecnologia": "Azure Logic Apps",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 10,
+          "Desarrollo": 28,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "API Gateway para ingesta",
+          "Componente_tecnico": "Azure API Management",
+          "Tecnologia": "Azure API Management",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 20,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "Validación de calidad de datos",
+          "Componente_tecnico": "Azure Data Factory",
+          "Tecnologia": "Azure Data Factory",
+          "Base_de_batos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Integración de Datos",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 72,
+          "Desarrollo": 198,
+          "Calidad": 62
+        },
+        {
+          "EPICAS": "Analítica Operacional",
+          "Feature": "Modelado de datos",
+          "Componente_tecnico": "Azure Synapse Analytics",
+          "Tecnologia": "Azure Synapse Analytics",
+          "Base_de_datos": "Azure SQL Database",
+          "Levantamiento_de_requisito": 12,
+          "Desarrollo": 32,
+          "Calidad": 10
+        },
+        {
+          "EPICAS": "Analítica Operacional",
+          "Feature": "Dashboards operativos",
+          "Componente_tecnico": "Power BI",
+          "Tecnologia": "Power BI",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 10,
+          "Desarrollo": 28,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Analítica Operacional",
+          "Feature": "Alertas y notificaciones",
+          "Componente_tecnico": "Azure Functions",
+          "Tecnologia": "Azure Functions",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 20,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Analítica Operacional",
+          "Feature": "Análisis de eficiencia",
+          "Componente_tecnico": "Azure Synapse Analytics",
+          "Tecnologia": "Azure Synapse Analytics",
+          "Base_de_datos": "Azure SQL Database",
+          "Levantamiento_de_requisito": 10,
+          "Desarrollo": 24,
+          "Calidad": 8
+        },
+        {
+          "EPICAS": "Analítica Operacional",
+          "Feature": "Indicadores de continuidad",
+          "Componente_tecnico": "Power BI",
+          "Tecnologia": "Power BI",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Analítica Operacional",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 48,
+          "Desarrollo": 122,
+          "Calidad": 38
+        },
+        {
+          "EPICAS": "Seguridad y Cumplimiento",
+          "Feature": "Gestión de identidades",
+          "Componente_tecnico": "Azure Entra ID",
+          "Tecnologia": "Azure Entra ID",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 20,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Seguridad y Cumplimiento",
+          "Feature": "Control de acceso RBAC",
+          "Componente_tecnico": "Azure Entra ID",
+          "Tecnologia": "Azure Entra ID",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Seguridad y Cumplimiento",
+          "Feature": "Auditoría y trazabilidad",
+          "Componente_tecnico": "Azure Monitor",
+          "Tecnologia": "Azure Monitor",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 18,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Seguridad y Cumplimiento",
+          "Feature": "Cifrado de datos en reposo",
+          "Componente_tecnico": "Azure Key Vault",
+          "Tecnologia": "Azure Key Vault",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 14,
+          "Calidad": 4
+        },
+        {
+          "EPICAS": "Seguridad y Cumplimiento",
+          "Feature": "Aislamiento de red",
+          "Componente_tecnico": "Azure Virtual Network",
+          "Tecnologia": "Azure Virtual Network",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 14,
+          "Calidad": 4
+        },
+        {
+          "EPICAS": "Seguridad y Cumplimiento",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 36,
+          "Desarrollo": 84,
+          "Calidad": 26
+        },
+        {
+          "EPICAS": "Observabilidad y Operación",
+          "Feature": "Monitoreo de pipelines",
+          "Componente_tecnico": "Azure Monitor",
+          "Tecnologia": "Azure Monitor",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 8,
+          "Desarrollo": 16,
+          "Calidad": 6
+        },
+        {
+          "EPICAS": "Observabilidad y Operación",
+          "Feature": "Alertas operativas",
+          "Componente_tecnico": "Azure Monitor",
+          "Tecnologia": "Azure Monitor",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 12,
+          "Calidad": 4
+        },
+        {
+          "EPICAS": "Observabilidad y Operación",
+          "Feature": "Gestión de incidencias",
+          "Componente_tecnico": "Azure DevOps",
+          "Tecnologia": "Azure DevOps",
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 6,
+          "Desarrollo": 12,
+          "Calidad": 4
+        },
+        {
+          "EPICAS": "Observabilidad y Operación",
+          "Feature": "TOTAL",
+          "Componente_tecnico": null,
+          "Tecnologia": null,
+          "Base_de_datos": null,
+          "Levantamiento_de_requisito": 20,
+          "Desarrollo": 40,
+          "Calidad": 14
+        }
+      ]
+    },
+    {
+      "name": "3. Servicios Azure",
+      "rows": [
+        {
+          "Servicio": "Azure Data Factory",
+          "Categoria": "integration",
+          "Uso_estimado": "alto",
+          "Criticidad": "alta",
+          "Justificacion": "Orquestación y automatización de pipelines de datos"
+        },
+        {
+          "Servicio": "Azure Data Lake Storage Gen2",
+          "Categoria": "storage",
+          "Uso_estimado": "alto",
+          "Criticidad": "alta",
+          "Justificacion": "Almacenamiento escalable y seguro de datos operacionales"
+        },
+        {
+          "Servicio": "Azure Synapse Analytics",
+          "Categoria": "database",
+          "Uso_estimado": "medio",
+          "Criticidad": "alta",
+          "Justificacion": "Analítica avanzada y modelado de datos"
+        },
+        {
+          "Servicio": "Power BI",
+          "Categoria": "ai_ml",
+          "Uso_estimado": "medio",
+          "Criticidad": "media",
+          "Justificacion": "Visualización y monitoreo operacional"
+        },
+        {
+          "Servicio": "Azure API Management",
+          "Categoria": "integration",
+          "Uso_estimado": "medio",
+          "Criticidad": "alta",
+          "Justificacion": "Exposición segura de APIs de integración"
+        },
+        {
+          "Servicio": "Azure Key Vault",
+          "Categoria": "security",
+          "Uso_estimado": "bajo",
+          "Criticidad": "alta",
+          "Justificacion": "Gestión de secretos y cifrado de datos"
+        },
+        {
+          "Servicio": "Azure Monitor",
+          "Categoria": "monitoring",
+          "Uso_estimado": "medio",
+          "Criticidad": "alta",
+          "Justificacion": "Monitoreo, alertas y trazabilidad"
+        },
+        {
+          "Servicio": "Azure Virtual Network",
+          "Categoria": "networking",
+          "Uso_estimado": "medio",
+          "Criticidad": "alta",
+          "Justificacion": "Aislamiento de red y control de acceso"
+        },
+        {
+          "Servicio": "Azure Functions",
+          "Categoria": "compute",
+          "Uso_estimado": "bajo",
+          "Criticidad": "media",
+          "Justificacion": "Procesamiento serverless para eventos y alertas"
+        },
+        {
+          "Servicio": "Azure DevOps",
+          "Categoria": "devops",
+          "Uso_estimado": "medio",
+          "Criticidad": "media",
+          "Justificacion": "Gestión de releases, CI/CD y seguimiento de incidencias"
+        },
+        {
+          "Servicio": "Azure Logic Apps",
+          "Categoria": "integration",
+          "Uso_estimado": "bajo",
+          "Criticidad": "media",
+          "Justificacion": "Integración con sistemas externos"
+        },
+        {
+          "Servicio": "Azure Cosmos DB",
+          "Categoria": "database",
+          "Uso_estimado": "bajo",
+          "Criticidad": "media",
+          "Justificacion": "Almacenamiento de datos no relacionales"
+        },
+        {
+          "Servicio": "Azure Private Endpoints",
+          "Categoria": "networking",
+          "Uso_estimado": "bajo",
+          "Criticidad": "alta",
+          "Justificacion": "Acceso privado y seguro a servicios Azure"
+        }
+      ]
+    },
+    {
+      "name": "4. ESTIMACIÓN FUNCIONAL",
+      "rows": [
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Ingesta",
+          "Funcionalidad": "Ingesta de datos desde sistemas EPM",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "alta",
+          "Esfuerzo_horas": 40,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Homologación",
+          "Funcionalidad": "Homologación de estructuras de datos",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 32,
+          "Prioridad": "alta",
+          "Dependencias": "Ingesta de datos"
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Carga",
+          "Funcionalidad": "Carga de datos a Data Lake",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 24,
+          "Prioridad": "alta",
+          "Dependencias": "Homologación de datos"
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Orquestación",
+          "Funcionalidad": "Orquestación de pipelines",
+          "Tipo_funcionalidad": "core",
+          "Complejidad": "alta",
+          "Esfuerzo_horas": 36,
+          "Prioridad": "alta",
+          "Dependencias": "Carga de datos"
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "APIs",
+          "Funcionalidad": "Exposición de API Gateway",
+          "Tipo_funcionalidad": "integracion",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 20,
+          "Prioridad": "media",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Analítica",
+          "Submodulo": "Modelado",
+          "Funcionalidad": "Modelado de datos operacionales",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "alta",
+          "Esfuerzo_horas": 32,
+          "Prioridad": "alta",
+          "Dependencias": "Carga de datos"
+        },
+        {
+          "Modulo": "Analítica",
+          "Submodulo": "Dashboards",
+          "Funcionalidad": "Creación de dashboards operativos",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 28,
+          "Prioridad": "alta",
+          "Dependencias": "Modelado de datos"
+        },
+        {
+          "Modulo": "Analítica",
+          "Submodulo": "Alertas",
+          "Funcionalidad": "Configuración de alertas y notificaciones",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 20,
+          "Prioridad": "media",
+          "Dependencias": "Dashboards"
+        },
+        {
+          "Modulo": "Analítica",
+          "Submodulo": "Indicadores",
+          "Funcionalidad": "Indicadores de continuidad",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 18,
+          "Prioridad": "media",
+          "Dependencias": "Modelado de datos"
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Identidades",
+          "Funcionalidad": "Gestión de identidades y acceso",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 20,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Auditoría",
+          "Funcionalidad": "Auditoría y trazabilidad de accesos",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 18,
+          "Prioridad": "alta",
+          "Dependencias": "Gestión de identidades"
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Cifrado",
+          "Funcionalidad": "Cifrado de datos en reposo",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 14,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Seguridad",
+          "Submodulo": "Red",
+          "Funcionalidad": "Aislamiento de red",
+          "Tipo_funcionalidad": "seguridad",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 14,
+          "Prioridad": "alta",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Operación",
+          "Submodulo": "Monitoreo",
+          "Funcionalidad": "Monitoreo de pipelines",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 16,
+          "Prioridad": "media",
+          "Dependencias": "Orquestación de pipelines"
+        },
+        {
+          "Modulo": "Operación",
+          "Submodulo": "Alertas",
+          "Funcionalidad": "Alertas operativas",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 12,
+          "Prioridad": "media",
+          "Dependencias": "Monitoreo de pipelines"
+        },
+        {
+          "Modulo": "Operación",
+          "Submodulo": "Incidencias",
+          "Funcionalidad": "Gestión de incidencias",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "baja",
+          "Esfuerzo_horas": 12,
+          "Prioridad": "media",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Validación",
+          "Funcionalidad": "Validación de calidad de datos",
+          "Tipo_funcionalidad": "soporte",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 18,
+          "Prioridad": "alta",
+          "Dependencias": "Homologación de datos"
+        },
+        {
+          "Modulo": "Integración",
+          "Submodulo": "Externa",
+          "Funcionalidad": "Integración con sistemas externos",
+          "Tipo_funcionalidad": "integracion",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 28,
+          "Prioridad": "media",
+          "Dependencias": null
+        },
+        {
+          "Modulo": "Analítica",
+          "Submodulo": "Eficiencia",
+          "Funcionalidad": "Análisis de eficiencia operacional",
+          "Tipo_funcionalidad": "analitica",
+          "Complejidad": "media",
+          "Esfuerzo_horas": 24,
+          "Prioridad": "media",
+          "Dependencias": "Modelado de datos"
+        }
+      ]
+    },
+    {
+      "name": "5. ESTRATEGIA DE IMPLEMENTACIÓN",
+      "rows": [
+        {
+          "Fase": "1. Levantamiento y análisis de requerimientos",
+          "Objetivo": "Identificar y documentar requerimientos funcionales y técnicos",
+          "Entregables": "Documento de requerimientos, matriz de trazabilidad",
+          "Duracion_semanas": 4,
+          "Dependencias": null
+        },
+        {
+          "Fase": "2. Diseño de arquitectura y seguridad",
+          "Objetivo": "Definir arquitectura, integración y controles de seguridad",
+          "Entregables": "Arquitectura de solución, plan de seguridad",
+          "Duracion_semanas": 3,
+          "Dependencias": "Fase 1"
+        },
+        {
+          "Fase": "3. Implementación de integración de datos",
+          "Objetivo": "Desarrollar pipelines de ingesta y homologación",
+          "Entregables": "Pipelines, scripts de homologación",
+          "Duracion_semanas": 6,
+          "Dependencias": "Fase 2"
+        },
+        {
+          "Fase": "4. Implementación de analítica operacional",
+          "Objetivo": "Desarrollar modelos, dashboards y alertas",
+          "Entregables": "Modelos de datos, dashboards, alertas",
+          "Duracion_semanas": 5,
+          "Dependencias": "Fase 3"
+        },
+        {
+          "Fase": "5. Implementación de seguridad y monitoreo",
+          "Objetivo": "Configurar identidades, auditoría y monitoreo",
+          "Entregables": "Controles de acceso, auditoría, monitoreo",
+          "Duracion_semanas": 3,
+          "Dependencias": "Fase 4"
+        },
+        {
+          "Fase": "6. Pruebas integrales y validación",
+          "Objetivo": "Realizar pruebas funcionales, de seguridad y rendimiento",
+          "Entregables": "Resultados de pruebas, reporte de validación",
+          "Duracion_semanas": 3,
+          "Dependencias": "Fase 5"
+        },
+        {
+          "Fase": "7. Puesta en producción y capacitación",
+          "Objetivo": "Despliegue, capacitación y transferencia",
+          "Entregables": "Sistema en producción, manuales, capacitación",
+          "Duracion_semanas": 2,
+          "Dependencias": "Fase 6"
+        }
+      ]
+    },
+    {
+      "name": "6. PLAN DE EQUIPO",
+      "rows": [
+        {
+          "Rol": "Líder de proyecto",
+          "Seniority": "lead",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 26,
+          "Justificacion": "Coordinación general y gestión de stakeholders"
+        },
+        {
+          "Rol": "Arquitecto de soluciones",
+          "Seniority": "senior",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 20,
+          "Justificacion": "Diseño de arquitectura y seguridad"
+        },
+        {
+          "Rol": "Ingeniero de datos",
+          "Seniority": "senior",
+          "Cantidad": 2,
+          "Dedicacion": 1.0,
+          "Duracion_semanas": 18,
+          "Justificacion": "Desarrollo de pipelines y homologación"
+        },
+        {
+          "Rol": "Desarrollador backend",
+          "Seniority": "mid",
+          "Cantidad": 2,
+          "Dedicacion": 1.0,
+          "Duracion_semanas": 16,
+          "Justificacion": "Implementación de APIs y lógica de integración"
+        },
+        {
+          "Rol": "Especialista BI",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.8,
+          "Duracion_semanas": 12,
+          "Justificacion": "Desarrollo de dashboards y analítica"
+        },
+        {
+          "Rol": "Especialista en seguridad",
+          "Seniority": "senior",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 10,
+          "Justificacion": "Configuración de controles de acceso y auditoría"
+        },
+        {
+          "Rol": "QA Tester",
+          "Seniority": "mid",
+          "Cantidad": 2,
+          "Dedicacion": 0.8,
+          "Duracion_semanas": 8,
+          "Justificacion": "Pruebas funcionales y de seguridad"
+        },
+        {
+          "Rol": "DevOps Engineer",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.7,
+          "Duracion_semanas": 14,
+          "Justificacion": "Automatización de despliegues y monitoreo"
+        },
+        {
+          "Rol": "Analista funcional",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.6,
+          "Duracion_semanas": 8,
+          "Justificacion": "Levantamiento y validación de requerimientos"
+        },
+        {
+          "Rol": "Soporte post-producción",
+          "Seniority": "junior",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 6,
+          "Justificacion": "Atención de incidencias y soporte inicial"
+        },
+        {
+          "Rol": "Scrum Master",
+          "Seniority": "mid",
+          "Cantidad": 1,
+          "Dedicacion": 0.5,
+          "Duracion_semanas": 20,
+          "Justificacion": "Facilitación de metodología ágil"
+        }
+      ]
+    },
+    {
+      "name": "7- Riesgos",
+      "rows": [
+        {
+          "ID": "R001",
+          "Titulo": "Integración compleja con sistemas EPM",
+          "Definicion_Riesgo": "Dificultad técnica en la integración con sistemas legados de EPM",
+          "Categoria": "tecnico",
+          "Probabilidad": 0.4,
+          "Impacto_Financiero": 30000000,
+          "Reserva_Proyecto": 12000000,
+          "Estrategia_Mitigacion": "Pruebas tempranas y validación con equipos EPM",
+          "Responsable": "Arquitecto de soluciones",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R002",
+          "Titulo": "Retrasos en homologación de datos",
+          "Definicion_Riesgo": "Demoras en la homologación de estructuras y códigos de datos",
+          "Categoria": "datos",
+          "Probabilidad": 0.3,
+          "Impacto_Financiero": 15000000,
+          "Reserva_Proyecto": 4500000,
+          "Estrategia_Mitigacion": "Definir reglas claras y validaciones automáticas",
+          "Responsable": "Ingeniero de datos",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R003",
+          "Titulo": "Incumplimiento de estándares de seguridad",
+          "Definicion_Riesgo": "Fallas en la implementación de controles de seguridad requeridos",
+          "Categoria": "seguridad",
+          "Probabilidad": 0.2,
+          "Impacto_Financiero": 20000000,
+          "Reserva_Proyecto": 4000000,
+          "Estrategia_Mitigacion": "Revisión de arquitectura y auditorías periódicas",
+          "Responsable": "Especialista en seguridad",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R004",
+          "Titulo": "Sobrecostos por escalabilidad",
+          "Definicion_Riesgo": "Crecimiento inesperado en volumen de datos y usuarios",
+          "Categoria": "costos",
+          "Probabilidad": 0.25,
+          "Impacto_Financiero": 25000000,
+          "Reserva_Proyecto": 6250000,
+          "Estrategia_Mitigacion": "Monitoreo de uso y ajuste de recursos en Azure",
+          "Responsable": "Líder de proyecto",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R005",
+          "Titulo": "Fallas en monitoreo y alertas",
+          "Definicion_Riesgo": "No detección oportuna de incidentes operativos",
+          "Categoria": "operativo",
+          "Probabilidad": 0.15,
+          "Impacto_Financiero": 10000000,
+          "Reserva_Proyecto": 1500000,
+          "Estrategia_Mitigacion": "Pruebas exhaustivas de monitoreo y alertas",
+          "Responsable": "DevOps Engineer",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R006",
+          "Titulo": "Dependencia de proveedores Azure",
+          "Definicion_Riesgo": "Limitaciones por cambios en servicios o precios de Azure",
+          "Categoria": "proveedor",
+          "Probabilidad": 0.1,
+          "Impacto_Financiero": 12000000,
+          "Reserva_Proyecto": 1200000,
+          "Estrategia_Mitigacion": "Evaluar alternativas y negociar acuerdos",
+          "Responsable": "Líder de proyecto",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R007",
+          "Titulo": "Incumplimiento de cronograma",
+          "Definicion_Riesgo": "Retrasos en fases críticas del proyecto",
+          "Categoria": "cronograma",
+          "Probabilidad": 0.35,
+          "Impacto_Financiero": 18000000,
+          "Reserva_Proyecto": 6300000,
+          "Estrategia_Mitigacion": "Seguimiento semanal y gestión ágil de cambios",
+          "Responsable": "Scrum Master",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R008",
+          "Titulo": "Pérdida de datos",
+          "Definicion_Riesgo": "Fallas en almacenamiento o backup de datos críticos",
+          "Categoria": "datos",
+          "Probabilidad": 0.08,
+          "Impacto_Financiero": 25000000,
+          "Reserva_Proyecto": 2000000,
+          "Estrategia_Mitigacion": "Implementar backups automáticos y pruebas de recuperación",
+          "Responsable": "Ingeniero de datos",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R009",
+          "Titulo": "Fuga de información",
+          "Definicion_Riesgo": "Acceso no autorizado a datos sensibles",
+          "Categoria": "seguridad",
+          "Probabilidad": 0.12,
+          "Impacto_Financiero": 30000000,
+          "Reserva_Proyecto": 3600000,
+          "Estrategia_Mitigacion": "Cifrado y monitoreo de accesos",
+          "Responsable": "Especialista en seguridad",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        },
+        {
+          "ID": "R010",
+          "Titulo": "Incumplimiento de políticas corporativas",
+          "Definicion_Riesgo": "Desviaciones respecto a lineamientos de EPM",
+          "Categoria": "cumplimiento",
+          "Probabilidad": 0.18,
+          "Impacto_Financiero": 10000000,
+          "Reserva_Proyecto": 1800000,
+          "Estrategia_Mitigacion": "Revisión continua con áreas de cumplimiento",
+          "Responsable": "Líder de proyecto",
+          "Estado": "abierto",
+          "Fecha_Identificacion": "2026-03-04"
+        }
+      ]
+    }
+  ]
+}

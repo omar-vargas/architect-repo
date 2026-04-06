@@ -1,0 +1,21 @@
+
+
+# Backup env / secrets
+.env
+.env.*
+*.env
+*.backup
+
+# OS
+Thumbs.db
+
+# Node
+node_modules/
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Local config
+settings.local.json

@@ -1,0 +1,1 @@
+"""Core interface definitions (ports)."""

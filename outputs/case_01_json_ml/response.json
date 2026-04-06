@@ -1,0 +1,5 @@
+{
+  "error": true,
+  "status_code": 500,
+  "detail": "{\"detail\":\"Agent execution failed: Agent 'solution_classification' execution failed: Could not parse JSON from response\"}"
+}

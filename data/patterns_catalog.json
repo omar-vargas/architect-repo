@@ -1,0 +1,278 @@
+[
+  {
+    "pattern_id": "microservices-api-gateway",
+    "pattern_name": "Microservicios con API Gateway",
+    "description": "Arquitectura de microservicios con API Gateway centralizado para enrutamiento, autenticación y rate limiting. Ideal para aplicaciones empresariales que requieren escalabilidad independiente de servicios.",
+    "capabilities": [
+      "Escalabilidad independiente por servicio",
+      "Despliegue independiente",
+      "Autenticación centralizada",
+      "Rate limiting y throttling",
+      "Enrutamiento inteligente",
+      "Service discovery"
+    ],
+    "recommended_components": [
+      "API Gateway (Azure API Management, AWS API Gateway, Kong)",
+      "Container Orchestration (Kubernetes, AKS, EKS)",
+      "Service Mesh (Istio, Linkerd)",
+      "Message Queue (Azure Service Bus, RabbitMQ, Kafka)",
+      "Distributed Cache (Redis)",
+      "Monitoring (Application Insights, Prometheus)"
+    ],
+    "cloud_mapping": {
+      "azure": {
+        "api_gateway": "Azure API Management",
+        "compute": "Azure Kubernetes Service (AKS)",
+        "service_bus": "Azure Service Bus",
+        "cache": "Azure Cache for Redis",
+        "monitoring": "Azure Monitor + Application Insights"
+      },
+      "aws": {
+        "api_gateway": "AWS API Gateway",
+        "compute": "Amazon EKS",
+        "service_bus": "Amazon SQS + SNS",
+        "cache": "Amazon ElastiCache",
+        "monitoring": "CloudWatch + X-Ray"
+      },
+      "gcp": {
+        "api_gateway": "Google Cloud API Gateway",
+        "compute": "Google Kubernetes Engine (GKE)",
+        "service_bus": "Cloud Pub/Sub",
+        "cache": "Cloud Memorystore",
+        "monitoring": "Cloud Monitoring + Cloud Trace"
+      }
+    }
+  },
+  {
+    "pattern_id": "event-driven-architecture",
+    "pattern_name": "Arquitectura Orientada a Eventos",
+    "description": "Sistema basado en eventos asíncronos donde los componentes se comunican mediante publicación y suscripción de eventos. Ideal para sistemas distribuidos que requieren alta disponibilidad y procesamiento asíncrono.",
+    "capabilities": [
+      "Desacoplamiento de componentes",
+      "Procesamiento asíncrono",
+      "Alta disponibilidad",
+      "Escalabilidad horizontal",
+      "Event sourcing",
+      "CQRS (Command Query Responsibility Segregation)"
+    ],
+    "recommended_components": [
+      "Event Broker (Azure Event Hubs, Kafka, AWS Kinesis)",
+      "Functions Serverless (Azure Functions, AWS Lambda)",
+      "Event Store (Cosmos DB, DynamoDB, EventStore)",
+      "Stream Processing (Azure Stream Analytics, Apache Flink)",
+      "Dead Letter Queue",
+      "Event Schema Registry"
+    ],
+    "cloud_mapping": {
+      "azure": {
+        "event_broker": "Azure Event Hubs",
+        "functions": "Azure Functions",
+        "event_store": "Azure Cosmos DB",
+        "stream_processing": "Azure Stream Analytics",
+        "storage": "Azure Blob Storage"
+      },
+      "aws": {
+        "event_broker": "Amazon EventBridge",
+        "functions": "AWS Lambda",
+        "event_store": "Amazon DynamoDB",
+        "stream_processing": "Amazon Kinesis",
+        "storage": "Amazon S3"
+      },
+      "gcp": {
+        "event_broker": "Cloud Pub/Sub",
+        "functions": "Cloud Functions",
+        "event_store": "Firestore",
+        "stream_processing": "Dataflow",
+        "storage": "Cloud Storage"
+      }
+    }
+  },
+  {
+    "pattern_id": "serverless-backend",
+    "pattern_name": "Backend Serverless",
+    "description": "Arquitectura sin servidor que utiliza funciones como servicio (FaaS) para ejecutar lógica de backend. Ideal para cargas de trabajo variables, MVPs rápidos y aplicaciones con picos de tráfico impredecibles.",
+    "capabilities": [
+      "Escalado automático",
+      "Costo basado en uso",
+      "Cero gestión de infraestructura",
+      "Despliegue rápido",
+      "Alta disponibilidad integrada",
+      "Integración nativa con servicios cloud"
+    ],
+    "recommended_components": [
+      "Functions (Azure Functions, AWS Lambda, Cloud Functions)",
+      "API Gateway",
+      "NoSQL Database (Cosmos DB, DynamoDB, Firestore)",
+      "Object Storage (Blob Storage, S3)",
+      "Authentication (Azure AD, Cognito, Firebase Auth)",
+      "CDN (Azure CDN, CloudFront)"
+    ],
+    "cloud_mapping": {
+      "azure": {
+        "functions": "Azure Functions",
+        "api": "Azure API Management",
+        "database": "Azure Cosmos DB",
+        "storage": "Azure Blob Storage",
+        "auth": "Azure Active Directory B2C",
+        "cdn": "Azure CDN"
+      },
+      "aws": {
+        "functions": "AWS Lambda",
+        "api": "AWS API Gateway",
+        "database": "Amazon DynamoDB",
+        "storage": "Amazon S3",
+        "auth": "Amazon Cognito",
+        "cdn": "Amazon CloudFront"
+      },
+      "gcp": {
+        "functions": "Cloud Functions",
+        "api": "Cloud Endpoints",
+        "database": "Firestore",
+        "storage": "Cloud Storage",
+        "auth": "Firebase Authentication",
+        "cdn": "Cloud CDN"
+      }
+    }
+  },
+  {
+    "pattern_id": "data-lake-analytics",
+    "pattern_name": "Data Lake para Analítica",
+    "description": "Arquitectura de almacenamiento centralizado para datos estructurados y no estructurados con capacidades de procesamiento masivo. Ideal para Big Data, Machine Learning y análisis avanzados.",
+    "capabilities": [
+      "Almacenamiento masivo de datos",
+      "Procesamiento batch y streaming",
+      "Análisis de Big Data",
+      "Machine Learning a escala",
+      "Data governance",
+      "Múltiples formatos de datos"
+    ],
+    "recommended_components": [
+      "Data Lake Storage (Azure Data Lake, S3, Cloud Storage)",
+      "Data Processing (Azure Databricks, EMR, Dataproc)",
+      "Data Catalog (Azure Purview, AWS Glue)",
+      "Analytics (Azure Synapse, Redshift, BigQuery)",
+      "ML Platform (Azure ML, SageMaker, Vertex AI)",
+      "Data Quality Tools"
+    ],
+    "cloud_mapping": {
+      "azure": {
+        "storage": "Azure Data Lake Storage Gen2",
+        "processing": "Azure Databricks",
+        "catalog": "Azure Purview",
+        "analytics": "Azure Synapse Analytics",
+        "ml": "Azure Machine Learning",
+        "orchestration": "Azure Data Factory"
+      },
+      "aws": {
+        "storage": "Amazon S3",
+        "processing": "Amazon EMR",
+        "catalog": "AWS Glue",
+        "analytics": "Amazon Redshift",
+        "ml": "Amazon SageMaker",
+        "orchestration": "AWS Step Functions"
+      },
+      "gcp": {
+        "storage": "Cloud Storage",
+        "processing": "Dataproc",
+        "catalog": "Data Catalog",
+        "analytics": "BigQuery",
+        "ml": "Vertex AI",
+        "orchestration": "Cloud Composer"
+      }
+    }
+  },
+  {
+    "pattern_id": "cicd-devops-pipeline",
+    "pattern_name": "CI/CD DevOps Pipeline",
+    "description": "Pipeline automatizado de integración y despliegue continuo con infraestructura como código. Fundamental para equipos ágiles que requieren entregas frecuentes y confiables.",
+    "capabilities": [
+      "Integración continua automatizada",
+      "Despliegue continuo multi-ambiente",
+      "Infraestructura como código (IaC)",
+      "Testing automatizado",
+      "Rollback automático",
+      "Feature flags"
+    ],
+    "recommended_components": [
+      "Source Control (Azure Repos, GitHub, GitLab)",
+      "CI/CD Platform (Azure DevOps, GitHub Actions, Jenkins)",
+      "Container Registry (ACR, ECR, GCR)",
+      "IaC Tools (Terraform, Bicep, CloudFormation)",
+      "Testing Framework (Jest, Selenium, pytest)",
+      "Security Scanning (SonarQube, Snyk)"
+    ],
+    "cloud_mapping": {
+      "azure": {
+        "cicd": "Azure DevOps Pipelines",
+        "repos": "Azure Repos",
+        "registry": "Azure Container Registry",
+        "iac": "Azure Bicep",
+        "artifacts": "Azure Artifacts",
+        "monitoring": "Azure Monitor"
+      },
+      "aws": {
+        "cicd": "AWS CodePipeline",
+        "repos": "AWS CodeCommit",
+        "registry": "Amazon ECR",
+        "iac": "AWS CloudFormation",
+        "artifacts": "AWS CodeArtifact",
+        "monitoring": "CloudWatch"
+      },
+      "gcp": {
+        "cicd": "Cloud Build",
+        "repos": "Cloud Source Repositories",
+        "registry": "Artifact Registry",
+        "iac": "Deployment Manager",
+        "artifacts": "Artifact Registry",
+        "monitoring": "Cloud Monitoring"
+      }
+    }
+  },
+  {
+    "pattern_id": "real-time-streaming",
+    "pattern_name": "Procesamiento en Tiempo Real",
+    "description": "Arquitectura para procesamiento y análisis de datos en streaming con baja latencia. Esencial para dashboards en tiempo real, detección de anomalías y sistemas de recomendación.",
+    "capabilities": [
+      "Ingesta de datos en tiempo real",
+      "Procesamiento stream con baja latencia",
+      "Análisis en ventanas de tiempo",
+      "Detección de anomalías",
+      "Transformación de datos en tránsito",
+      "Múltiples consumidores"
+    ],
+    "recommended_components": [
+      "Stream Ingestion (Event Hubs, Kinesis, Pub/Sub)",
+      "Stream Processing (Stream Analytics, Kafka Streams, Dataflow)",
+      "Real-time Database (Cosmos DB, DynamoDB, Firestore)",
+      "Cache Layer (Redis, Memcached)",
+      "WebSocket Server (SignalR, Socket.io)",
+      "Time Series DB (InfluxDB, TimescaleDB)"
+    ],
+    "cloud_mapping": {
+      "azure": {
+        "ingestion": "Azure Event Hubs",
+        "processing": "Azure Stream Analytics",
+        "database": "Azure Cosmos DB",
+        "cache": "Azure Cache for Redis",
+        "realtime": "Azure SignalR Service",
+        "tsdb": "Azure Data Explorer"
+      },
+      "aws": {
+        "ingestion": "Amazon Kinesis",
+        "processing": "Kinesis Data Analytics",
+        "database": "Amazon DynamoDB",
+        "cache": "Amazon ElastiCache",
+        "realtime": "AWS AppSync",
+        "tsdb": "Amazon Timestream"
+      },
+      "gcp": {
+        "ingestion": "Cloud Pub/Sub",
+        "processing": "Dataflow",
+        "database": "Firestore",
+        "cache": "Memorystore",
+        "realtime": "Firebase Realtime Database",
+        "tsdb": "Cloud Bigtable"
+      }
+    }
+  }
+]

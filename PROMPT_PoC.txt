@@ -1,0 +1,43 @@
+EPM requiere escalar a ambiente productivo un modelo de machine learning previamente desarrollado en fase exploratoria, cuyo objetivo es estimar la probabilidad de falla en redes de tuberías de alcantarillado, con el fin de optimizar la priorización de intervenciones, reducir costos de mantenimiento correctivo y mejorar la planificación de inversiones en infraestructura.
+
+Actualmente el modelo existe en notebooks experimentales y ha sido probado con datos históricos. Sin embargo, no cuenta con arquitectura de despliegue formal, automatización de procesos ni integración con los sistemas corporativos.
+
+Se requiere convertir esta solución analítica en un activo productivo gobernado bajo estándares corporativos.
+
+2. Objetivo del Proyecto
+
+Diseñar, implementar y poner en producción una solución escalable que permita:
+
+Ejecutar el modelo predictivo de manera periódica.
+
+Reentrenar el modelo con datos actualizados.
+
+Versionar modelos y experimentos.
+
+Integrar los resultados con los sistemas corporativos.
+
+Generar un archivo estructurado con identificadores únicos (IPID) y probabilidades de falla.
+
+3. Alcance Funcional
+
+El proyecto debe incluir:
+
+Migración de notebooks experimentales a un entorno productivo.
+
+Integración con almacenamiento corporativo (Data Lake).
+
+Automatización de pipelines de entrenamiento y scoring.
+
+Implementación de flujo de ejecución anual o bajo demanda.
+
+Generación automática de dataset final consolidado.
+
+Control de versiones de código y modelos.
+
+Validación de métricas (precisión, recall, estabilidad).
+
+Implementación de pruebas unitarias y de calidad de código.
+
+Configuración de gestión de secretos y credenciales.
+
+Documentación técnica y operativa
